@@ -1,0 +1,101 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "creator_hero",
+      "props": {
+        "heading": "",
+        "highlight": "",
+        "primary_label": "Browse everything",
+        "primary_href": "/products",
+        "products": { "from": "all", "sort": "best_selling", "limit": 3 },
+        "show_count": "show",
+        "creator": "show",
+        "layout": "split",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "new-releases",
+      "type": "product_shelf",
+      "props": {
+        "eyebrow": "Just released",
+        "heading": "New this month",
+        "link_label": "See everything",
+        "link_href": "/products",
+        "products": { "from": "all", "sort": "newest", "limit": 8 },
+        "columns": "4",
+        "ratio": "landscape",
+        "meta": "Format"
+      }
+    },
+    {
+      "id": "categories",
+      "type": "collection_index",
+      "props": {
+        "heading": "Browse by category",
+        "collections": { "from": "top", "limit": 8 },
+        "layout": "index",
+        "link_label": "All categories",
+        "link_href": "/categories"
+      }
+    },
+    {
+      "id": "bundle",
+      "type": "bundle_offer",
+      "props": {
+        "products": { "from": "all", "sort": "best_selling", "limit": 24 },
+        "align": "left",
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "best-sellers",
+      "type": "product_shelf",
+      "props": {
+        "eyebrow": "Loved most",
+        "heading": "Best sellers",
+        "link_label": "Shop best sellers",
+        "link_href": "/products",
+        "products": { "from": "all", "sort": "best_selling", "limit": 6 },
+        "columns": "3",
+        "ratio": "landscape",
+        "meta": "Format"
+      }
+    },
+    {
+      "id": "membership",
+      "type": "membership_plans",
+      "props": {
+        "products": { "from": "all", "sort": "best_selling", "limit": 24 },
+        "heading": "Become a member",
+        "perks_heading": "Every plan includes",
+        "perks": [],
+        "featured": "best value",
+        "tone": "inverse"
+      }
+    },
+    {
+      "id": "creator",
+      "type": "creator_profile",
+      "props": {
+        "page": "about",
+        "eyebrow": "Behind the work",
+        "link_label": "Read more",
+        "links": [],
+        "facts": [],
+        "social": "show",
+        "layout": "split"
+      }
+    },
+    {
+      "id": "kind-words",
+      "type": "quote_wall",
+      "props": {
+        "heading": "Kind words",
+        "quotes": []
+      }
+    }
+  ]
+}

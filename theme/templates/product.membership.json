@@ -1,0 +1,84 @@
+{
+  "title": "Membership",
+  "sections": [
+    {
+      "id": "plans",
+      "type": "membership_plans",
+      "props": {
+        "product": "current",
+        "heading": "Become a member",
+        "perks_heading": "Every plan includes",
+        "perks": [],
+        "featured": "best value",
+        "tone": "inverse"
+      }
+    },
+    {
+      "id": "showcase",
+      "type": "product_showcase",
+      "props": {
+        "product": "current",
+        "gallery": "grid",
+        "ratio": "landscape",
+        "chips": "Format, Software",
+        "purchase_default": "subscribe",
+        "addons": {
+          "from": "cross_sells",
+          "limit": 2
+        },
+        "pairs": {
+          "from": "up_sells",
+          "limit": 3
+        },
+        "delivery_title": "Instant access",
+        "delivery_text": "Your membership starts the moment you pay.",
+        "description": "full"
+      }
+    },
+    {
+      "id": "included",
+      "type": "whats_included",
+      "props": {
+        "product": "current",
+        "heading": "What's included",
+        "facts": [
+          {
+            "attribute": "Format",
+            "icon": "file"
+          },
+          {
+            "attribute": "Software",
+            "icon": "app"
+          },
+          {
+            "attribute": "Access",
+            "icon": "infinity"
+          },
+          {
+            "attribute": "License",
+            "icon": "key"
+          }
+        ],
+        "others": "show",
+        "items": [],
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "kind-words",
+      "type": "quote_wall",
+      "props": {
+        "heading": "From members",
+        "quotes": []
+      }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "props": {
+        "heading": "Questions",
+        "items": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "$format": 1,
+  "digital": {
+    "$label": "Digital products: cards and buy box",
+    "$notes": {
+      "free": "Price of a product that costs nothing, on cards and badges",
+      "from": "Card price of a product with choices such as license tiers; {price} is the lowest",
+      "per": "Card price of a membership sold only by subscription; {price} and {period} are filled in",
+      "bundle": "Badge on a bundle product's card",
+      "membership": "Badge on a membership's card (sold only by subscription)",
+      "compare_licenses": "Link under the buy button to the license comparison on the same page",
+      "checkout": "Words under the buy button, beside the logos of the store's payment methods",
+      "look_inside": "Heading of the strip of sample pages (every photo of the product)",
+      "full_size": "Link to a preview at full size (screen readers); {number} is filled in",
+      "previews": "Name of the preview photos list (screen readers)"
+    },
+    "free": "Free",
+    "from": "From {price}",
+    "per": "{price} / {period}",
+    "bundle": "Bundle",
+    "membership": "Membership",
+    "compare_licenses": "Compare licenses",
+    "checkout": "Secure checkout",
+    "look_inside": "Look inside",
+    "full_size": "Preview {number} at full size",
+    "previews": "Previews"
+  },
+  "license": {
+    "$label": "License comparison",
+    "$notes": {
+      "included": "A tick in the comparison (screen readers)",
+      "not_included": "A dash in the comparison (screen readers)",
+      "use": "First column heading of the comparison table",
+      "choose": "Button under a license that selects it in the buy box",
+      "choose_named": "That button's full name (screen readers); {name} is the license",
+      "add_named": "Add button's full name under a license (screen readers); {name} is the license",
+      "popular": "Badge on the license the merchant marks"
+    },
+    "included": "Included",
+    "not_included": "Not included",
+    "use": "Use",
+    "choose": "Choose",
+    "choose_named": "Choose the {name} license",
+    "add_named": "Add the {name} license to cart",
+    "popular": "Most popular"
+  },
+  "membership": {
+    "$label": "Membership plans",
+    "$notes": {
+      "per": "After a plan's price; {period} is the plan's period (month, 3 months)",
+      "monthly": "Under a longer plan's price; {price} is what it costs a month",
+      "best": "Badge on the plan that costs least a month",
+      "join": "Button on a plan card",
+      "join_named": "That button's full name (screen readers); {plan} is the plan's name",
+      "trial": "Button on a plan card with a free trial",
+      "trial_days": "Line on a plan card with a free trial; {days} is the trial's length",
+      "choose": "Link on a plan card when the product has choices to make first"
+    },
+    "per": "/ {period}",
+    "monthly": "{price} a month",
+    "best": "Best value",
+    "join": "Join",
+    "join_named": "Join with the {plan} plan",
+    "trial": "Start free trial",
+    "trial_days": "Free for {days}",
+    "choose": "Choose options"
+  },
+  "bundle": {
+    "$label": "Bundles",
+    "$notes": {
+      "worth": "Under a bundle's price; {price} is what its items cost one by one",
+      "items": "How many products a bundle holds"
+    },
+    "worth": "Worth {price} bought separately",
+    "items": {
+      "one": "{count} product",
+      "other": "{count} products"
+    }
+  },
+  "course": {
+    "$label": "Course outline",
+    "$notes": {
+      "lessons": "How many lessons a module has",
+      "modules": "How many modules the course has"
+    },
+    "lessons": {
+      "one": "{count} lesson",
+      "other": "{count} lessons"
+    },
+    "modules": {
+      "one": "{count} module",
+      "other": "{count} modules"
+    }
+  },
+  "preview": {
+    "$label": "Audio, video and sample previews",
+    "$notes": {
+      "listen": "Heading over audio previews",
+      "watch": "Heading over video previews",
+      "sample": "Link to a sample file (a PDF)",
+      "track": "A preview's name when its file has none; {number} is filled in"
+    },
+    "listen": "Listen",
+    "watch": "Watch",
+    "sample": "Read a sample",
+    "track": "Preview {number}"
+  },
+  "downloads": {
+    "$label": "Account: your downloads",
+    "$notes": {
+      "title": "Heading of the downloads panel on the account page",
+      "intro": "Line under that heading",
+      "email": "Note when the downloads list can't be shown here",
+      "orders": "Link to the account's orders",
+      "open": "Button that opens an order's downloads page",
+      "open_named": "That button's full name (screen readers); {number} is the order's",
+      "left": "How many downloads are left for a file",
+      "unlimited": "A file with no download limit",
+      "until": "When downloads stop; {date} is filled in",
+      "keys": "Heading over an item's license keys",
+      "version": "A file's version; {version} is filled in",
+      "empty": "No downloads in the account yet",
+      "suspended": "An item paused while its subscription isn't active",
+      "ended": "An item that can't be downloaded any more (refunded, canceled, expired or used up)"
+    },
+    "title": "Your downloads",
+    "intro": "Files, links and license keys from your orders.",
+    "email": "Each order has its own downloads page. We emailed you its link when you paid, and it is on the order too.",
+    "orders": "Go to your orders",
+    "open": "Open downloads",
+    "open_named": "Open the downloads for order {number}",
+    "left": {
+      "one": "{count} download left",
+      "other": "{count} downloads left"
+    },
+    "unlimited": "Unlimited downloads",
+    "until": "Available until {date}",
+    "keys": "License keys",
+    "version": "Version {version}",
+    "empty": "No downloads yet. Your purchases will show up here.",
+    "suspended": "Paused while the subscription isn't active",
+    "ended": "No longer available"
+  },
+  "creator": {
+    "$label": "Creator profile",
+    "$notes": {
+      "social": "Name of the social links list (screen readers)",
+      "on": "A social link's name (screen readers); {network} is filled in"
+    },
+    "social": "Elsewhere",
+    "on": "{network}"
+  },
+  "assurance": {
+    "$label": "Delivery and checkout promises",
+    "$notes": {
+      "label": "Name of the promises strip (screen readers)",
+      "secure": "Checkout item heading, above the logos of the store's payment methods",
+      "refunds": "Refund policy item heading",
+      "refunds_link": "Refund policy item link",
+      "questions": "Support item heading"
+    },
+    "label": "Store promises",
+    "secure": "Secure checkout",
+    "refunds": "Refunds",
+    "refunds_link": "Read the refund policy",
+    "questions": "Questions?"
+  }
+}

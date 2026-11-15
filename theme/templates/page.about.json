@@ -1,0 +1,37 @@
+{
+  "title": "About",
+  "sections": [
+    {
+      "id": "profile",
+      "type": "creator_profile",
+      "props": {
+        "page": "current",
+        "links": [],
+        "facts": [],
+        "social": "show",
+        "layout": "split"
+      }
+    },
+    {
+      "id": "kind-words",
+      "type": "quote_wall",
+      "props": {
+        "heading": "Kind words",
+        "quotes": []
+      }
+    },
+    {
+      "id": "shop",
+      "type": "product_shelf",
+      "props": {
+        "heading": "From the shop",
+        "link_label": "See everything",
+        "link_href": "/products",
+        "products": { "from": "all", "sort": "best_selling", "limit": 4 },
+        "columns": "4",
+        "ratio": "landscape",
+        "meta": "Format"
+      }
+    }
+  ]
+}

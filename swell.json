@@ -1,0 +1,45 @@
+{
+  "id": "pennant",
+  "name": "Pennant",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A type-led theme for selling downloads, courses and memberships",
+  "full_description": "A type-led theme for creators selling downloads, courses and memberships: previews and samples, license tiers with a clear comparison, bundles, membership plans, a creator profile, what's included and file formats, instant-delivery reassurance and the account's downloads.",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "apps": [
+      {
+        "id": "digital_downloads",
+        "required": true,
+        "why": "Delivers the files, links and license keys shoppers buy, by email and on each order's downloads page"
+      }
+    ],
+    "listing": {
+      "industries": [
+        "digital"
+      ],
+      "styles": [
+        "bold",
+        "minimal"
+      ],
+      "features": [
+        "licences",
+        "samples",
+        "bundles",
+        "memberships",
+        "subscriptions",
+        "video",
+        "quick_add",
+        "filters"
+      ],
+      "catalog_sizes": [
+        "few",
+        "some"
+      ],
+      "best_for": "Creators selling downloads, courses and memberships",
+      "demo_url": "https://grain-gutter-demo--6xa3plsq.swell.store/__demo"
+    }
+  }
+}

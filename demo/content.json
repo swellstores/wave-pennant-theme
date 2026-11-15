@@ -1,0 +1,2421 @@
+{
+  "format": 1,
+  "theme": "theme-digital",
+  "store": {
+    "name": "Grain & Gutter",
+    "tagline": "Templates, type and tools for independent studios",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "hello@grainandgutter.example",
+    "phone": "+1 (518) 555-0142",
+    "address": {
+      "address1": "77 Quill Lane, Studio 4",
+      "city": "Hudson",
+      "state": "NY",
+      "zip": "12534",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA",
+      "GB",
+      "IE",
+      "AU",
+      "NZ",
+      "DE",
+      "FR",
+      "NL",
+      "SE",
+      "JP"
+    ],
+    "voice": "Two makers talking to other makers: warm, precise and a little dry. Short sentences, concrete numbers, no hype. We say what's in the file, who it's for and how it's licensed, and we admit what it doesn't do.",
+    "policies": {
+      "refund": "Digital files can't be returned, but if something doesn't work for you, write to us within 14 days of your order. We'll fix it, help you use it, or refund you in full. Refunds for memberships cover the latest payment if you write within 14 days of it. Refunded orders lose access to their downloads.",
+      "shipping": "Everything we sell is digital. Nothing is shipped: your downloads page opens as soon as your payment goes through and we email you its link. Courses and membership files are on the same page. If the email doesn't arrive within ten minutes, check your spam folder or sign in to your account.",
+      "privacy": "We collect what we need to sell you files and support you: your name, email, billing country and order history, plus the download log that keeps your links working. Payments are handled by our payment provider; we never see your full card number. We send newsletters only if you sign up, and every email has an unsubscribe link. We don't sell or share your data. Ask us to export or delete your data at hello@grainandgutter.example.",
+      "terms": "By buying from Grain & Gutter you agree to the license of each product (Personal, Commercial or Extended; see the Licenses page). Licenses are for one person or company and can't be transferred or resold. Files are provided as they are; we update them when we can and tell you when we do. Memberships renew until canceled and can be canceled any time from your account. These terms follow the laws of New York State."
+    }
+  },
+  "art_direction": "Editorial still-life and product photography for a type-led creative studio. Warm off-white paper and light warm-grey card backgrounds, matte textures, soft north-window daylight with gentle long shadows. Palette: ink black, warm greys and paper white, with exactly one signal-orange accent (#ff5a1f-like: a sheet, tab, cable, disc or band) in most shots. Calm, precise, generous negative space; objects arranged on a loose grid. Lens: 50 mm, straight top-down or 30-degree angle, shallow depth of field for close-ups. Screens and printed pages show only abstract shapes, blocks, lines and photo-like gradients. Avoid: any text, letters, numbers or readable characters, logos, brand marks, labels, UI words, watermarks; real people's faces (hands and backs are fine); glossy CGI, neon, heavy saturation, clutter, stock-photo smiles.",
+  "attributes": [
+    {
+      "id": "format",
+      "name": "Format",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Figma",
+        "PDF",
+        "AI",
+        "Keynote",
+        "PSD",
+        "InDesign",
+        "SVG",
+        "Lightroom",
+        "DNG",
+        "PNG",
+        "OTF",
+        "WOFF2",
+        "EPUB",
+        "XLSX",
+        "WAV",
+        "MP3",
+        "Video",
+        "Workbook PDF",
+        "Practice RAW files",
+        "Live video",
+        "Recording"
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Software",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Figma",
+        "Adobe Illustrator",
+        "Adobe Photoshop",
+        "Adobe InDesign",
+        "Keynote",
+        "Lightroom Classic",
+        "Lightroom Mobile",
+        "Procreate",
+        "Ableton Live"
+      ]
+    },
+    {
+      "id": "level",
+      "name": "Level",
+      "type": "select",
+      "visible": true,
+      "filterable": true,
+      "values": [
+        "Beginner",
+        "Intermediate",
+        "Advanced"
+      ]
+    },
+    {
+      "id": "file_size",
+      "name": "File size",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "version",
+      "name": "Version",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "last_updated",
+      "name": "Last updated",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "presets",
+      "name": "Presets",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "style_count",
+      "name": "Styles included",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "lessons",
+      "name": "Lessons",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "duration",
+      "name": "Duration",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "access",
+      "name": "Access",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "tracks",
+      "name": "Tracks",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "length",
+      "name": "Length",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "language",
+      "name": "Language",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    },
+    {
+      "id": "preview",
+      "name": "Preview",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "templates",
+      "name": "Templates",
+      "description": "Brand kits, decks, social and web templates for Figma, Keynote and InDesign, with Personal, Commercial and Extended licenses.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide overhead desk scene of printed brand layouts, slide printouts and swatch cards in ink black, warm grey and one signal orange on warm off-white paper, a laptop edge showing abstract shapes, no text.",
+        "alt": "Printed brand layouts and swatch cards in black, grey and orange, spread across the desk",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "presets",
+      "name": "Presets",
+      "description": "Lightroom presets and textures made from our own film scans.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide still life of photo prints with warm film colour spread across warm off-white paper, a film camera and a strip of negatives, one print with a signal-orange border, soft daylight, no text.",
+        "alt": "Photo prints, a film camera and strips of negatives, one print in an orange frame",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "fonts",
+      "name": "Fonts",
+      "description": "Type families for interfaces, identities and long reading, licensed for desktop, web and apps.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide composition of large abstract black geometric shapes resembling letter fragments carved from matte card, arranged on warm off-white paper with long soft shadows and one signal-orange disc, no letters or readable characters.",
+        "alt": "Letter fragments cut from black card, laid out with one orange dot",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "ebooks",
+      "name": "Ebooks",
+      "description": "Short, practical books about the craft and business of creative work.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide shot of three small books with blank covers in warm grey, black and signal orange lying on linen beside a tablet showing abstract grey text lines, morning light, no readable text.",
+        "alt": "Three small books in grey, black and orange on linen, beside a tablet",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "sound",
+      "name": "Sound",
+      "description": "Field recordings, drum kits and textures recorded by Ezra, licensed for personal or commercial work.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide atmospheric shot of a misty shoreline at dawn with a portable recorder on a tripod in the foreground and a signal-orange cable, pastel light, no text or logos.",
+        "alt": "A field recorder on a tripod on a misty beach at dawn, with driftwood and sea stacks",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "courses",
+      "name": "Courses",
+      "description": "Self-paced courses and live workshops on type, colour and building a brand.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide bright studio table with a laptop showing an abstract video lesson frame, an open workbook with grey lines, a black brush pen and an orange ruler, no text and no faces.",
+        "alt": "A video lesson on a laptop beside an open workbook, a brush pen and an orange ruler",
+        "size": "1536x1024"
+      }
+    },
+    {
+      "slug": "bundles",
+      "name": "Bundles & membership",
+      "description": "Save on sets, or join the studio and get everything, now and later.",
+      "parent": null,
+      "image": {
+        "prompt": "A wide flat lay of the whole studio range in a neat grid on warm off-white paper: layouts, a small book, photo prints, abstract type shapes and a recorder, with a signal-orange band tying one stack, no text.",
+        "alt": "The studio's range laid out in a grid: layouts, prints, books and a field recorder",
+        "size": "1536x1024"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "brand-kit-pro",
+      "name": "Brand Kit Pro",
+      "description_html": "<p>Everything a small studio needs to launch a brand in a weekend: logo grids, type pairings, colour systems and 120 editable layouts, built on one tidy component library.</p><h3>What's inside</h3><ul><li>120 layouts for social, decks, stationery and print</li><li>A 40-page brand guidelines template</li><li>Colour and type systems with light and dark variants</li><li>Logo construction grids and export presets</li></ul><h3>Works with</h3><p>Figma (every component uses auto layout and variables) and Adobe Illustrator. A print-ready PDF guide is included.</p><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 39,
+      "sale_price": null,
+      "categories": [
+        "templates"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "format": [
+          "Figma",
+          "PDF",
+          "AI"
+        ],
+        "software": [
+          "Figma",
+          "Adobe Illustrator"
+        ],
+        "file_size": "186 MB",
+        "pages": "120 layouts",
+        "version": "2.1",
+        "last_updated": "October 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 40,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 160,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "creator-bundle"
+      ],
+      "cross_sells": [
+        {
+          "product": "free-line-icons",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Top-down flat lay of a brand identity kit on warm off-white paper: blank business cards in ink black and warm grey, a folded letterhead printed with abstract grey blocks in place of text, three colour swatch cards in black, warm grey and signal orange, the corner of a laptop whose screen shows only abstract layout rectangles.",
+          "alt": "Brand Kit Pro: stationery, swatches and layouts laid out on a desk",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Close-up at a 30 degree angle of six printed layout sheets fanned out on light grey card, each sheet showing only abstract geometric blocks and lines, one signal-orange swatch card resting on top, soft window shadows.",
+          "alt": "Printed layout sheets from Brand Kit Pro fanned out",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pitch-deck-system",
+      "name": "Pitch Deck System",
+      "description_html": "<p>Sixty-four slides that make a small business look like it has a design team: story structure first, then layouts that keep your numbers honest and readable.</p><h3>What's inside</h3><ul><li>64 slides in 8 sections, from the opener to the ask</li><li>Charts, timelines and team pages that update from one style sheet</li><li>Light and dark themes</li></ul><h3>Works with</h3><p>Keynote and Figma; a PDF export guide is included.</p><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 29,
+      "sale_price": null,
+      "categories": [
+        "templates"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "Keynote",
+          "Figma",
+          "PDF"
+        ],
+        "software": [
+          "Keynote",
+          "Figma"
+        ],
+        "file_size": "92 MB",
+        "pages": "64 slides",
+        "version": "1.4",
+        "last_updated": "September 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 30,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 120,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "free-line-icons",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A slim laptop on a warm off-white desk showing a presentation slide made only of abstract shapes: a large black rectangle, a signal-orange bar chart without numbers and thin grey rules; a closed notebook and a black pen beside it, soft daylight.",
+          "alt": "Pitch Deck System open on a laptop",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Overhead view of eight printed presentation slides arranged in a neat grid on light grey card, each slide abstract blocks and charts with no text, one slide accented in signal orange.",
+          "alt": "A grid of printed slides from the Pitch Deck System",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "social-launch-kit",
+      "name": "Social Launch Kit",
+      "description_html": "<p>Ninety post and story templates for a product launch, from the teaser to the thank-you, designed to look like one campaign rather than ninety posts.</p><h3>What's inside</h3><ul><li>60 feed posts and 30 stories</li><li>A launch calendar with suggested order</li><li>Colour themes you can switch in one place</li></ul><h3>Works with</h3><p>Figma and Photoshop.</p><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "templates"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "format": [
+          "Figma",
+          "PSD"
+        ],
+        "software": [
+          "Figma",
+          "Adobe Photoshop"
+        ],
+        "file_size": "240 MB",
+        "pages": "90 templates",
+        "version": "1.0",
+        "last_updated": "November 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 25,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 96,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three smartphones lying face up on warm off-white paper in a staggered row, their screens showing bold abstract social post designs made of black shapes, warm grey photos of paper textures and one signal-orange circle, no text or icons.",
+          "alt": "Social Launch Kit shown on three phones",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "portfolio-site-kit",
+      "name": "Portfolio Site Kit",
+      "description_html": "<p>A portfolio website you can design in an afternoon: 24 responsive screens, case study layouts that slow people down in the right places, and a type scale that holds up from phone to desktop.</p><h3>What's inside</h3><ul><li>24 screens: home, work, case study, about, contact</li><li>Components with variants for every state</li><li>Desktop, tablet and phone frames</li></ul><h3>Works with</h3><p>Figma.</p><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 49,
+      "sale_price": null,
+      "categories": [
+        "templates"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "Figma"
+        ],
+        "software": [
+          "Figma"
+        ],
+        "file_size": "64 MB",
+        "pages": "24 screens",
+        "version": "3.2",
+        "last_updated": "August 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 50,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 150,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A large monitor and a tablet on a pale oak desk, both showing a minimal portfolio website made of big abstract image blocks and thin black rules, no words; a ceramic cup and a folded signal-orange paper napkin beside them.",
+          "alt": "Portfolio Site Kit on a monitor and tablet",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Close-up of a tablet held at an angle showing a case-study page layout of abstract grey photo blocks and a single signal-orange accent bar, no text, shallow depth of field.",
+          "alt": "A case study layout from the Portfolio Site Kit",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "client-proposal-pack",
+      "name": "Client Proposal Pack",
+      "description_html": "<p>Proposals, estimates and a project kick-off deck that make saying yes easy. Written structure included, so you only change the parts that are yours.</p><h3>What's inside</h3><ul><li>A 12-page proposal with scope, timeline and fees</li><li>An estimate sheet and a change-request form</li><li>A 6-page kick-off deck</li></ul><h3>Works with</h3><p>Adobe InDesign; PDF versions included.</p><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 19,
+      "sale_price": null,
+      "categories": [
+        "templates"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "InDesign",
+          "PDF"
+        ],
+        "software": [
+          "Adobe InDesign"
+        ],
+        "file_size": "38 MB",
+        "pages": "18 pages",
+        "version": "1.1",
+        "last_updated": "June 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 60,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A neat stack of printed proposal documents bound with a black clip on warm off-white paper, the top page showing only abstract grey text-like bars and a signal-orange tab, a fountain pen at an angle.",
+          "alt": "Client Proposal Pack printed and clipped",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "free-line-icons",
+      "name": "Free Line Icons",
+      "description_html": "<p>Sixty line icons on a 24 px grid, drawn to sit beside our templates. Free for any project, personal or commercial.</p><h3>What's inside</h3><ul><li>60 icons in SVG</li><li>A Figma library with stroke and size variants</li></ul>",
+      "price": 0,
+      "sale_price": null,
+      "categories": [
+        "templates"
+      ],
+      "tags": [
+        "free"
+      ],
+      "attributes": {
+        "format": [
+          "SVG",
+          "Figma"
+        ],
+        "software": [
+          "Figma"
+        ],
+        "file_size": "4 MB",
+        "version": "1.0",
+        "last_updated": "May 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [],
+      "theme_template": null
+    },
+    {
+      "slug": "film-presets-vol-1",
+      "name": "Film Presets Vol. 1",
+      "description_html": "<p>Twenty grades for warm, honest colour: soft highlights, calm greens and skin that still looks like skin. Built from our own film scans, tuned for digital files.</p><h3>What's inside</h3><ul><li>20 presets for Lightroom Classic and Lightroom on mobile</li><li>DNG versions for the free mobile app</li><li>A one-page install guide</li></ul><h3>How to use</h3><p>Start with the preset closest to your light, then set exposure and white balance. Every preset leaves those two alone.</p>",
+      "price": 32,
+      "sale_price": 24,
+      "categories": [
+        "presets"
+      ],
+      "tags": [
+        "sale"
+      ],
+      "attributes": {
+        "format": [
+          "Lightroom",
+          "DNG"
+        ],
+        "software": [
+          "Lightroom Classic",
+          "Lightroom Mobile"
+        ],
+        "presets": "20 presets",
+        "file_size": "12 MB",
+        "version": "3.0",
+        "last_updated": "October 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "creator-bundle"
+      ],
+      "cross_sells": [
+        {
+          "product": "grain-dust-overlays",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A still life of a 35 mm film camera, three loose photo prints with warm soft colour and a strip of film negatives on warm off-white paper, one print with a signal-orange border, gentle window light.",
+          "alt": "Film Presets Vol. 1: camera, prints and negatives",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A flat, unedited-looking photograph of a quiet coastal street at golden hour: low contrast, slightly grey and washed out, a parked bicycle against a pale wall, no signs or text.",
+          "alt": "Before: an unedited coastal street photo",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "The same quiet coastal street at golden hour, now graded with warm film colour: soft creamy highlights, gentle greens, a parked bicycle against a pale wall, no signs or text.",
+          "alt": "After: the same photo with Film Presets Vol. 1",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "preset"
+    },
+    {
+      "slug": "film-presets-vol-2",
+      "name": "Film Presets Vol. 2: Night",
+      "description_html": "<p>Sixteen grades for city lights, blue hour and low-light interiors, with clean blacks and colour that doesn't turn to mud.</p><h3>What's inside</h3><ul><li>16 presets for Lightroom Classic and Lightroom on mobile</li><li>DNG versions for the free mobile app</li></ul><h3>How to use</h3><p>Shoot a stop under, apply the preset, then lift shadows to taste.</p>",
+      "price": 32,
+      "sale_price": null,
+      "categories": [
+        "presets"
+      ],
+      "tags": [
+        "new"
+      ],
+      "attributes": {
+        "format": [
+          "Lightroom",
+          "DNG"
+        ],
+        "software": [
+          "Lightroom Classic",
+          "Lightroom Mobile"
+        ],
+        "presets": "16 presets",
+        "file_size": "9 MB",
+        "version": "1.0",
+        "last_updated": "November 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A still life at dusk on a dark slate desk: a mirrorless camera, two night photo prints with deep blue and amber tones, a small signal-orange lamp glowing softly, no text.",
+          "alt": "Film Presets Vol. 2: Night, camera and night prints",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A flat, unedited-looking night photograph of a rainy city crossing: muddy colours, low contrast, blurred car lights, no signs or readable text.",
+          "alt": "Before: an unedited night street photo",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "The same rainy city crossing at night, graded with clean blacks, teal shadows and warm amber lights, crisp reflections, no signs or readable text.",
+          "alt": "After: the same photo with Film Presets Vol. 2",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "preset"
+    },
+    {
+      "slug": "soft-portrait-presets",
+      "name": "Soft Portrait Presets",
+      "description_html": "<p>Twelve gentle grades for portraits in window light and open shade, with true skin tones and soft contrast.</p><h3>What's inside</h3><ul><li>12 presets for Lightroom Classic and Lightroom on mobile</li><li>DNG versions</li></ul>",
+      "price": 28,
+      "sale_price": null,
+      "categories": [
+        "presets"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "Lightroom",
+          "DNG"
+        ],
+        "software": [
+          "Lightroom Classic",
+          "Lightroom Mobile"
+        ],
+        "presets": "12 presets",
+        "file_size": "7 MB",
+        "version": "2.0",
+        "last_updated": "July 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three portrait photo prints of a model seen from behind and in profile with hair covering the face, warm soft window light, arranged on warm off-white paper beside a sprig of dried grass, no faces shown.",
+          "alt": "Soft Portrait Presets prints on a table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "grain-dust-overlays",
+      "name": "Grain & Dust Overlays",
+      "description_html": "<p>Forty scanned film grain and dust textures to lay over photos and illustrations, from fine 35 mm grain to heavy darkroom dust.</p><h3>What's inside</h3><ul><li>40 overlays as 6K PNG files</li><li>A Photoshop action that applies them non-destructively</li></ul>",
+      "price": 18,
+      "sale_price": null,
+      "categories": [
+        "presets"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "PNG",
+          "PSD"
+        ],
+        "software": [
+          "Adobe Photoshop",
+          "Procreate"
+        ],
+        "file_size": "1.2 GB",
+        "version": "1.0",
+        "last_updated": "March 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A macro photograph of black paper dusted with fine white film grain and specks, one corner of a signal-orange sheet peeking in, high detail, no text.",
+          "alt": "Grain & Dust Overlays: a close-up of film grain texture",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "marl-grotesk",
+      "name": "Marl Grotesk",
+      "description_html": "<p>A warm, slightly squarish grotesk for interfaces and identities, drawn in eight weights with a generous x-height and calm figures.</p><h3>The family</h3><ul><li>Regular: one weight with its italic</li><li>Family: eight weights with italics</li></ul><h3>Features</h3><ul><li>Tabular and old-style figures</li><li>Latin Extended, 420 languages</li><li>Variable font included with the Family</li></ul><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 45,
+      "sale_price": null,
+      "categories": [
+        "fonts"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "OTF",
+          "WOFF2"
+        ],
+        "style_count": "Up to 16 styles",
+        "version": "1.2",
+        "last_updated": "September 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 30,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 110,
+              "color": null
+            }
+          ]
+        },
+        {
+          "name": "Styles",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Regular",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Family",
+              "price": 60,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "type-starter-pack"
+      ],
+      "cross_sells": [
+        {
+          "product": "type-pairing-field-guide",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A sculptural still life of large abstract black geometric shapes resembling fragments of curves and stems, carved from matte card, standing on warm off-white paper with soft shadows, one small signal-orange disc, no letters, numbers or readable characters.",
+          "alt": "Marl Grotesk: abstract letterform shapes in black card",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Close-up of metal type sorts lying on their sides on a wooden tray, their printing faces turned away, warm light, one sort painted signal orange, no readable characters.",
+          "alt": "Metal type sorts from the side",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "tessel-serif",
+      "name": "Tessel Serif",
+      "description_html": "<p>A sturdy text serif with sharp wedge serifs, made for long reading on screens and in print.</p><h3>The family</h3><ul><li>Six weights with italics</li></ul><h3>Features</h3><ul><li>Small caps and ligatures</li><li>Latin Extended</li></ul><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 39,
+      "sale_price": null,
+      "categories": [
+        "fonts"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "OTF",
+          "WOFF2"
+        ],
+        "style_count": "12 styles",
+        "version": "1.0",
+        "last_updated": "May 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 30,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 100,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "type-starter-pack"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "An abstract still life of black wedge and bracket shapes cut from heavy card, arranged like a serif's anatomy on warm grey paper with long soft shadows, no letters or readable characters.",
+          "alt": "Tessel Serif: abstract serif shapes",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "fennick-mono",
+      "name": "Fennick Mono",
+      "description_html": "<p>A friendly monospace for code, captions and data tables, with open shapes and clear zeroes.</p><h3>The family</h3><ul><li>Four weights with italics</li></ul><h3>License</h3><p>Personal covers your own projects. Commercial adds client work and paid promotion. Extended covers products you sell. The full comparison sits just below.</p>",
+      "price": 29,
+      "sale_price": null,
+      "categories": [
+        "fonts"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "OTF",
+          "WOFF2"
+        ],
+        "style_count": "8 styles",
+        "version": "2.0",
+        "last_updated": "April 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 20,
+              "color": null
+            },
+            {
+              "name": "Extended",
+              "price": 80,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A minimal still life of evenly spaced small black blocks on a grid of thin grey lines drawn on warm off-white paper, like a monospaced rhythm, one block signal orange, no letters or numbers.",
+          "alt": "Fennick Mono: an even grid of blocks",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "brume-display",
+      "name": "Brume Display",
+      "description_html": "<p>A soft, high-contrast display face for headlines and posters. Pre-order now; files arrive on release day, December 1.</p><h3>The family</h3><ul><li>Three weights with italics</li></ul>",
+      "price": 35,
+      "sale_price": null,
+      "categories": [
+        "fonts"
+      ],
+      "tags": [
+        "coming-soon"
+      ],
+      "attributes": {
+        "format": [
+          "OTF",
+          "WOFF2"
+        ],
+        "style_count": "6 styles",
+        "version": "Pre-release"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "preorder"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A misty abstract poster composition of tall black and pale grey vertical shapes with soft high-contrast curves, pinned to a warm off-white wall with one signal-orange pin, no letters or readable characters.",
+          "alt": "Brume Display: an abstract poster",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "notes-on-craft",
+      "name": "Notes on Craft",
+      "description_html": "<p>A small book about doing good work alone or in a tiny team: pricing, saying no, finishing, and keeping the joy in it. 148 pages, written over three years of studio notes.</p><h3>Inside</h3><ul><li>Part one: Taking the work</li><li>Part two: Doing the work</li><li>Part three: Letting it go</li></ul><h3>Formats</h3><p>EPUB for reading apps and a print-quality PDF.</p>",
+      "price": 18,
+      "sale_price": null,
+      "categories": [
+        "ebooks"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "format": [
+          "EPUB",
+          "PDF"
+        ],
+        "pages": "148 pages",
+        "language": "English",
+        "last_updated": "October 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "pricing-creative-work"
+      ],
+      "cross_sells": [
+        {
+          "product": "type-pairing-field-guide",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A small paperback book with a blank warm-grey cover and a signal-orange spine lying on warm off-white linen beside a tablet showing an abstract page of grey lines, morning light, no text.",
+          "alt": "Notes on Craft as a book and on a tablet",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "An open paperback seen from above, its pages filled with soft grey abstract text lines that are not readable, a pencil resting in the gutter, warm daylight.",
+          "alt": "Notes on Craft opened to a spread",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "type-pairing-field-guide",
+      "name": "The Type Pairing Field Guide",
+      "description_html": "<p>Forty pairings that work, why they work, and the three mistakes we see most often. A quick, practical reference for your desk.</p><h3>Inside</h3><ul><li>40 pairings with notes</li><li>A one-page cheat sheet</li></ul><h3>Formats</h3><p>EPUB and PDF.</p>",
+      "price": 14,
+      "sale_price": null,
+      "categories": [
+        "ebooks"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "EPUB",
+          "PDF"
+        ],
+        "pages": "64 pages",
+        "language": "English",
+        "last_updated": "August 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A slim booklet with a blank black cover and an orange corner tab on warm grey card, beside two abstract sculptural shapes, one rounded and one sharp, suggesting contrast, no text.",
+          "alt": "The Type Pairing Field Guide booklet",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "pricing-creative-work",
+      "name": "Pricing Creative Work",
+      "description_html": "<p>How to price projects, products and retainers without guessing, with worksheets you can reuse for every quote.</p><h3>Inside</h3><ul><li>Seven chapters and five worksheets</li><li>A spreadsheet calculator</li></ul><h3>Formats</h3><p>PDF and a spreadsheet.</p>",
+      "price": 22,
+      "sale_price": null,
+      "categories": [
+        "ebooks"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "PDF",
+          "XLSX"
+        ],
+        "pages": "96 pages",
+        "language": "English",
+        "last_updated": "September 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A workbook lying open on warm off-white paper with abstract grid worksheets and blank boxes, a calculator in warm grey and a signal-orange pencil, overhead view, no numbers or text.",
+          "alt": "Pricing Creative Work workbook and calculator",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "field-recordings-shoreline",
+      "name": "Field Recordings Vol. 1: Shoreline",
+      "description_html": "<p>Forty-one minutes of tide, wind and gulls recorded on the Atlantic coast at dawn, in 24-bit, ready for film, games and podcasts.</p><h3>Tracklist</h3><ol><li>First light, low tide</li><li>Pebble wash</li><li>Harbour ropes</li><li>Gulls over the breakwater</li><li>Rain on the dunes</li></ol><h3>Formats</h3><p>WAV (24-bit, 96 kHz) and MP3.</p>",
+      "price": 15,
+      "sale_price": null,
+      "categories": [
+        "sound"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "WAV",
+          "MP3"
+        ],
+        "tracks": "24 tracks",
+        "length": "41 min",
+        "file_size": "2.1 GB",
+        "last_updated": "July 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 25,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A portable audio recorder with a furry windscreen standing on a weathered wooden post at a misty shoreline at dawn, soft pastel light, a signal-orange cable coiled at the base, no text or logos.",
+          "alt": "Field Recordings Vol. 1: Shoreline, a recorder at the coast",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "lofi-drum-kit",
+      "name": "Lo-fi Drum Kit",
+      "description_html": "<p>Two hundred one-shots and loops recorded on a tired old kit through tape, for beats that feel lived-in.</p><h3>What's inside</h3><ul><li>160 one-shots and 40 loops</li><li>A drum rack for Ableton Live</li></ul>",
+      "price": 19,
+      "sale_price": null,
+      "categories": [
+        "sound"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "WAV"
+        ],
+        "software": [
+          "Ableton Live"
+        ],
+        "tracks": "200 sounds",
+        "file_size": "780 MB",
+        "last_updated": "June 2026"
+      },
+      "options": [
+        {
+          "name": "License",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Personal",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Commercial",
+              "price": 30,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A worn snare drum and a cassette tape recorder on a warm off-white rug, a pair of drumsticks crossed on top and a signal-orange cassette, soft studio light, no text or logos.",
+          "alt": "Lo-fi Drum Kit: a snare drum and tape recorder",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "ambient-textures",
+      "name": "Ambient Textures",
+      "description_html": "<p>Thirty long evolving pads and drones for scoring, meditation apps and quiet scenes.</p><h3>What's inside</h3><ul><li>30 loops, two to six minutes each</li></ul>",
+      "price": 24,
+      "sale_price": null,
+      "categories": [
+        "sound"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "WAV"
+        ],
+        "tracks": "30 tracks",
+        "length": "96 min",
+        "file_size": "3.4 GB",
+        "last_updated": "February 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Soft abstract waves of light grey fabric draped on warm off-white paper with a single signal-orange thread running through it, calm diffused light, no text.",
+          "alt": "Ambient Textures: soft draped fabric",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "type-foundations",
+      "name": "Type Foundations",
+      "description_html": "<p>Six weeks from first principles to confident layouts. Learn to pick, pair and set type for screens and print, with short lessons and one project you'll actually use.</p><h3>Getting started</h3><p>The tools, the vocabulary and the habits that make everything else easier.</p><ul><li>Welcome and how the course works (4 min)</li><li>Anatomy of a letter (12:40)</li><li>Setting up your workspace (8 min)</li></ul><h3>Choosing type</h3><p>How to read a specimen and what to look for.</p><ul><li>Reading a specimen (14 min)</li><li>Pairing faces with contrast (18 min)</li><li>Licenses, explained (9 min)</li></ul><h3>Setting text</h3><p>Measure, leading and rhythm, on screen and on paper.</p><ul><li>Measure, leading and rhythm (22 min)</li><li>Hierarchy without shouting (16 min)</li><li>Type on small screens (13 min)</li></ul><h3>Final project</h3><ul><li>The brief (6 min)</li><li>Review and feedback (11 min)</li></ul>",
+      "price": 149,
+      "sale_price": null,
+      "categories": [
+        "courses"
+      ],
+      "tags": [
+        "bestseller"
+      ],
+      "attributes": {
+        "format": [
+          "Video",
+          "Workbook PDF"
+        ],
+        "lessons": "11 lessons",
+        "duration": "2 h 13 min",
+        "level": "Beginner",
+        "access": "Lifetime",
+        "language": "English"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "creator-bundle"
+      ],
+      "cross_sells": [
+        {
+          "product": "type-pairing-field-guide",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A bright desk scene from above: a laptop showing an abstract video lesson frame with a black shape and an orange progress bar, a printed workbook with abstract grey lines, a cup of tea, warm off-white surface, no text.",
+          "alt": "Type Foundations: a lesson on a laptop with the workbook",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Hands sketching abstract letter-like curves with a black brush pen on layout paper, out-of-focus, no readable letters, soft daylight, an orange ruler at the edge.",
+          "alt": "Sketching shapes during a Type Foundations lesson",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "course"
+    },
+    {
+      "slug": "lightroom-color-grading",
+      "name": "Colour Grading in Lightroom",
+      "description_html": "<p>A focused course on making colour decisions on purpose: white balance, tone curves, split toning and building your own presets.</p><h3>Seeing colour</h3><ul><li>Light, white balance and skin (15 min)</li><li>The tone curve without fear (19 min)</li></ul><h3>Grading</h3><ul><li>Colour harmony in practice (21 min)</li><li>Split toning and colour grading (17 min)</li></ul><h3>Your presets</h3><ul><li>Building and naming presets (12 min)</li><li>Batch workflows (10 min)</li></ul>",
+      "price": 99,
+      "sale_price": null,
+      "categories": [
+        "courses"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "Video",
+          "Practice RAW files"
+        ],
+        "lessons": "6 lessons",
+        "duration": "1 h 34 min",
+        "level": "Intermediate",
+        "access": "Lifetime",
+        "language": "English"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "film-presets-vol-1",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A colour-calibrated monitor showing an abstract photo-editing view with colour wheels and soft gradient blocks but no text or interface words, a camera beside it on a warm grey desk, an orange colour card leaning on the screen.",
+          "alt": "Colour Grading in Lightroom on a monitor",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "course"
+    },
+    {
+      "slug": "brand-in-a-weekend-workshop",
+      "name": "Live Workshop: Brand in a Weekend",
+      "description_html": "<p>Two live sessions with Mara, twelve people, one finished brand each. The November cohort is full; join the list for the next one.</p><h3>Saturday</h3><ul><li>Positioning in an hour (60 min)</li><li>Logo and type sprint (90 min)</li></ul><h3>Sunday</h3><ul><li>Colour and system (60 min)</li><li>Critique and launch plan (90 min)</li></ul>",
+      "price": 250,
+      "sale_price": null,
+      "categories": [
+        "courses"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "Live video",
+          "Recording"
+        ],
+        "lessons": "4 sessions",
+        "duration": "5 h",
+        "level": "Intermediate",
+        "access": "Recording for 1 year"
+      },
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A small group workshop table seen from above: hands pinning abstract printed logo sketches and colour cards to a board, laptops with abstract screens, sticky notes in signal orange with nothing written on them, no faces.",
+          "alt": "Brand in a Weekend workshop table",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "course"
+    },
+    {
+      "slug": "studio-membership",
+      "name": "Studio Membership",
+      "description_html": "<p>Every template, preset, font and ebook in the shop, a new drop each month, and the commercial license on all of it. One subscription, cancel any time.</p><h3>What members get</h3><ul><li>Everything in the shop, now and later</li><li>Commercial license on every file</li><li>A new drop on the first of every month</li><li>Members-only office hours, once a month</li></ul>",
+      "price": 15,
+      "sale_price": null,
+      "categories": [
+        "bundles"
+      ],
+      "tags": [],
+      "attributes": {
+        "format": [
+          "Figma",
+          "PDF",
+          "Lightroom",
+          "OTF"
+        ],
+        "access": "While you're a member",
+        "last_updated": "November 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Monthly",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 15,
+          "trial_days": 7
+        },
+        {
+          "name": "Yearly",
+          "interval": "yearly",
+          "interval_count": 1,
+          "price": 129,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A generous overhead spread of the studio's whole range on warm off-white paper: printed layouts, a small book with an orange spine, photo prints, abstract type shapes and a recorder, all neatly arranged in a grid, no text.",
+          "alt": "Studio Membership: everything in the shop laid out",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A wooden shelf in a bright studio holding neatly stacked folders, books with blank spines and a signal-orange box, a plant and a lamp, calm and tidy, no text.",
+          "alt": "A tidy studio shelf",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "membership"
+    },
+    {
+      "slug": "creator-bundle",
+      "name": "The Complete Creator Bundle",
+      "description_html": "<p>Brand Kit Pro, the Pitch Deck System, Film Presets Vol. 1 and Type Foundations together, with the commercial license, for a good deal less.</p><h3>In the bundle</h3><ul><li>Brand Kit Pro</li><li>Pitch Deck System</li><li>Film Presets Vol. 1</li><li>Type Foundations</li></ul>",
+      "price": 289,
+      "sale_price": 199,
+      "categories": [
+        "bundles"
+      ],
+      "tags": [
+        "sale",
+        "bundle"
+      ],
+      "attributes": {
+        "format": [
+          "Figma",
+          "Keynote",
+          "Lightroom",
+          "Video"
+        ],
+        "last_updated": "November 2026"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "brand-kit-pro",
+          "quantity": 1
+        },
+        {
+          "product": "pitch-deck-system",
+          "quantity": 1
+        },
+        {
+          "product": "film-presets-vol-1",
+          "quantity": 1
+        },
+        {
+          "product": "type-foundations",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Four objects arranged in a fan on warm off-white paper: a stack of printed layouts, a slide printout, a photo print with warm colour and a workbook, tied together with a signal-orange paper band, soft shadows, no text.",
+          "alt": "The Complete Creator Bundle, tied together",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "type-starter-pack",
+      "name": "Type Starter Pack",
+      "description_html": "<p>Two of our families and the field guide that explains how to use them together.</p><h3>In the bundle</h3><ul><li>Marl Grotesk (Regular)</li><li>Tessel Serif</li><li>The Type Pairing Field Guide</li></ul>",
+      "price": 98,
+      "sale_price": 79,
+      "categories": [
+        "bundles",
+        "fonts"
+      ],
+      "tags": [
+        "bundle"
+      ],
+      "attributes": {
+        "format": [
+          "OTF",
+          "WOFF2",
+          "PDF"
+        ]
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "marl-grotesk",
+          "quantity": 1
+        },
+        {
+          "product": "tessel-serif",
+          "quantity": 1
+        },
+        {
+          "product": "type-pairing-field-guide",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "about",
+      "title": "About the studio",
+      "template": "about",
+      "content_html": "<p>Grain &amp; Gutter is a two-person studio in Hudson, New York. Mara Lind draws type and builds templates; Ezra Vale shoots film, records sound and edits everything twice. We started selling the tools we made for client work in 2019, and now that's most of what we do.</p><p>Everything here is something we use ourselves. Templates come with real structure, not filler. Presets come from our own film scans. Fonts are drawn here and tested in real layouts before they ship.</p><h3>How we work</h3><p>We release slowly, update often and answer every email ourselves. When we improve a file, everyone who bought it gets the new version.</p><h3>Say hello</h3><p>Write to hello@grainandgutter.example. We read everything.</p>"
+    },
+    {
+      "slug": "licenses",
+      "title": "Licenses",
+      "template": "licenses",
+      "content_html": "<p>Every template, font and sound comes with one of three licenses. Pick the one that covers how you'll use it; you can upgrade later and pay only the difference.</p><h3>Personal</h3><p>For your own projects that you don't sell or use to promote a business: a wedding invitation, a personal portfolio, a gift.</p><h3>Commercial</h3><p>For client work, your business and paid promotion, including up to 5,000 sold copies of something you make with it.</p><h3>Extended</h3><p>For products you sell at any volume, apps and templates for resale where our files are part of what you sell.</p><p>Questions about a project? Email us before you buy and we'll tell you which license fits.</p>"
+    },
+    {
+      "slug": "faq",
+      "title": "Questions",
+      "template": null,
+      "content_html": "<h3>How do I get my files?</h3><p>Right after payment you get an email with a link to your downloads page, and the same link is on your order in your account.</p><h3>Do I get updates?</h3><p>Yes. Your downloads page always has the latest version, and we email you when something important changes.</p><h3>Which license do I need?</h3><p>See the license page, or write to us with your project and we'll tell you.</p><h3>Can I get a refund?</h3><p>If a file doesn't work for you, write within 14 days and we'll fix it or refund you.</p>"
+    },
+    {
+      "slug": "delivery",
+      "title": "Delivery",
+      "template": null,
+      "content_html": "<p>Everything in the shop is digital. There's nothing to ship and nothing to wait for.</p><h3>Instant download</h3><p>Your downloads page opens the moment your payment goes through, and we email you its link. Files open through short-lived links, so keep the email or sign in to your account to download again.</p><h3>Courses and membership</h3><p>Course lessons and membership files are on the same downloads page, and stay there while your access lasts.</p>"
+    },
+    {
+      "slug": "contact",
+      "title": "Contact",
+      "template": null,
+      "content_html": "<p>We're a small studio and we answer every email ourselves, usually within a day.</p><p>Email: hello@grainandgutter.example<br />Phone: +1 (518) 555-0142, weekdays 10 to 4 Eastern</p><p>Grain &amp; Gutter, 77 Quill Lane, Studio 4, Hudson, NY 12534</p>"
+    }
+  ],
+  "blog": {
+    "slug": "journal",
+    "title": "Journal",
+    "posts": [
+      {
+        "slug": "how-we-built-brand-kit-pro",
+        "title": "How we built Brand Kit Pro",
+        "date": "2026-10-14",
+        "tags": [
+          "Templates",
+          "Process"
+        ],
+        "content_html": "<p>Brand Kit Pro started as the folder we copied at the start of every client project. Version two took a year: we rebuilt every layout on one component library, so a colour change takes seconds, not afternoons.</p><h3>What changed</h3><ul><li>Every layout now uses variables for colour and type</li><li>Guidelines pages build themselves from the system</li><li>Print exports are set up once, correctly</li></ul><p>If you bought version one, your downloads page already has version two.</p>",
+        "image": {
+          "prompt": "A wide overhead shot of a messy-but-beautiful work-in-progress desk: printed layout drafts with abstract blocks, swatch cards, a cutting mat and a signal-orange marker, warm off-white surface, no text.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "five-type-pairings",
+        "title": "Five type pairings we keep coming back to",
+        "date": "2026-09-28",
+        "tags": [
+          "Type"
+        ],
+        "content_html": "<p>Pairing type is mostly about contrast with a reason. Here are five pairings we use again and again, and what makes each one work.</p><h3>1. A grotesk with a sturdy serif</h3><p>Marl Grotesk for headings, Tessel Serif for reading. Different shapes, similar proportions.</p><h3>2. One family, two widths</h3><p>Less risk, more rhythm.</p><p>The full list, with the three mistakes we see most, is in The Type Pairing Field Guide.</p>",
+        "image": {
+          "prompt": "A wide still life of two contrasting abstract sculptural forms, one rounded black shape and one sharp warm-grey wedge, side by side on warm off-white paper with soft shadows and a thin signal-orange line between them, no letters.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "recording-the-shoreline",
+        "title": "Recording the shoreline at 5 a.m.",
+        "date": "2026-08-09",
+        "tags": [
+          "Sound",
+          "Field notes"
+        ],
+        "content_html": "<p>Ezra spent nine mornings on the coast for Shoreline. The best sound came before sunrise, when the wind drops and the gulls haven't started arguing.</p><h3>The kit</h3><ul><li>A small field recorder and a pair of omni mics</li><li>A windscreen that looks like a small animal</li><li>A thermos</li></ul><p>All 24 tracks are in Field Recordings Vol. 1.</p>",
+        "image": {
+          "prompt": "A wide misty dawn seascape with a small recording tripod silhouetted on the rocks, soft pastel pink and grey sky, a signal-orange cable trailing over the stones, calm and quiet, no people visible, no text.",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Shop",
+        "type": "url",
+        "value": "/products",
+        "items": [
+          {
+            "name": "Templates",
+            "type": "category",
+            "value": "templates",
+            "items": []
+          },
+          {
+            "name": "Presets",
+            "type": "category",
+            "value": "presets",
+            "items": []
+          },
+          {
+            "name": "Fonts",
+            "type": "category",
+            "value": "fonts",
+            "items": []
+          },
+          {
+            "name": "Ebooks",
+            "type": "category",
+            "value": "ebooks",
+            "items": []
+          },
+          {
+            "name": "Sound",
+            "type": "category",
+            "value": "sound",
+            "items": []
+          },
+          {
+            "name": "Courses",
+            "type": "category",
+            "value": "courses",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Membership",
+        "type": "product",
+        "value": "studio-membership",
+        "items": []
+      },
+      {
+        "name": "Bundles",
+        "type": "category",
+        "value": "bundles",
+        "items": []
+      },
+      {
+        "name": "Journal",
+        "type": "url",
+        "value": "/blogs/journal",
+        "items": []
+      },
+      {
+        "name": "About",
+        "type": "page",
+        "value": "about",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Licenses",
+        "type": "page",
+        "value": "licenses",
+        "items": []
+      },
+      {
+        "name": "Questions",
+        "type": "page",
+        "value": "faq",
+        "items": []
+      },
+      {
+        "name": "Delivery",
+        "type": "page",
+        "value": "delivery",
+        "items": []
+      },
+      {
+        "name": "Contact",
+        "type": "page",
+        "value": "contact",
+        "items": []
+      },
+      {
+        "name": "Journal",
+        "type": "url",
+        "value": "/blogs/journal",
+        "items": []
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "portrait",
+      "prompt": "An environmental studio portrait of two designers at a large shared desk seen from behind and slightly to the side, faces turned away toward a wall of pinned abstract prints, warm off-white walls, black and warm-grey clothing, one signal-orange stool, soft north light, no faces visible, no text.",
+      "alt": "Mara and Ezra at their shared desk, looking over a wall of pinned prints",
+      "size": "1024x1024",
+      "use": "home `hero` (creator_hero) setting `portrait`; home `creator` and page.about `profile` (creator_profile) setting `portrait`"
+    },
+    {
+      "key": "freebie",
+      "prompt": "A slim printed starter guide with a blank warm-grey cover and a signal-orange corner, lying at a slight angle on warm off-white paper with a black pen, soft shadow, no text.",
+      "alt": "The free starter guide: a slim grey booklet with an orange corner, beside a black pen",
+      "size": "1024x1024",
+      "use": "footer group `newsletter` (creator_newsletter) setting `image` (the freebie cover)"
+    },
+    {
+      "key": "about-studio",
+      "prompt": "A wide calm shot of a bright two-person design studio: a long oak desk with two monitors showing abstract shapes, pinned abstract prints on the wall, shelves of blank-spined books, a signal-orange lamp, plants, no people's faces, no text.",
+      "alt": "The studio in Hudson: a long desk with two screens, pinned prints, full shelves and an orange lamp",
+      "size": "1536x1024",
+      "use": "page.about body: an image block after the first paragraph of the About page (content_html), once uploaded"
+    }
+  ],
+  "section_content": [
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "eyebrow": "Templates · Type · Sound",
+          "heading": "Tools for people who make things.",
+          "highlight": "make things",
+          "text": "Templates, presets, fonts and courses from a two-person studio. Everything downloads the moment you pay.",
+          "secondary_label": "Join the studio",
+          "secondary_href": "/products/studio-membership",
+          "creator_name": "Mara Lind & Ezra Vale",
+          "creator_role": "Grain & Gutter, Hudson NY",
+          "portrait": {
+            "$image": "portrait"
+          }
+        },
+        "new-releases": {
+          "meta": "Format"
+        },
+        "best-sellers": {
+          "meta": "Format"
+        },
+        "bundle": {
+          "product": "creator-bundle",
+          "items": {
+            "from": "products",
+            "products": [
+              "brand-kit-pro",
+              "pitch-deck-system",
+              "film-presets-vol-1",
+              "type-foundations"
+            ]
+          }
+        },
+        "membership": {
+          "product": "studio-membership",
+          "intro": "Everything in the shop, and a new drop each month.",
+          "perks": [
+            {
+              "text": "Everything in the shop, now and later"
+            },
+            {
+              "text": "Commercial license on every file"
+            },
+            {
+              "text": "A new drop on the first of every month"
+            },
+            {
+              "text": "Cancel any time"
+            }
+          ]
+        },
+        "creator": {
+          "page": "about",
+          "name": "Mara Lind & Ezra Vale",
+          "role": "Type, templates, film and sound",
+          "bio": "We make the tools we wish we had when we started, and we use every one of them ourselves.",
+          "portrait": {
+            "$image": "portrait"
+          },
+          "facts": [
+            {
+              "value": "2019",
+              "label": "selling since"
+            },
+            {
+              "value": "27",
+              "label": "products made"
+            }
+          ],
+          "links": [
+            {
+              "label": "Free line icons",
+              "href": "/products/free-line-icons"
+            },
+            {
+              "label": "Read the journal",
+              "href": "/blogs/journal"
+            }
+          ]
+        },
+        "kind-words": {
+          "quotes": [
+            {
+              "quote": "Brand Kit Pro saved me a week on my first client project.",
+              "name": "Jo P.",
+              "role": "Freelance designer"
+            },
+            {
+              "quote": "Clear, generous and beautifully made. The course finally made type click for me.",
+              "name": "Sam O.",
+              "role": "Type Foundations student"
+            },
+            {
+              "quote": "I joined for the presets and stayed for the monthly drops.",
+              "name": "Lee A.",
+              "role": "Member since 2025"
+            },
+            {
+              "quote": "Everything arrives instantly and the files are tidy.",
+              "name": "Ana S.",
+              "role": "Studio owner"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.about"
+      ],
+      "sections": {
+        "profile": {
+          "portrait": {
+            "$image": "portrait"
+          }
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "licenses": {
+          "tiers": [
+            {
+              "note": "For your own projects"
+            },
+            {
+              "note": "For client work and your business",
+              "popular": "yes"
+            },
+            {
+              "note": "For products you sell"
+            }
+          ],
+          "rows": [
+            {
+              "label": "Personal projects",
+              "a": "yes",
+              "b": "yes",
+              "c": "yes"
+            },
+            {
+              "label": "Client work",
+              "a": "no",
+              "b": "yes",
+              "c": "yes"
+            },
+            {
+              "label": "Paid ads and social",
+              "a": "no",
+              "b": "yes",
+              "c": "yes"
+            },
+            {
+              "label": "Items for sale",
+              "a": "no",
+              "b": "Up to 5,000",
+              "c": "Unlimited"
+            },
+            {
+              "label": "Templates and apps for resale",
+              "a": "no",
+              "b": "no",
+              "c": "yes"
+            }
+          ],
+          "terms_label": "Read the full license",
+          "terms_href": "/pages/licenses"
+        },
+        "included": {
+          "items": [
+            {
+              "text": "Free updates to this version"
+            },
+            {
+              "text": "Instant download after payment"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.licenses",
+        "product.preset"
+      ],
+      "sections": {
+        "licenses": {
+          "rows": [
+            {
+              "label": "Personal projects",
+              "a": "yes",
+              "b": "yes",
+              "c": "yes"
+            },
+            {
+              "label": "Client work",
+              "a": "no",
+              "b": "yes",
+              "c": "yes"
+            },
+            {
+              "label": "Paid ads and social",
+              "a": "no",
+              "b": "yes",
+              "c": "yes"
+            },
+            {
+              "label": "Items for sale",
+              "a": "no",
+              "b": "Up to 5,000",
+              "c": "Unlimited"
+            },
+            {
+              "label": "Templates and apps for resale",
+              "a": "no",
+              "b": "no",
+              "c": "yes"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "product.course"
+      ],
+      "sections": {
+        "instructor": {
+          "name": "Mara Lind",
+          "role": "Type designer and teacher",
+          "bio": "Mara has drawn type for studios and publishers for twelve years and teaches it in short, practical steps.",
+          "portrait": {
+            "$image": "portrait"
+          }
+        },
+        "kind-words": {
+          "quotes": [
+            {
+              "quote": "Clear, generous and beautifully made. The course finally made type click for me.",
+              "name": "Sam O.",
+              "role": "Type Foundations student"
+            },
+            {
+              "quote": "Everything arrives instantly and the files are tidy.",
+              "name": "Ana S.",
+              "role": "Studio owner"
+            }
+          ]
+        },
+        "faq": {
+          "items": [
+            {
+              "question": "How long do I have access?",
+              "answer": "For as long as the course exists, including updates."
+            },
+            {
+              "question": "Is there feedback?",
+              "answer": "Yes, on the final project, from Mara."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "product.membership"
+      ],
+      "sections": {
+        "plans": {
+          "intro": "Everything in the shop, and a new drop each month.",
+          "perks": [
+            {
+              "text": "Everything in the shop, now and later"
+            },
+            {
+              "text": "Commercial license on every file"
+            },
+            {
+              "text": "A new drop on the first of every month"
+            },
+            {
+              "text": "Cancel any time"
+            }
+          ]
+        },
+        "faq": {
+          "items": [
+            {
+              "question": "Can I cancel?",
+              "answer": "Any time, from your account. Your files stay available until the period ends."
+            },
+            {
+              "question": "Do I keep the files?",
+              "answer": "Files keep working; downloads and updates need an active membership."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "announcement": {
+          "text": "Film Presets Vol. 1 is 25% off this week",
+          "link_label": "Shop presets",
+          "link_href": "/categories/presets"
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "newsletter": {
+          "perks": [
+            {
+              "text": "A free starter guide when you join"
+            },
+            {
+              "text": "New releases first"
+            }
+          ],
+          "image": {
+            "$image": "freebie"
+          }
+        },
+        "promises": {
+          "items": [
+            {
+              "icon": "bolt",
+              "title": "Instant download",
+              "text": "Your files arrive by email the moment you pay."
+            },
+            {
+              "icon": "refresh",
+              "title": "Free updates",
+              "text": "Your downloads page always has the latest version."
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "theme_settings_notes": "After import (the section settings are in section_content). THEME SETTINGS: no social links (only real URLs of the demo brand's own accounts would go there, and it has none); leave the brand announcement empty, since the header group's announcement section carries it. ABOUT PAGE: home_images 'about-studio' goes in the About page's body (content_html), as an image after the first paragraph, once uploaded. PRODUCT DATA: the 'Preview' attribute stays empty unless real sample files (mp3, mp4, pdf) are uploaded to the store's files: then put each file's CDN URL (under 100 characters) in the product's Preview value (e.g. two clips on field-recordings-shoreline, a trailer on type-foundations, a sample PDF on notes-on-craft) and the previews section appears. free-line-icons and type-starter-pack have no images on purpose: the theme draws their type covers. The kind-words quotes (home and product.course) are fictional, for the demo store only. APPS: the digital-delivery app (digital_downloads) should be installed and deliverables (links are fine for a demo) added to a few products, so test orders show the downloads email and page."
+}

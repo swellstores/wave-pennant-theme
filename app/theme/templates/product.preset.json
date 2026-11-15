@@ -1,0 +1,72 @@
+{
+  "title": "Presets and actions",
+  "sections": [
+    {
+      "id": "showcase",
+      "type": "product_showcase",
+      "props": {
+        "product": "current",
+        "gallery": "stage",
+        "ratio": "square",
+        "chips": "Software, Format",
+        "addons": { "from": "cross_sells", "limit": 2 },
+        "pairs": { "from": "up_sells", "limit": 3 },
+        "delivery_title": "Instant download",
+        "delivery_text": "Your files arrive by email the moment you pay.",
+        "description": "full"
+      }
+    },
+    {
+      "id": "before-after",
+      "type": "before_after",
+      "props": {
+        "product": "current",
+        "heading": "Before and after",
+        "pairs": "every photo after the cover",
+        "before_label": "Before",
+        "after_label": "After",
+        "ratio": "portrait",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "licenses",
+      "type": "license_compare",
+      "props": {
+        "product": "current",
+        "heading": "Choose your license",
+        "layout": "cards",
+        "tiers": [],
+        "rows": []
+      }
+    },
+    {
+      "id": "included",
+      "type": "whats_included",
+      "props": {
+        "product": "current",
+        "heading": "What's included",
+        "facts": [
+          { "attribute": "Software", "icon": "app" }, { "attribute": "Format", "icon": "file" }, { "attribute": "Presets", "icon": "frame" },
+          { "attribute": "File size", "icon": "drive" }, { "attribute": "Version", "icon": "tag" }
+        ],
+        "others": "show",
+        "items": [],
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "related",
+      "type": "product_shelf",
+      "props": {
+        "heading": "More like this",
+        "link_label": "See everything",
+        "link_href": "/products",
+        "products": { "from": "related", "limit": 4 },
+        "columns": "4",
+        "ratio": "square",
+        "meta": "Software"
+      }
+    }
+  ]
+}

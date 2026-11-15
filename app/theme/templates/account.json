@@ -1,0 +1,20 @@
+{
+  "title": "Account",
+  "sections": [
+    {
+      "id": "account",
+      "type": "account_view",
+      "props": {
+        "account": "current"
+      }
+    },
+    {
+      "id": "downloads",
+      "type": "account_downloads",
+      "props": {
+        "account": "current",
+        "embed": "show"
+      }
+    }
+  ]
+}

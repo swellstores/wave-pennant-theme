@@ -1,0 +1,59 @@
+{
+  "fields": [
+    {
+      "type": "field_group",
+      "label": "Product cards",
+      "description": "How every product card looks, on every shelf, list and search.",
+      "fields": [
+        {
+          "id": "card_second_photo", "label": "Show the second photo on hover", "type": "toggle", "default": true,
+          "description": "A sample page or a detail, when the product has a second photo."
+        },
+        {
+          "id": "card_badges", "label": "Badges on the photo", "type": "toggle", "default": true,
+          "description": "Sale, free, bundle and membership."
+        },
+        {
+          "id": "card_from_price", "label": "Say From before the price of products with choices", "type": "toggle", "default": true,
+          "description": "Such as license tiers at different prices: From $19."
+        },
+        {
+          "id": "card_add", "label": "Quick add", "type": "toggle", "default": true,
+          "description": "A product with nothing to choose goes to the cart in one click; any other gets a Choose options link."
+        },
+        {
+          "id": "card_rating", "label": "Star rating", "type": "toggle", "default": true,
+          "description": "Shown when a reviews app gives products a rating."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Licenses",
+      "description": "License tiers are one product option with a choice per tier, each priced by its variant.",
+      "fields": [
+        {
+          "id": "license_option", "label": "License option", "type": "text", "default": "License",
+          "description": "The option's name on your products. The product page links to the license comparison, which shows its tiers side by side."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Product page",
+      "fields": [
+        {
+          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": false,
+          "description": "Turn on when shoppers buy more than one, such as seats for a team."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Header",
+      "fields": [
+        { "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true }
+      ]
+    }
+  ]
+}

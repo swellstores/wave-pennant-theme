@@ -1,0 +1,112 @@
+{
+  "title": "Course",
+  "sections": [
+    {
+      "id": "showcase",
+      "type": "product_showcase",
+      "props": {
+        "product": "current",
+        "gallery": "stage",
+        "ratio": "wide",
+        "chips": "Level, Duration",
+        "addons": {
+          "from": "cross_sells",
+          "limit": 2
+        },
+        "pairs": {
+          "from": "up_sells",
+          "limit": 3
+        },
+        "delivery_title": "Start right away",
+        "delivery_text": "Your access arrives by email the moment you pay.",
+        "description": "opening"
+      }
+    },
+    {
+      "id": "previews",
+      "type": "media_preview",
+      "props": {
+        "product": "current",
+        "attributes": "Preview, Trailer, Sample",
+        "heading": "",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "outline",
+      "type": "course_outline",
+      "props": {
+        "product": "current",
+        "heading": "What you'll learn",
+        "facts": "Duration, Level, Access",
+        "open": "first"
+      }
+    },
+    {
+      "id": "included",
+      "type": "whats_included",
+      "props": {
+        "product": "current",
+        "heading": "What's included",
+        "facts": [
+          {
+            "attribute": "Lessons",
+            "icon": "play"
+          },
+          {
+            "attribute": "Duration",
+            "icon": "clock"
+          },
+          {
+            "attribute": "Level",
+            "icon": "bars"
+          },
+          {
+            "attribute": "Access",
+            "icon": "infinity"
+          },
+          {
+            "attribute": "Format",
+            "icon": "file"
+          },
+          {
+            "attribute": "Language",
+            "icon": "globe"
+          }
+        ],
+        "others": "hide",
+        "items": [],
+        "tone": "muted"
+      }
+    },
+    {
+      "id": "instructor",
+      "type": "creator_profile",
+      "props": {
+        "page": "about",
+        "eyebrow": "Your teacher",
+        "link_label": "Read more",
+        "links": [],
+        "facts": [],
+        "social": "show",
+        "layout": "split"
+      }
+    },
+    {
+      "id": "kind-words",
+      "type": "quote_wall",
+      "props": {
+        "heading": "From students",
+        "quotes": []
+      }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "props": {
+        "heading": "Questions",
+        "items": []
+      }
+    }
+  ]
+}

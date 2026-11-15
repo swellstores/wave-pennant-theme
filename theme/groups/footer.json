@@ -1,0 +1,37 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": [
+    {
+      "id": "newsletter",
+      "type": "creator_newsletter",
+      "props": {
+        "heading": "New work, first.",
+        "text": "New releases and notes, now and then, straight to your inbox.",
+        "perks": [],
+        "note": "No spam. Unsubscribe any time.",
+        "tone": "highlight"
+      }
+    },
+    {
+      "id": "promises",
+      "type": "assurance_strip",
+      "props": {
+        "items": [
+          { "icon": "bolt", "title": "Instant download", "text": "Your files arrive by email the moment you pay." }
+        ],
+        "auto": "show",
+        "layout": "strip",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "footer",
+      "type": "footer",
+      "props": {
+        "menu": "footer_menu",
+        "newsletter": "hide"
+      }
+    }
+  ]
+}

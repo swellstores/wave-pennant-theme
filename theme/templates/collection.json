@@ -1,0 +1,33 @@
+{
+  "title": "Collection",
+  "sections": [
+    {
+      "id": "masthead",
+      "type": "collection_masthead",
+      "props": {
+        "collection": "current",
+        "show_count": "show",
+        "show_description": "show",
+        "show_children": "show",
+        "show_image": "show"
+      }
+    },
+    {
+      "id": "products",
+      "type": "product_shelf",
+      "props": {
+        "products": {
+          "from": "collection",
+          "collection": "current",
+          "limit": 24
+        },
+        "columns": "3",
+        "ratio": "landscape",
+        "meta": "Format",
+        "filters": "show",
+        "show_sort": "show",
+        "show_count": "filtered"
+      }
+    }
+  ]
+}
