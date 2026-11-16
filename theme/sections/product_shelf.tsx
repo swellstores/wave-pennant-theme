@@ -230,7 +230,7 @@ export default function ProductShelf(p: Props) {
     ratio: Object.hasOwn(RATIOS, ratioKey) ? RATIOS[ratioKey] : RATIOS.landscape,
     meta: (p.meta ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean).slice(0, 3),
     hover: on('card_second_photo', true), badges: on('card_badges', true), from: on('card_from_price', true), quick: on('card_add', true), rating: on('card_rating', true),
-    sizes: columns === 2 ? '(max-width: 900px) 50vw, 640px' : columns === 3 ? '(max-width: 900px) 50vw, 420px' : '(max-width: 900px) 50vw, 320px',
+    sizes: columns === 2 ? '(max-width: 900px) calc(50vw - 30px), 640px' : columns === 3 ? '(max-width: 900px) calc(50vw - 30px), 420px' : '(max-width: 900px) calc(50vw - 30px), 320px',
   };
   const head = p.eyebrow || p.heading || p.link_label;
   const countText = main && p.show_count !== 'hide' && (p.show_count !== 'filtered' || chosen > 0) ? (searchPage ? (query && items.length ? t('search.results', { count: list.total, query }) : '') : t('collection.count', { count: list.total })) : '';

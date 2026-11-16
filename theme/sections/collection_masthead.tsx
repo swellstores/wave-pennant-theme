@@ -60,7 +60,7 @@ export default function CollectionMasthead(p: Props) {
           </div>
           {image ? (
             <div className="uk-media" style={{ aspectRatio: '4 / 3', borderRadius: 'var(--uk-radius-image, var(--uk-radius-lg))' }}>
-              <Image image={image} sizes="(max-width: 900px) 100vw, 40vw" priority />
+              <Image image={image} sizes="(max-width: 900px) calc(100vw - 48px), 40vw" priority />
             </div>
           ) : null}
         </div>

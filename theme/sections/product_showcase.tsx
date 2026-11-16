@@ -100,7 +100,7 @@ function Stage({ p, photos, ratio, t, own }: { p: ProductData; photos: ImageData
   return (
     <div style={{ display: 'grid', gap: 12 }}>
       <div className="uk-media" style={{ position: 'relative', aspectRatio: ratio, borderRadius: 'var(--uk-radius-image, var(--uk-radius-lg))' }}>
-        {main ? <Image image={main} sizes="(max-width: 900px) 100vw, 56vw" priority={own} variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="box" size={64} /></span>}
+        {main ? <Image image={main} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(58.6vw - 56px), 648px" priority={own} variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="box" size={64} /></span>}
         {main && t('digital.full_size') ? (
           <a href={main.url} target="_blank" rel="noopener" style={{ position: 'absolute', right: 12, bottom: 12, display: 'grid', placeItems: 'center', width: 40, height: 40, borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-surface)', color: 'var(--uk-color-ink)', boxShadow: '0 1px 2px rgba(0,0,0,.08)' }}>
             <Glyph name="expand" size={18} />
@@ -149,7 +149,7 @@ function GridPreviews({ p, photos, ratio, t, own }: { p: ProductData; photos: Im
       {photos.map((ph, i) => (
         <li key={i} style={{ gridColumn: i === 0 ? '1 / -1' : undefined }}>
           <a href={ph.url} target="_blank" rel="noopener" className="uk-media" style={{ aspectRatio: ratio, borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))' }}>
-            <Image image={ph} alt={ph.alt && ph.alt !== p.name ? ph.alt : t('digital.full_size', { number: i + 1 }) || `${p.name} ${i + 1}`} sizes={i === 0 ? '(max-width: 900px) 100vw, 56vw' : '(max-width: 900px) 50vw, 28vw'} priority={own && i === 0} variantImage={i === 0} />
+            <Image image={ph} alt={ph.alt && ph.alt !== p.name ? ph.alt : t('digital.full_size', { number: i + 1 }) || `${p.name} ${i + 1}`} sizes={i === 0 ? '(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(58.6vw - 56px), 648px' : '(max-width: 900px) 50vw, 28vw'} priority={own && i === 0} variantImage={i === 0} />
           </a>
         </li>
       ))}
