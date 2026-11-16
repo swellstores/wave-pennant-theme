@@ -4,8 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A type-led theme for selling downloads, courses and memberships",
-  "price": 250,
-  "price_interval": "once",
   "theme": {
     "storefront": {
       "app": "wave"
