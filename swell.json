@@ -4,7 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A type-led theme for selling downloads, courses and memberships",
-  "full_description": "A type-led theme for creators selling downloads, courses and memberships: previews and samples, license tiers with a clear comparison, bundles, membership plans, a creator profile, what's included and file formats, instant-delivery reassurance and the account's downloads.",
   "theme": {
     "storefront": {
       "app": "wave"
