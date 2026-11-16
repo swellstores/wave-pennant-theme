@@ -6,8 +6,8 @@
       "id": "newsletter",
       "type": "creator_newsletter",
       "props": {
-        "heading": "New work, first.",
-        "text": "New releases and notes, now and then, straight to your inbox.",
+        "heading": "Stay in touch",
+        "text": "Get new releases and updates by email.",
         "perks": [],
         "note": "No spam. Unsubscribe any time.",
         "tone": "highlight"

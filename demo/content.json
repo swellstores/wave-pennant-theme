@@ -2415,6 +2415,17 @@
           ]
         }
       }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "newsletter": {
+          "heading": "New work, first.",
+          "text": "New releases and notes, now and then, straight to your inbox."
+        }
+      }
     }
   ],
   "theme_settings_notes": "After import (the section settings are in section_content). THEME SETTINGS: no social links (only real URLs of the demo brand's own accounts would go there, and it has none); leave the brand announcement empty, since the header group's announcement section carries it. ABOUT PAGE: home_images 'about-studio' goes in the About page's body (content_html), as an image after the first paragraph, once uploaded. PRODUCT DATA: the 'Preview' attribute stays empty unless real sample files (mp3, mp4, pdf) are uploaded to the store's files: then put each file's CDN URL (under 100 characters) in the product's Preview value (e.g. two clips on field-recordings-shoreline, a trailer on type-foundations, a sample PDF on notes-on-craft) and the previews section appears. free-line-icons and type-starter-pack have no images on purpose: the theme draws their type covers. The kind-words quotes (home and product.course) are fictional, for the demo store only. APPS: the digital-delivery app (digital_downloads) should be installed and deliverables (links are fine for a demo) added to a few products, so test orders show the downloads email and page."

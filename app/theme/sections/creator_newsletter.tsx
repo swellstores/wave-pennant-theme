@@ -10,8 +10,8 @@ export const schema = {
   label: 'Creator newsletter',
   fields: [
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'heading', type: 'text', label: 'Heading', default: 'New work, first.' },
-    { id: 'text', type: 'textarea', label: 'Text', default: 'Get new releases, free resources and notes from the studio in your inbox.' },
+    { id: 'heading', type: 'text', label: 'Heading', default: 'Stay in touch' },
+    { id: 'text', type: 'textarea', label: 'Text', default: 'Get new releases and updates by email.' },
     {
       id: 'perks', type: 'list', label: 'What subscribers get (your promise)', max: 4,
       item: [{ id: 'text', type: 'text', label: 'Text' }],
