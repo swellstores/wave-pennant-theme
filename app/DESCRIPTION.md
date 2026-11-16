@@ -12,7 +12,7 @@ Pennant is a type-led theme for creators and small studios selling things people
 
 **Built around the creator.** Home opens on your headline with your products fanned as covers, then new releases, a numbered category index, your bundle and membership, your profile and customer quotes. A newsletter band with perks and a freebie cover runs on every page.
 
-**Make it yours.** Click a section to edit it, flip a band to inverse colours, or ask Wave's AI agent to change the fonts and colours. Category pages filter by attributes such as format, and search suggests as shoppers type.
+**Make it yours.** Click a section to edit it, flip a band to inverse colors, or ask Wave's AI agent to change the fonts and colors. Category pages filter by attributes such as format, and search suggests as shoppers type.
 
 **Plain and fast.** Pennant sends no script of its own: every control is a link or a plain form, and fonts swap in without shifting the page. Text meets contrast guidelines on every background, and ticks, dashes and buttons are named for screen readers.
 
