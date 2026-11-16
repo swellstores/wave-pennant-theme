@@ -1,6 +1,6 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
-  "core": "../../wave/theme-core",
+  "core": "../../theme-core",
   "theme": "../../theme-digital",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
@@ -69,13 +69,13 @@
     "theme/templates/cart.json": "fc7a3e5cfb4eadf5e61422e6ed270e81c0713419ff39e3d9a2f9120c841d3f1c",
     "theme/templates/categories.json": "2e7e1fff272174544ceaa6ddc6d49dad5cdd2761829208f0bee6de71c17960d0",
     "theme/templates/collection.json": "a076fe5e645d93ab6ad8ae0d742e426a4d8b5079d05974ffb0cffd1df57d2114",
-    "theme/templates/home.json": "57083dcca6741c15f9d0c978f67a0c1a164051ffdae4eb15cdfae0f105825ae2",
+    "theme/templates/home.json": "21f56105d3518ae6ed885cfdbd47f4ac3d6875b2237174783df9bba6822be04b",
     "theme/templates/not-found.json": "e48ad5b332e291628caa259c32fcedbb666d317b4c3f4a2b341bb45b56864b59",
     "theme/templates/page.about.json": "608b82bd2d07fe47cf05e1efcb557d78f908c02197ea6a69db4b3e1d5ec45d6a",
     "theme/templates/page.json": "582b557483809992e8b140218ca7c8870263ac7ce1de6ac3da1f2bf9db7a5e39",
     "theme/templates/page.licenses.json": "285cda207391fa4fb2a23a4f8e88fa599760d199b7043f52ee557f55a0dd7178",
     "theme/templates/policy.json": "e0bdec995facf859b7922e3ad42676f5bd5850b03b0b3acff5c1fd9325798346",
-    "theme/templates/product.course.json": "9647da61c8a71f3b64e39101d2b299626a972883e8170117011a9fcbdd4c6ce0",
+    "theme/templates/product.course.json": "babc875cda3bca9d1927984d846ec2f9a4026681684839062924db2fbaec0d07",
     "theme/templates/product.json": "3e5b34ca8ee0eb80e64de4c3e1b0cdca95943bb3a856f8c3741e93a55ea8b596",
     "theme/templates/product.membership.json": "8cfe430bb4691572bd7b6598d873cbe50d24be6f77b50f4e15d39f20a9fa2ffb",
     "theme/templates/product.preset.json": "2bbe945b7743382e184faf2d6a5f808848c6c96b2cffb2f2bf8a4d95f538c1d5",
