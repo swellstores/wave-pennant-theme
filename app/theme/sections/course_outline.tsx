@@ -17,9 +17,9 @@ export const schema = {
     { id: 'intro', type: 'textarea', label: 'Intro' },
     { id: 'facts', type: 'text', label: 'Facts (attribute names, comma separated)', default: 'Duration, Level, Access' },
     { id: 'open', type: 'select', label: 'Modules open at first', options: ['first', 'all', 'none'], default: 'first' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

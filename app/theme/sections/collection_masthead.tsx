@@ -14,9 +14,9 @@ export const schema = {
     { id: 'show_children', type: 'select', label: 'Subcategories', options: ['show', 'hide'], default: 'show' },
     { id: 'show_image', type: 'select', label: 'Category photo', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

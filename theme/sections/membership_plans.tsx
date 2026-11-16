@@ -25,9 +25,9 @@ export const schema = {
     },
     { id: 'featured', type: 'select', label: 'Plan to mark', options: ['best value', 'first', 'second', 'third', 'none'], default: 'best value' },
     { id: 'tone', type: 'select', label: 'Background', options: ['inverse', 'muted', 'page'], default: 'inverse' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -80,7 +80,7 @@ type Card = { plan: SubscriptionPlan; perMonth: number; monthly: string; save: n
 export default function MembershipPlans(p: Props) {
   const { t, site } = p;
   const locale = site?.locale;
-  // In the editor an unset field holds a labelled sample (sample: true), which a membership in the list replaces.
+  // In the editor an unset field holds a labeled sample (sample: true), which a membership in the list replaces.
   const own = p.product && typeof p.product === 'object' ? p.product : null;
   const listed = (Array.isArray(p.products?.items) ? p.products!.items : []).find((x) => x && !x.sample && plansOf(x).length);
   const item = own && !own.sample ? (plansOf(own).length ? own : null) : listed ?? (own && plansOf(own).length ? own : null);

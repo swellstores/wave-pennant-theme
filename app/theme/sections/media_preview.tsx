@@ -15,9 +15,9 @@ export const schema = {
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading (empty: Listen or Watch)' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'dark'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -33,7 +33,7 @@ const AUDIO = new Set(['mp3', 'm4a', 'aac', 'ogg', 'oga', 'opus', 'wav']);
 const VIDEO = new Set(['mp4', 'webm', 'm4v']);
 
 // A file's name for people: its last path part without the extension, dashes and underscores as spaces, the first
-// letter capitalised; '' when it is still encoded.
+// letter capitalized; '' when it is still encoded.
 function nameOf(url: string): string {
   const last = url.split('?')[0].split('/').pop() ?? '';
   const base = last.replace(/\.[a-z0-9]{2,4}$/i, '').replace(/%20/g, ' ').replace(/[-_]+/g, ' ').replace(/\s+/g, ' ').trim();

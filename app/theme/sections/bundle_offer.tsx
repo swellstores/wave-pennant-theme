@@ -18,9 +18,9 @@ export const schema = {
     { id: 'text', type: 'textarea', label: 'Text (empty: the start of its description)' },
     { id: 'align', type: 'select', label: 'Covers', options: ['left', 'right'], default: 'left' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page', 'inverse'], default: 'muted' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -86,7 +86,7 @@ function Fan({ covers }: { covers: Cover[] }) {
 
 export default function BundleOffer(p: Props) {
   const { t, site } = p;
-  // In the editor an unset field holds a labelled sample (sample: true): a real bundle in the list wins over it, and the
+  // In the editor an unset field holds a labeled sample (sample: true): a real bundle in the list wins over it, and the
   // sample shows only to preview the layout on a store with none.
   const chosen = p.product && typeof p.product === 'object' ? p.product : null;
   const listed = (Array.isArray(p.products?.items) ? p.products!.items : []).find((x) => x && x.type === 'bundle' && !x.sample);

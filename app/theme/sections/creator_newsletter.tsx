@@ -21,9 +21,9 @@ export const schema = {
     { id: 'note', type: 'text', label: 'Note under the form', default: 'No spam. Unsubscribe any time.' },
     { id: 'image', type: 'image', label: 'Freebie cover or photo' },
     { id: 'tone', type: 'select', label: 'Background', options: ['highlight', 'inverse', 'muted', 'page'], default: 'highlight' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

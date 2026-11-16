@@ -40,9 +40,9 @@ export const schema = {
     },
     { id: 'terms_label', type: 'text', label: 'Link to the full terms: label' },
     { id: 'terms_href', type: 'url', label: 'Link to the full terms' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -93,7 +93,7 @@ function Mono({ children }: { children?: ReactNode }) {
 function columnsOf(p: Props): { cols: Col[]; product: ProductData | null } {
   const tiers = Array.isArray(p.tiers) ? p.tiers : [];
   const extra = (i: number) => ({ note: tiers[i]?.note?.trim() ?? '', popular: tiers[i]?.popular === 'yes' });
-  // the editor's labelled sample (an unset field) is no product: a license page shows the typed tiers
+  // the editor's labeled sample (an unset field) is no product: a license page shows the typed tiers
   const item = p.product && typeof p.product === 'object' && !p.product.sample ? p.product : null;
   if (!item) return { cols: tiers.flatMap((x, i) => (x?.name?.trim() ? [{ name: x.name.trim(), ...extra(i), price: null, from: false, available: true, add: null, href: null }] : [])), product: null };
   const option = p.site?.theme_settings?.license_option;

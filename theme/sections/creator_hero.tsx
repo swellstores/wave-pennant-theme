@@ -3,7 +3,7 @@ import { Container, Image, sectionColours } from 'ui-kit';
 import type { ImageData, ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
 
 // The home page's opening, set in type: a large headline (the store's name until the merchant writes one) with an optional
-// phrase marked in the highlight colour, a line of intro, two links, and the creator: a portrait (the one uploaded, else
+// phrase marked in the highlight color, a line of intro, two links, and the creator: a portrait (the one uploaded, else
 // the store's logo, else the name's initial), a name (the store's, unless typed) and a role. Beside it, the store's own
 // products fanned out as covers (their photos, else their names set as type), each linking to its page, and how many
 // products the store has. One column on phones, covers under the text.
@@ -26,9 +26,9 @@ export const schema = {
     { id: 'portrait', type: 'image', label: 'Portrait (empty: the store\'s logo)' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['split', 'stacked'], default: 'split' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'inverse'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

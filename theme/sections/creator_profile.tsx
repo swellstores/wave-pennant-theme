@@ -6,7 +6,7 @@ import type { ImageData, PageData, SiteInfo, TextBlock, Translate } from 'ui-kit
 // (the store's unless typed), a role, the bio (typed, else the chosen content page's text: all of it on that page's own
 // address, its opening elsewhere, with a link to the page), the store's social links (theme settings), the merchant's
 // own links ("Free resources", "Newsletter archive", like a link page) and facts in their own words ("12 years",
-// "Designer & teacher"). Split (portrait beside) or centred (a link page).
+// "Designer & teacher"). Split (portrait beside) or centered (a link page).
 export const schema = {
   label: 'Creator profile',
   fields: [
@@ -30,9 +30,9 @@ export const schema = {
     { id: 'social', type: 'select', label: 'Social links (theme settings)', options: ['show', 'hide'], default: 'show' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['split', 'centered'], default: 'split' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -64,7 +64,7 @@ function Name({ own, centered, children }: { own: boolean; centered: boolean; ch
 export default function CreatorProfile(p: Props) {
   const { t, site } = p;
   const page = p.page && typeof p.page === 'object' ? p.page : null;
-  // the page's own content page (the editor previews a page layout with a labelled sample page)
+  // the page's own content page (the editor previews a page layout with a labeled sample page)
   const own = !!page && site?.page.kind === 'page' && (page.url === site.page.path || page.sample === true);
   const name = (p.name ?? '').trim() || (own ? page!.title : '') || site?.store.name || '';
   const portrait = p.portrait && typeof p.portrait === 'object' && p.portrait.url ? p.portrait : site?.brand.logo ?? null;

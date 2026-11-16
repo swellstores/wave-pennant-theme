@@ -2,7 +2,7 @@ import { Container, Eyebrow, Heading, Image, sectionColours, Text } from 'ui-kit
 import type { ImageData, ProductData } from 'ui-kit';
 
 // Before and after, from the product's own photos (presets, retouching actions, templates applied to real work): pairs of
-// its photos side by side, the first photo of each pair labelled with the merchant's "before" word and the second with
+// its photos side by side, the first photo of each pair labeled with the merchant's "before" word and the second with
 // "after". Which photos pair up is the merchant's choice (default: the 2nd and 3rd, after the cover; or every photo after
 // the cover, two by two). Side by side on every width, so the difference reads at a glance. Nothing without a pair.
 export const schema = {
@@ -17,9 +17,9 @@ export const schema = {
     { id: 'after_label', type: 'text', label: 'After label', default: 'After' },
     { id: 'ratio', type: 'select', label: 'Photo shape', options: ['square', 'portrait', 'landscape'], default: 'portrait' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
