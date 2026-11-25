@@ -77,21 +77,6 @@
       "other": "{count} products"
     }
   },
-  "course": {
-    "$label": "Course outline",
-    "$notes": {
-      "lessons": "How many lessons a module has",
-      "modules": "How many modules the course has"
-    },
-    "lessons": {
-      "one": "{count} lesson",
-      "other": "{count} lessons"
-    },
-    "modules": {
-      "one": "{count} module",
-      "other": "{count} modules"
-    }
-  },
   "preview": {
     "$label": "Audio, video and sample previews",
     "$notes": {

@@ -31,7 +31,7 @@
     "voice": "Two makers talking to other makers: warm, precise and a little dry. Short sentences, concrete numbers, no hype. We say what's in the file, who it's for and how it's licensed, and we admit what it doesn't do.",
     "policies": {
       "refund": "Digital files can't be returned, but if something doesn't work for you, write to us within 14 days of your order. We'll fix it, help you use it, or refund you in full. Refunds for memberships cover the latest payment if you write within 14 days of it. Refunded orders lose access to their downloads.",
-      "shipping": "Everything we sell is digital. Nothing is shipped: your downloads page opens as soon as your payment goes through and we email you its link. Courses and membership files are on the same page. If the email doesn't arrive within ten minutes, check your spam folder or sign in to your account.",
+      "shipping": "Everything we sell is digital. Nothing is shipped: your downloads page opens as soon as your payment goes through and we email you its link. Membership files are on the same page. If the email doesn't arrive within ten minutes, check your spam folder or sign in to your account.",
       "privacy": "We collect what we need to sell you files and support you: your name, email, billing country and order history, plus the download log that keeps your links working. Payments are handled by our payment provider; we never see your full card number. We send newsletters only if you sign up, and every email has an unsubscribe link. We don't sell or share your data. Ask us to export or delete your data at hello@grainandgutter.example.",
       "terms": "By buying from Grain & Gutter you agree to the license of each product (Personal, Commercial or Extended; see the Licenses page). Licenses are for one person or company and can't be transferred or resold. Files are provided as they are; we update them when we can and tell you when we do. Memberships renew until canceled and can be canceled any time from your account. These terms follow the laws of New York State."
     }
@@ -87,18 +87,6 @@
       ]
     },
     {
-      "id": "level",
-      "name": "Level",
-      "type": "select",
-      "visible": true,
-      "filterable": true,
-      "values": [
-        "Beginner",
-        "Intermediate",
-        "Advanced"
-      ]
-    },
-    {
       "id": "file_size",
       "name": "File size",
       "type": "text",
@@ -141,22 +129,6 @@
     {
       "id": "style_count",
       "name": "Styles included",
-      "type": "text",
-      "visible": true,
-      "filterable": false,
-      "values": []
-    },
-    {
-      "id": "lessons",
-      "name": "Lessons",
-      "type": "text",
-      "visible": true,
-      "filterable": false,
-      "values": []
-    },
-    {
-      "id": "duration",
-      "name": "Duration",
       "type": "text",
       "visible": true,
       "filterable": false,
@@ -256,17 +228,6 @@
       "image": {
         "prompt": "A wide atmospheric shot of a misty shoreline at dawn with a portable recorder on a tripod in the foreground and a signal-orange cable, pastel light, no text or logos.",
         "alt": "A field recorder on a tripod on a misty beach at dawn, with driftwood and sea stacks",
-        "size": "1536x1024"
-      }
-    },
-    {
-      "slug": "courses",
-      "name": "Courses",
-      "description": "Self-paced courses and live workshops on type, colour and building a brand.",
-      "parent": null,
-      "image": {
-        "prompt": "A wide bright studio table with a laptop showing an abstract video lesson frame, an open workbook with grey lines, a black brush pen and an orange ruler, no text and no faces.",
-        "alt": "A video lesson on a laptop beside an open workbook, a brush pen and an orange ruler",
         "size": "1536x1024"
       }
     },
@@ -1528,159 +1489,6 @@
       "theme_template": null
     },
     {
-      "slug": "type-foundations",
-      "name": "Type Foundations",
-      "description_html": "<p>Six weeks from first principles to confident layouts. Learn to pick, pair and set type for screens and print, with short lessons and one project you'll actually use.</p><h3>Getting started</h3><p>The tools, the vocabulary and the habits that make everything else easier.</p><ul><li>Welcome and how the course works (4 min)</li><li>Anatomy of a letter (12:40)</li><li>Setting up your workspace (8 min)</li></ul><h3>Choosing type</h3><p>How to read a specimen and what to look for.</p><ul><li>Reading a specimen (14 min)</li><li>Pairing faces with contrast (18 min)</li><li>Licenses, explained (9 min)</li></ul><h3>Setting text</h3><p>Measure, leading and rhythm, on screen and on paper.</p><ul><li>Measure, leading and rhythm (22 min)</li><li>Hierarchy without shouting (16 min)</li><li>Type on small screens (13 min)</li></ul><h3>Final project</h3><ul><li>The brief (6 min)</li><li>Review and feedback (11 min)</li></ul>",
-      "price": 149,
-      "sale_price": null,
-      "categories": [
-        "courses"
-      ],
-      "tags": [
-        "bestseller"
-      ],
-      "attributes": {
-        "format": [
-          "Video",
-          "Workbook PDF"
-        ],
-        "lessons": "11 lessons",
-        "duration": "2 h 13 min",
-        "level": "Beginner",
-        "access": "Lifetime",
-        "language": "English"
-      },
-      "options": [],
-      "stock": {
-        "tracking": false,
-        "level": null,
-        "status": "in_stock"
-      },
-      "subscription_plans": [],
-      "quantity": {
-        "min": 1,
-        "inc": 1
-      },
-      "tiers": [],
-      "bundle_items": [],
-      "up_sells": [
-        "creator-bundle"
-      ],
-      "cross_sells": [
-        {
-          "product": "type-pairing-field-guide",
-          "discount_percent": null
-        }
-      ],
-      "images": [
-        {
-          "prompt": "A bright desk scene from above: a laptop showing an abstract video lesson frame with a black shape and an orange progress bar, a printed workbook with abstract grey lines, a cup of tea, warm off-white surface, no text.",
-          "alt": "Type Foundations: a lesson on a laptop with the workbook",
-          "size": "1024x1024"
-        },
-        {
-          "prompt": "Hands sketching abstract letter-like curves with a black brush pen on layout paper, out-of-focus, no readable letters, soft daylight, an orange ruler at the edge.",
-          "alt": "Sketching shapes during a Type Foundations lesson",
-          "size": "1024x1024"
-        }
-      ],
-      "theme_template": "course"
-    },
-    {
-      "slug": "lightroom-color-grading",
-      "name": "Colour Grading in Lightroom",
-      "description_html": "<p>A focused course on making colour decisions on purpose: white balance, tone curves, split toning and building your own presets.</p><h3>Seeing colour</h3><ul><li>Light, white balance and skin (15 min)</li><li>The tone curve without fear (19 min)</li></ul><h3>Grading</h3><ul><li>Colour harmony in practice (21 min)</li><li>Split toning and colour grading (17 min)</li></ul><h3>Your presets</h3><ul><li>Building and naming presets (12 min)</li><li>Batch workflows (10 min)</li></ul>",
-      "price": 99,
-      "sale_price": null,
-      "categories": [
-        "courses"
-      ],
-      "tags": [],
-      "attributes": {
-        "format": [
-          "Video",
-          "Practice RAW files"
-        ],
-        "lessons": "6 lessons",
-        "duration": "1 h 34 min",
-        "level": "Intermediate",
-        "access": "Lifetime",
-        "language": "English"
-      },
-      "options": [],
-      "stock": {
-        "tracking": false,
-        "level": null,
-        "status": "in_stock"
-      },
-      "subscription_plans": [],
-      "quantity": {
-        "min": 1,
-        "inc": 1
-      },
-      "tiers": [],
-      "bundle_items": [],
-      "up_sells": [],
-      "cross_sells": [
-        {
-          "product": "film-presets-vol-1",
-          "discount_percent": null
-        }
-      ],
-      "images": [
-        {
-          "prompt": "A colour-calibrated monitor showing an abstract photo-editing view with colour wheels and soft gradient blocks but no text or interface words, a camera beside it on a warm grey desk, an orange colour card leaning on the screen.",
-          "alt": "Colour Grading in Lightroom on a monitor",
-          "size": "1024x1024"
-        }
-      ],
-      "theme_template": "course"
-    },
-    {
-      "slug": "brand-in-a-weekend-workshop",
-      "name": "Live Workshop: Brand in a Weekend",
-      "description_html": "<p>Two live sessions with Mara, twelve people, one finished brand each. The November cohort is full; join the list for the next one.</p><h3>Saturday</h3><ul><li>Positioning in an hour (60 min)</li><li>Logo and type sprint (90 min)</li></ul><h3>Sunday</h3><ul><li>Colour and system (60 min)</li><li>Critique and launch plan (90 min)</li></ul>",
-      "price": 250,
-      "sale_price": null,
-      "categories": [
-        "courses"
-      ],
-      "tags": [],
-      "attributes": {
-        "format": [
-          "Live video",
-          "Recording"
-        ],
-        "lessons": "4 sessions",
-        "duration": "5 h",
-        "level": "Intermediate",
-        "access": "Recording for 1 year"
-      },
-      "options": [],
-      "stock": {
-        "tracking": true,
-        "level": 0,
-        "status": "out_of_stock"
-      },
-      "subscription_plans": [],
-      "quantity": {
-        "min": 1,
-        "inc": 1
-      },
-      "tiers": [],
-      "bundle_items": [],
-      "up_sells": [],
-      "cross_sells": [],
-      "images": [
-        {
-          "prompt": "A small group workshop table seen from above: hands pinning abstract printed logo sketches and colour cards to a board, laptops with abstract screens, sticky notes in signal orange with nothing written on them, no faces.",
-          "alt": "Brand in a Weekend workshop table",
-          "size": "1024x1024"
-        }
-      ],
-      "theme_template": "course"
-    },
-    {
       "slug": "studio-membership",
       "name": "Studio Membership",
       "description_html": "<p>Every template, preset, font and ebook in the shop, a new drop each month, and the commercial license on all of it. One subscription, cancel any time.</p><h3>What members get</h3><ul><li>Everything in the shop, now and later</li><li>Commercial license on every file</li><li>A new drop on the first of every month</li><li>Members-only office hours, once a month</li></ul>",
@@ -1747,7 +1555,7 @@
     {
       "slug": "creator-bundle",
       "name": "The Complete Creator Bundle",
-      "description_html": "<p>Brand Kit Pro, the Pitch Deck System, Film Presets Vol. 1 and Type Foundations together, with the commercial license, for a good deal less.</p><h3>In the bundle</h3><ul><li>Brand Kit Pro</li><li>Pitch Deck System</li><li>Film Presets Vol. 1</li><li>Type Foundations</li></ul>",
+      "description_html": "<p>Brand Kit Pro, the Pitch Deck System and Film Presets Vol. 1 together, with the commercial license, for a good deal less.</p><h3>In the bundle</h3><ul><li>Brand Kit Pro</li><li>Pitch Deck System</li><li>Film Presets Vol. 1</li></ul>",
       "price": 289,
       "sale_price": 199,
       "categories": [
@@ -1761,8 +1569,7 @@
         "format": [
           "Figma",
           "Keynote",
-          "Lightroom",
-          "Video"
+          "Lightroom"
         ],
         "last_updated": "November 2026"
       },
@@ -1789,10 +1596,6 @@
         },
         {
           "product": "film-presets-vol-1",
-          "quantity": 1
-        },
-        {
-          "product": "type-foundations",
           "quantity": 1
         }
       ],
@@ -1882,7 +1685,7 @@
       "slug": "delivery",
       "title": "Delivery",
       "template": null,
-      "content_html": "<p>Everything in the shop is digital. There's nothing to ship and nothing to wait for.</p><h3>Instant download</h3><p>Your downloads page opens the moment your payment goes through, and we email you its link. Files open through short-lived links, so keep the email or sign in to your account to download again.</p><h3>Courses and membership</h3><p>Course lessons and membership files are on the same downloads page, and stay there while your access lasts.</p>"
+      "content_html": "<p>Everything in the shop is digital. There's nothing to ship and nothing to wait for.</p><h3>Instant download</h3><p>Your downloads page opens the moment your payment goes through, and we email you its link. Files open through short-lived links, so keep the email or sign in to your account to download again.</p><h3>Membership</h3><p>Membership files are on the same downloads page, and stay there while your membership lasts.</p>"
     },
     {
       "slug": "contact",
@@ -1973,12 +1776,6 @@
             "name": "Sound",
             "type": "category",
             "value": "sound",
-            "items": []
-          },
-          {
-            "name": "Courses",
-            "type": "category",
-            "value": "courses",
             "items": []
           }
         ]
@@ -2074,7 +1871,7 @@
           "eyebrow": "Templates · Type · Sound",
           "heading": "Tools for people who make things.",
           "highlight": "make things",
-          "text": "Templates, presets, fonts and courses from a two-person studio. Everything downloads the moment you pay.",
+          "text": "Templates, presets, fonts and sound from a two-person studio. Everything downloads the moment you pay.",
           "secondary_label": "Join the studio",
           "secondary_href": "/products/studio-membership",
           "creator_name": "Mara Lind & Ezra Vale",
@@ -2096,8 +1893,7 @@
             "products": [
               "brand-kit-pro",
               "pitch-deck-system",
-              "film-presets-vol-1",
-              "type-foundations"
+              "film-presets-vol-1"
             ]
           }
         },
@@ -2156,9 +1952,9 @@
               "role": "Freelance designer"
             },
             {
-              "quote": "Clear, generous and beautifully made. The course finally made type click for me.",
+              "quote": "Clear, generous and beautifully made. The type pairing guide finally made it click for me.",
               "name": "Sam O.",
-              "role": "Type Foundations student"
+              "role": "Brand designer"
             },
             {
               "quote": "I joined for the presets and stayed for the monthly drops.",
@@ -2295,47 +2091,6 @@
     },
     {
       "templates": [
-        "product.course"
-      ],
-      "sections": {
-        "instructor": {
-          "name": "Mara Lind",
-          "role": "Type designer and teacher",
-          "bio": "Mara has drawn type for studios and publishers for twelve years and teaches it in short, practical steps.",
-          "portrait": {
-            "$image": "portrait"
-          }
-        },
-        "kind-words": {
-          "quotes": [
-            {
-              "quote": "Clear, generous and beautifully made. The course finally made type click for me.",
-              "name": "Sam O.",
-              "role": "Type Foundations student"
-            },
-            {
-              "quote": "Everything arrives instantly and the files are tidy.",
-              "name": "Ana S.",
-              "role": "Studio owner"
-            }
-          ]
-        },
-        "faq": {
-          "items": [
-            {
-              "question": "How long do I have access?",
-              "answer": "For as long as the course exists, including updates."
-            },
-            {
-              "question": "Is there feedback?",
-              "answer": "Yes, on the final project, from Mara."
-            }
-          ]
-        }
-      }
-    },
-    {
-      "templates": [
         "product.membership"
       ],
       "sections": {
@@ -2428,5 +2183,5 @@
       }
     }
   ],
-  "theme_settings_notes": "After import (the section settings are in section_content). THEME SETTINGS: no social links (only real URLs of the demo brand's own accounts would go there, and it has none); leave the brand announcement empty, since the header group's announcement section carries it. ABOUT PAGE: home_images 'about-studio' goes in the About page's body (content_html), as an image after the first paragraph, once uploaded. PRODUCT DATA: the 'Preview' attribute stays empty unless real sample files (mp3, mp4, pdf) are uploaded to the store's files: then put each file's CDN URL (under 100 characters) in the product's Preview value (e.g. two clips on field-recordings-shoreline, a trailer on type-foundations, a sample PDF on notes-on-craft) and the previews section appears. free-line-icons and type-starter-pack have no images on purpose: the theme draws their type covers. The kind-words quotes (home and product.course) are fictional, for the demo store only. APPS: the digital-delivery app (digital_downloads) should be installed and deliverables (links are fine for a demo) added to a few products, so test orders show the downloads email and page."
+  "theme_settings_notes": "After import (the section settings are in section_content). THEME SETTINGS: no social links (only real URLs of the demo brand's own accounts would go there, and it has none); leave the brand announcement empty, since the header group's announcement section carries it. ABOUT PAGE: home_images 'about-studio' goes in the About page's body (content_html), as an image after the first paragraph, once uploaded. PRODUCT DATA: the 'Preview' attribute stays empty unless real sample files (mp3, mp4, pdf) are uploaded to the store's files: then put each file's CDN URL (under 100 characters) in the product's Preview value (e.g. two clips on field-recordings-shoreline, a sample PDF on notes-on-craft) and the previews section appears. free-line-icons and type-starter-pack have no images on purpose: the theme draws their type covers. The kind-words quotes (home and product.membership) are fictional, for the demo store only. APPS: the digital-delivery app (digital_downloads) should be installed and deliverables (links are fine for a demo) added to a few products, so test orders show the downloads email and page."
 }

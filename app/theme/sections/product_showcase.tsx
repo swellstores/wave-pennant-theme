@@ -13,8 +13,7 @@ import type { ImageData, ProductData, SiteInfo, Translate } from 'ui-kit';
 //   before: the trail, the name (the page's heading), a reviews app's rating, chips of the product's own attribute
 //   values (formats, software), the price, license tiers and other options, purchase options for memberships,
 //   cross-sells as add-ons, the quantity box (hidden), the button, the delivery promise with secure checkout and the
-//   license comparison link, the up-sells ("Pairs with"), a bundle's items and the description (all of it, or its
-//   opening). The core blocks take the theme's type here (styles below). The retired fields are what blocks hold now
+//   license comparison link, the up-sells ("Pairs with"), a bundle's items and the description. The core blocks take the theme's type here (styles below). The retired fields are what blocks hold now
 //   (chips, purchase option chosen first, add-ons, up-sells, delivery promise, secure checkout line, description); a
 //   template from before blocks is read with the default blocks.
 export const schema = {
@@ -35,7 +34,7 @@ export const schema = {
   blocks: {
     types: [
       'product_breadcrumbs', 'product_title', 'product_rating', 'product_chips', 'product_price', 'variant_picker', 'purchase_choice', 'add_ons', 'product_quantity',
-      'add_to_cart', 'product_stock', 'buy_assurance', 'paired_products', 'bundle_contents', 'product_description', 'description_opening', 'collapsible_row',
+      'add_to_cart', 'product_stock', 'buy_assurance', 'paired_products', 'bundle_contents', 'product_description', 'collapsible_row',
       'text', 'promises', 'app_block',
     ],
     max: 30,

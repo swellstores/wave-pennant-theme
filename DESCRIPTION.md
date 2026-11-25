@@ -1,12 +1,12 @@
-Pennant is a type-led theme for creators and small studios selling things people download or join: templates, presets, ebooks, fonts, music, courses and memberships. Big headlines and a monospace for the facts do the work, so the store looks finished before you have a single mockup: a product without a photo becomes a cover set in its own name.
+Pennant is a type-led theme for creators and small studios selling things people download or join: templates, presets, ebooks, fonts, music and memberships. Big headlines and a monospace for the facts do the work, so the store looks finished before you have a single mockup: a product without a photo becomes a cover set in its own name.
 
 **Show what's inside.** Product pages lead with previews: a large image with thumbnails, a "look inside" strip of pages, or a grid. Audio plays as a track list, video plays with the product photo as its poster, and PDFs become "Read a sample" links, all from files attached to the product. Nothing loads until the shopper presses play.
 
 **Licenses made clear.** License tiers are your product's variants. Shoppers pick one in the buy box, or compare them side by side as cards or a table, with Swell's price for each tier and your terms as ticks, dashes or words. Each tier adds to the cart in one click, and a licenses page layout shows the full comparison.
 
-**Courses, memberships and presets.** A course layout builds the outline from your description's headings and lists (modules, lessons and times), with course facts and the instructor's profile. A membership layout turns Swell's subscription plans into plan cards with the monthly cost of longer plans, the saving, a "Best value" mark and a free trial button. A preset layout pairs before and after photos.
+**Memberships and presets.** A membership layout turns Swell's subscription plans into plan cards with the monthly cost of longer plans, the saving, a "Best value" mark and a free trial button. A preset layout pairs before and after photos.
 
-**What you get, up front.** Fact tiles read the product's attributes: format, file size, pages, software, version, lessons, duration. Instant delivery is promised in the buy box and at the foot of every page, beside your payment methods, refund policy and support.
+**What you get, up front.** Fact tiles read the product's attributes: format, file size, pages, software, version, length. Instant delivery is promised in the buy box and at the foot of every page, beside your payment methods, refund policy and support.
 
 **Bundles and free products.** The bundle section shows its contents as fanned covers, the saving and what they cost bought separately, from your Swell prices. Products at $0 show as "Free", and add-ons and "Pairs with" picks sit in the buy box.
 
@@ -16,4 +16,4 @@ Pennant is a type-led theme for creators and small studios selling things people
 
 **Plain and fast.** Pennant sends no script of its own: every control is a link or a plain form, and fonts swap in without shifting the page. Text meets contrast guidelines on every background, and ticks, dashes and buttons are named for screen readers.
 
-**Good to know.** Pennant needs Swell's Digital Downloads app, which delivers the files, links and license keys shoppers buy by email and on each order's private downloads page; the theme never links to a file itself. The account page points buyers there but doesn't list their downloads yet. Course lessons are delivered as files or links through the app, with no lesson player, progress tracking or free preview lessons. A membership is a subscription product, with no members-only pages. License terms, perks, quotes and your bio start empty for you to write. There is no sticky buy bar, lightbox, pay-what-you-want pricing or launch countdown.
+**Good to know.** Pennant needs Swell's Digital Downloads app, which delivers the files, links and license keys shoppers buy by email and on each order's private downloads page; the theme never links to a file itself. The account page points buyers there but doesn't list their downloads yet. A membership is a subscription product, with no members-only pages. License terms, perks, quotes and your bio start empty for you to write. There is no sticky buy bar, lightbox, pay-what-you-want pricing or launch countdown.

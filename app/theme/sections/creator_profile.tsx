@@ -6,7 +6,7 @@ import type { ImageData, PageData, SiteInfo, TextBlock, Translate } from 'ui-kit
 // (the store's unless typed), a role, the bio (typed, else the chosen content page's text: all of it on that page's own
 // address, its opening elsewhere, with a link to the page), the store's social links (theme settings), the merchant's
 // own links ("Free resources", "Newsletter archive", like a link page) and facts in their own words ("12 years",
-// "Designer & teacher"). Split (portrait beside) or centered (a link page).
+// "Designer & illustrator"). Split (portrait beside) or centered (a link page).
 export const schema = {
   label: 'Creator profile',
   fields: [

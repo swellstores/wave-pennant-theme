@@ -3,7 +3,7 @@
   "name": "Pennant",
   "type": "theme",
   "version": "1.0.5",
-  "description": "A type-led theme for selling downloads, courses and memberships",
+  "description": "A type-led theme for selling downloads, licenses and memberships",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
   "preview_src": "assets/preview.png",
@@ -41,7 +41,7 @@
         "few",
         "some"
       ],
-      "best_for": "Creators selling downloads, courses and memberships",
+      "best_for": "Creators selling downloads, presets and memberships",
       "demo_url": "https://grain-gutter-demo--6xa3plsq--preview.swell.store/__demo"
     }
   }

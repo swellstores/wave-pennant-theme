@@ -3,7 +3,7 @@ import { Container, Eyebrow, Heading, sectionColours, Text } from 'ui-kit';
 import type { ProductData } from 'ui-kit';
 
 // What the buyer gets: the product's own facts as tiles (its attribute values for the names listed, such as Format, File
-// size, Pages, Software, Version, Lessons or Duration: each tile shows only when the product has that attribute, under
+// size, Pages, Software, Version or Length: each tile shows only when the product has that attribute, under
 // the attribute's own name unless the merchant renames it), then optionally the product's other visible attributes, then
 // the merchant's own list of what every product here includes ("Commercial use", "Free updates": their promise).
 // Nothing when there is neither.
@@ -23,8 +23,8 @@ export const schema = {
       ],
       default: [
         { attribute: 'Format', icon: 'file' }, { attribute: 'File size', icon: 'drive' }, { attribute: 'Pages', icon: 'book' }, { attribute: 'Software', icon: 'app' },
-        { attribute: 'Version', icon: 'tag' }, { attribute: 'Last updated', icon: 'calendar' }, { attribute: 'Lessons', icon: 'play' }, { attribute: 'Duration', icon: 'clock' },
-        { attribute: 'Level', icon: 'bars' }, { attribute: 'Resolution', icon: 'frame' }, { attribute: 'Tracks', icon: 'music' }, { attribute: 'Language', icon: 'globe' },
+        { attribute: 'Version', icon: 'tag' }, { attribute: 'Last updated', icon: 'calendar' }, { attribute: 'Length', icon: 'clock' },
+        { attribute: 'Resolution', icon: 'frame' }, { attribute: 'Tracks', icon: 'music' }, { attribute: 'Language', icon: 'globe' },
       ],
     },
     { id: 'others', type: 'select', label: 'The product\'s other attributes', options: ['show', 'hide'], default: 'show' },
