@@ -7,14 +7,99 @@
       "props": {
         "product": "current",
         "gallery": "stage",
-        "ratio": "square",
-        "chips": "Software, Format",
-        "addons": { "from": "cross_sells", "limit": 2 },
-        "pairs": { "from": "up_sells", "limit": 3 },
-        "delivery_title": "Instant download",
-        "delivery_text": "Your files arrive by email the moment you pay.",
-        "description": "full"
-      }
+        "ratio": "square"
+      },
+      "blocks": [
+        {
+          "id": "product_breadcrumbs",
+          "type": "product_breadcrumbs",
+          "props": {}
+        },
+        {
+          "id": "product_title",
+          "type": "product_title",
+          "props": {}
+        },
+        {
+          "id": "product_rating",
+          "type": "product_rating",
+          "props": {}
+        },
+        {
+          "id": "product_chips",
+          "type": "product_chips",
+          "props": {
+            "names": "Software, Format"
+          }
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_choice",
+          "type": "purchase_choice",
+          "props": {
+            "first": "one_time"
+          }
+        },
+        {
+          "id": "add_ons",
+          "type": "add_ons",
+          "props": {
+            "products": {
+              "from": "cross_sells",
+              "limit": 2
+            }
+          }
+        },
+        {
+          "id": "product_quantity",
+          "type": "product_quantity",
+          "props": {},
+          "hidden": true
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "buy_assurance",
+          "type": "buy_assurance",
+          "props": {
+            "delivery_title": "Instant download",
+            "delivery_text": "Your files arrive by email the moment you pay.",
+            "show_payment": "show"
+          }
+        },
+        {
+          "id": "paired_products",
+          "type": "paired_products",
+          "props": {
+            "products": {
+              "from": "up_sells",
+              "limit": 3
+            }
+          }
+        },
+        {
+          "id": "bundle_contents",
+          "type": "bundle_contents",
+          "props": {}
+        },
+        {
+          "id": "product_description",
+          "type": "product_description",
+          "props": {}
+        }
+      ]
     },
     {
       "id": "before-after",
@@ -47,8 +132,26 @@
         "product": "current",
         "heading": "What's included",
         "facts": [
-          { "attribute": "Software", "icon": "app" }, { "attribute": "Format", "icon": "file" }, { "attribute": "Presets", "icon": "frame" },
-          { "attribute": "File size", "icon": "drive" }, { "attribute": "Version", "icon": "tag" }
+          {
+            "attribute": "Software",
+            "icon": "app"
+          },
+          {
+            "attribute": "Format",
+            "icon": "file"
+          },
+          {
+            "attribute": "Presets",
+            "icon": "frame"
+          },
+          {
+            "attribute": "File size",
+            "icon": "drive"
+          },
+          {
+            "attribute": "Version",
+            "icon": "tag"
+          }
         ],
         "others": "show",
         "items": [],
@@ -62,7 +165,10 @@
         "heading": "More like this",
         "link_label": "See everything",
         "link_href": "/products",
-        "products": { "from": "related", "limit": 4 },
+        "products": {
+          "from": "related",
+          "limit": 4
+        },
         "columns": "4",
         "ratio": "square",
         "meta": "Software"

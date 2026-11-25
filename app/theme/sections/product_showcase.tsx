@@ -1,6 +1,6 @@
 import type { ReactNode, ReactElement } from 'react';
-import { Breadcrumbs, Container, Icon, Image, PaymentIcons, paymentMarks, ProductForm, RichText, SellList } from 'ui-kit';
-import type { ImageData, ProductData, ProductList, SiteInfo, TextBlock, Translate } from 'ui-kit';
+import { Container, Icon, Image, pricesHiddenFor, ProductInfo } from 'ui-kit';
+import type { ImageData, ProductData, SiteInfo, Translate } from 'ui-kit';
 
 // The product page for digital goods: previews on one side, the buy box on the other (one column on phones, previews
 // first; the previews stay in view 24 px below a sticky header: ui-kit's --uk-header-sticky). Everything about the
@@ -8,38 +8,49 @@ import type { ImageData, ProductData, ProductList, SiteInfo, TextBlock, Translat
 //   Previews: the product's photos (mockups, sample pages, spreads) as a stage with thumbnails (each thumbnail swaps the
 //   stage through the platform script, and opens the photo at full size without it), as a strip of pages to swipe
 //   through ("Look inside"), or as a grid. The stage holds the chosen variant's photo and links to its full size.
-//   Buy box: the trail, the category, the name (the page's heading), a reviews app's rating, chips of the product's own
-//   attribute values (formats, software), the add-to-cart form (ui-kit ProductForm: license tiers and other options,
-//   purchase options for memberships, cross-sells as add-ons, stock states), the merchant's delivery promise, secure
-//   checkout with the logos of the store's payment methods (ui-kit PaymentIcons, never their names; no line when none
-//   has a logo), a link to the license comparison when the product has license tiers, the up-sells ("Pairs with"),
-//   a bundle's items and the description (all of it, its opening only, or none when another section shows it).
-//   The quantity box and the license option's name are the theme's own settings (site.theme_settings.quantity_box,
-//   license_option).
+//   Buy box (2026-11-25): a column of blocks the merchant orders, hides and adds to (ui-kit ProductInfo: one product
+//   form for the price, options, purchase options, add-ons, quantity and button wherever they sit). By default as
+//   before: the trail, the name (the page's heading), a reviews app's rating, chips of the product's own attribute
+//   values (formats, software), the price, license tiers and other options, purchase options for memberships,
+//   cross-sells as add-ons, the quantity box (hidden), the button, the delivery promise with secure checkout and the
+//   license comparison link, the up-sells ("Pairs with"), a bundle's items and the description (all of it, or its
+//   opening). The core blocks take the theme's type here (styles below). The retired fields are what blocks hold now
+//   (chips, purchase option chosen first, add-ons, up-sells, delivery promise, secure checkout line, description); a
+//   template from before blocks is read with the default blocks.
 export const schema = {
   label: 'Product showcase',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
     { id: 'gallery', type: 'select', label: 'Previews', options: ['stage', 'pages', 'grid'], default: 'stage' },
     { id: 'ratio', type: 'select', label: 'Preview shape', options: ['landscape', 'square', 'portrait', 'cover', 'wide'], default: 'landscape' },
-    { id: 'chips', type: 'text', label: 'Chips under the name (attribute names, comma separated)', default: 'Format, Software' },
-    { id: 'purchase_default', type: 'select', label: 'Purchase option chosen first (when sold once and by subscription)', options: ['one_time', 'subscribe'], default: 'one_time' },
-    { id: 'addons', type: 'product_list', label: 'Add-ons in the form (the product\'s cross-sells)', max: 2, default: { from: 'cross_sells', limit: 2 } },
-    { id: 'pairs', type: 'product_list', label: 'Pairs with (the product\'s up-sells)', max: 4, default: { from: 'up_sells', limit: 3 } },
-    { id: 'delivery_title', type: 'text', label: 'Delivery promise (empty: none)', default: 'Instant download' },
-    { id: 'delivery_text', type: 'text', label: 'Delivery promise: details', default: 'Your files arrive by email the moment you pay.' },
-    { id: 'show_payment', type: 'select', label: 'Secure checkout line (with the logos of the store\'s payment methods)', options: ['show', 'hide'], default: 'show' },
-    { id: 'description', type: 'select', label: 'Description', options: ['full', 'opening', 'hide'], default: 'full' },
+    { id: 'chips', type: 'text', label: 'Chips under the name (attribute names, comma separated)', retired: true },
+    { id: 'purchase_default', type: 'select', label: 'Purchase option chosen first (when sold once and by subscription)', options: ['one_time', 'subscribe'], retired: true },
+    { id: 'addons', type: 'product_list', label: 'Add-ons in the form (the product\'s cross-sells)', max: 2, retired: true },
+    { id: 'pairs', type: 'product_list', label: 'Pairs with (the product\'s up-sells)', max: 4, retired: true },
+    { id: 'delivery_title', type: 'text', label: 'Delivery promise (empty: none)', retired: true },
+    { id: 'delivery_text', type: 'text', label: 'Delivery promise: details', retired: true },
+    { id: 'show_payment', type: 'select', label: 'Secure checkout line (with the logos of the store\'s payment methods)', options: ['show', 'hide'], retired: true },
+    { id: 'description', type: 'select', label: 'Description', options: ['full', 'opening', 'hide'], retired: true },
   ],
-  blocks: { types: ['text'], max: 4 },
+  blocks: {
+    types: [
+      'product_breadcrumbs', 'product_title', 'product_rating', 'product_chips', 'product_price', 'variant_picker', 'purchase_choice', 'add_ons', 'product_quantity',
+      'add_to_cart', 'product_stock', 'buy_assurance', 'paired_products', 'bundle_contents', 'product_description', 'description_opening', 'collapsible_row',
+      'text', 'promises', 'app_block',
+    ],
+    max: 30,
+    default: [
+      { type: 'product_breadcrumbs' }, { type: 'product_title' }, { type: 'product_rating' }, { type: 'product_chips', props: { names: 'Format, Software' } },
+      { type: 'product_price' }, { type: 'variant_picker' }, { type: 'purchase_choice', props: { first: 'one_time' } }, { type: 'add_ons', props: { products: { from: 'cross_sells', limit: 2 } } },
+      { type: 'add_to_cart' },
+      { type: 'buy_assurance', props: { delivery_title: 'Instant download', delivery_text: 'Your files arrive by email the moment you pay.', show_payment: 'show' } },
+      { type: 'paired_products', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'bundle_contents' }, { type: 'product_description' },
+    ],
+    required: ['add_to_cart'],
+  },
 } as const;
 
-type Props = {
-  blocks?: ReactElement[]; // core text blocks, under the buy box
-  t: Translate; site?: SiteInfo; product?: ProductData | null;
-  gallery?: string; ratio?: string; chips?: string; purchase_default?: string; addons?: ProductList | null; pairs?: ProductList | null;
-  delivery_title?: string; delivery_text?: string; show_payment?: string; description?: string;
-};
+type Props = { blocks?: ReactElement[]; t: Translate; site?: SiteInfo; product?: ProductData | null; gallery?: string; ratio?: string };
 
 const RATIOS: Record<string, string> = { landscape: '4 / 3', square: '1 / 1', portrait: '4 / 5', cover: '3 / 4', wide: '16 / 10' };
 
@@ -53,46 +64,29 @@ export const styles = `
 @media (max-width: 900px) {
   & .pv-previews { position: static !important; }
 }
+& .uk-product-info > div:not([data-block]) { display: grid; gap: var(--uk-space-3); }
+& .uk-product-info [data-block]:empty { display: none; }
+& .uk-product-info > div:not([data-block]) + [data-block-type="product_chips"] { margin-top: calc(var(--uk-space-3) - var(--uk-space-5)); }
+& [data-block-type="product_breadcrumbs"] > div { margin-bottom: 0 !important; }
+& [data-block-type="product_title"] .uk-heading { margin: 0; font-weight: 700; font-size: clamp(30px, 4vw, 52px); line-height: 1.02; letter-spacing: -.035em; overflow-wrap: anywhere; }
+& [data-block-type="product_title"] h1.uk-heading { font-size: clamp(34px, 4.6vw, 60px); }
+& [data-block-type="product_rating"] > p { gap: 8px !important; margin: 0 !important; }
+& [data-block-type="product_rating"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
+& [data-block-type="product_rating"] .uk-stars svg[fill="none"] { display: none; }
+& [data-block-type="product_description"] > div { max-width: 64ch; }
 `;
 
 // Line icons on a 24 px grid in currentColor (decorative).
-function Glyph({ name, size = 20 }: { name: 'bolt' | 'lock' | 'expand' | 'scale'; size?: number }) {
+function Glyph({ name, size = 20 }: { name: 'expand'; size?: number }) {
   return (
     <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" style={{ flex: 'none' }}>
-      {name === 'bolt' ? <path d="M13 2.5 4.5 13.5h6.5l-1 8 8.5-11h-6.5z" /> : null}
-      {name === 'lock' ? <><rect x="5" y="10.5" width="14" height="10" rx="2" /><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" /></> : null}
       {name === 'expand' ? <><path d="M14.5 4.5h5v5" /><path d="M9.5 19.5h-5v-5" /><path d="M19.5 4.5 13.5 10.5" /><path d="M4.5 19.5l6-6" /></> : null}
-      {name === 'scale' ? <><path d="M12 4v16" /><path d="M5 8h14" /><path d="M5 8l-2.5 6a3 3 0 0 0 5 0z" /><path d="M19 8l-2.5 6a3 3 0 0 0 5 0z" /><path d="M8.5 20h7" /></> : null}
     </svg>
   );
 }
 
 function Mono({ children, size = 11.5 }: { children?: ReactNode; size?: number }) {
   return <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: size, fontWeight: 500, letterSpacing: '.06em', textTransform: 'uppercase' }}>{children}</span>;
-}
-
-// The product's name: the page's heading (h1) on its own page, else an h2; large, tight and balanced.
-function Name({ own, children }: { own: boolean; children?: ReactNode }) {
-  return own
-    ? <h1 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(34px, 4.6vw, 60px)', lineHeight: 1.02, letterSpacing: '-.035em', color: 'var(--uk-color-heading)', overflowWrap: 'anywhere', textWrap: 'balance' }}>{children}</h1>
-    : <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(30px, 4vw, 52px)', lineHeight: 1.02, letterSpacing: '-.035em', color: 'var(--uk-color-heading)', overflowWrap: 'anywhere', textWrap: 'balance' }}>{children}</h2>;
-}
-
-// The values of the product's attributes with these names, in order, each once.
-function valuesOf(p: ProductData, names: string[]): string[] {
-  const attrs = Array.isArray(p.attributes) ? p.attributes : [];
-  const out: string[] = [];
-  for (const n of names) {
-    const a = attrs.find((x) => x && typeof x.name === 'string' && x.name.trim().toLowerCase() === n);
-    for (const v of a && Array.isArray(a.values) ? a.values : []) if (typeof v === 'string' && v.trim() && !/^https?:/i.test(v.trim()) && !out.includes(v.trim())) out.push(v.trim());
-  }
-  return out.slice(0, 8);
-}
-
-// The description's opening: its blocks before the first heading (all of it when it has none).
-function opening(blocks: TextBlock[]): TextBlock[] {
-  const at = blocks.findIndex((b) => b && b.kind === 'h');
-  return at > 0 ? blocks.slice(0, at) : at === 0 ? [] : blocks;
 }
 
 function Stage({ p, photos, ratio, t, own }: { p: ProductData; photos: ImageData[]; ratio: string; t: Translate; own: boolean }) {
@@ -165,22 +159,7 @@ export default function ProductShowcase(p: Props) {
   const photos = (Array.isArray(item.images) ? item.images : []).filter((x) => x && typeof x.url === 'string');
   const ratioKey = typeof p.ratio === 'string' ? p.ratio : 'landscape';
   const ratio = Object.hasOwn(RATIOS, ratioKey) ? RATIOS[ratioKey] : RATIOS.landscape;
-  const chips = valuesOf(item, (p.chips ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean).slice(0, 4));
-  const rating = item.rating && item.rating.count > 0 && t('product.rating') ? item.rating : null;
-  // the theme's settings (every one filled in by the platform; without them, the defaults)
-  const ts = site?.theme_settings ?? {};
-  const licenseName = (typeof ts.license_option === 'string' ? ts.license_option : 'License').trim().toLowerCase();
-  const licensed = !!licenseName && (Array.isArray(item.options) ? item.options : []).some((o) => o && o.variant && typeof o.name === 'string' && (o.name.trim().toLowerCase() === licenseName || (licenseName === 'license' && o.name.trim().toLowerCase() === 'licence')));
-  const paying = p.show_payment !== 'hide' && paymentMarks(site?.store.payment_methods).length > 0 && !!t('digital.checkout');
-  const description = p.description === 'hide' ? [] : p.description === 'opening' ? opening(item.description ?? []) : item.description ?? [];
-  const labels = {
-    add: t('product.add_to_cart'), sold_out: t('product.sold_out'), unavailable: t('product.unavailable'), preorder: t('product.preorder'), backorder: t('product.backorder'),
-    was: t('product.was'), now: t('product.now'), quantity: ts.quantity_box === true ? t('common.quantity') : '', purchase: t('product.purchase_options'), one_time: t('product.one_time'),
-    subscribe: t('product.subscribe'), trial: t('product.trial'), save: (percent: number) => t('product.save', { percent }),
-    delivered: (every: string) => t('product.delivered', { every }), billed: (every: string) => t('product.billed', { every }),
-    payments: (count: number) => t('product.payments', { count }), trial_then: (days: string, price: string) => t('product.trial_then', { days, price }),
-    promise: t('product.promise'), addons: t('product.addons'), addon: (name: string, price: string) => t('product.addon', { name, price }),
-  };
+  const pricesHidden = pricesHiddenFor(site, t('product.sign_in_prices'), { label: t('product.prices_pending'), href: site?.theme_settings?.apply_page });
   const previews = p.gallery === 'pages'
     ? <Pages p={item} photos={photos} ratio={ratio} t={t} own={own} />
     : p.gallery === 'grid' ? <GridPreviews p={item} photos={photos} ratio={ratio} t={t} own={own} /> : <Stage p={item} photos={photos} ratio={ratio} t={t} own={own} />;
@@ -189,77 +168,7 @@ export default function ProductShowcase(p: Props) {
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1.2fr) minmax(0, 1fr)', gap: 'clamp(32px, 5vw, 72px)', alignItems: 'start' }}>
           <div className="pv-previews" style={{ position: 'sticky', top: 'calc(var(--uk-header-sticky, 0px) + 24px)', minWidth: 0 }}>{previews}</div>
-          <div style={{ display: 'grid', gap: 'var(--uk-space-5)', minWidth: 0 }}>
-            <div style={{ display: 'grid', gap: 'var(--uk-space-3)' }}>
-              <Breadcrumbs items={[t('navigation.home') ? { name: t('navigation.home'), url: '/' } : null, item.category, { name: item.name, url: item.url }]} label={t('navigation.breadcrumb')} />
-              <Name own={own}>{item.name}</Name>
-              {rating ? (
-                <p style={{ display: 'flex', alignItems: 'center', gap: 8, margin: 0, fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-                  <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-                    {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={16} />)}
-                  </span>
-                  {t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}
-                </p>
-              ) : null}
-              {chips.length ? (
-                <ul style={{ display: 'flex', flexWrap: 'wrap', gap: 6, margin: 0, padding: 0, listStyle: 'none' }}>
-                  {chips.map((c) => (
-                    <li key={c} style={{ padding: '5px 10px', borderRadius: 'var(--uk-radius-sm)', boxShadow: 'inset 0 0 0 1px var(--uk-color-line-strong)', color: 'var(--uk-color-ink)' }}><Mono size={11}>{c}</Mono></li>
-                  ))}
-                </ul>
-              ) : null}
-            </div>
-            <ProductForm product={item} labels={labels} primary={own} locale={site?.locale} purchaseDefault={p.purchase_default === 'subscribe' ? 'subscription' : 'standard'} addons={p.addons} />
-            {p.blocks}
-            {p.delivery_title || paying || licensed ? (
-              <ul style={{ display: 'grid', gap: 'var(--uk-space-3)', margin: 0, padding: 'var(--uk-space-4) 0 0', listStyle: 'none', borderTop: '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-                {p.delivery_title ? (
-                  <li style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
-                    <span style={{ display: 'grid', placeItems: 'center', width: 32, height: 32, flex: 'none', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-highlight)', color: 'var(--uk-color-heading)' }}><Glyph name="bolt" size={17} /></span>
-                    <span style={{ display: 'grid', gap: 2, paddingTop: 5 }}>
-                      <strong style={{ color: 'var(--uk-color-heading)', fontWeight: 600 }}>{p.delivery_title}</strong>
-                      {p.delivery_text ? <span>{p.delivery_text}</span> : null}
-                    </span>
-                  </li>
-                ) : null}
-                {paying ? (
-                  <li style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                    <span style={{ display: 'grid', placeItems: 'center', width: 32, flex: 'none', color: 'var(--uk-color-ink)' }}><Glyph name="lock" size={17} /></span>
-                    <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '6px 12px', minWidth: 0 }}>
-                      <span>{t('digital.checkout')}</span>
-                      <PaymentIcons methods={site?.store.payment_methods} label={t('footer.payment_methods')} />
-                    </div>
-                  </li>
-                ) : null}
-                {licensed && t('digital.compare_licenses') ? (
-                  <li style={{ display: 'flex', alignItems: 'center', gap: 12 }}>
-                    <span style={{ display: 'grid', placeItems: 'center', width: 32, flex: 'none', color: 'var(--uk-color-ink)' }}><Glyph name="scale" size={17} /></span>
-                    <a className="uk-link" href="#licenses">{t('digital.compare_licenses')}</a>
-                  </li>
-                ) : null}
-              </ul>
-            ) : null}
-            {p.pairs?.items?.length ? (
-              <div>
-                {t('product.pairs_with') ? <h2 style={{ margin: '0 0 var(--uk-space-3)', color: 'var(--uk-color-text-muted)' }}><Mono>{t('product.pairs_with')}</Mono></h2> : null}
-                <SellList list={p.pairs} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
-              </div>
-            ) : null}
-            {item.bundle.length && t('product.bundle') ? (
-              <div>
-                <h2 style={{ margin: '0 0 var(--uk-space-2)', color: 'var(--uk-color-text-muted)' }}><Mono>{t('product.bundle')}</Mono></h2>
-                <ul style={{ display: 'grid', gap: 0, margin: 0, padding: 0, listStyle: 'none', borderTop: '1px solid var(--uk-color-line)' }}>
-                  {item.bundle.map((b, i) => (
-                    <li key={i} style={{ display: 'flex', justifyContent: 'space-between', gap: 12, padding: '10px 0', borderBottom: '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)' }}>
-                      {b.url ? <a href={b.url} style={{ color: 'var(--uk-color-ink)', fontWeight: 600, textUnderlineOffset: 3 }}>{b.name}</a> : <span style={{ fontWeight: 600 }}>{b.name}</span>}
-                      <span style={{ color: 'var(--uk-color-text-muted)', fontVariantNumeric: 'tabular-nums' }}>{`× ${b.quantity}`}</span>
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ) : null}
-            {description.length ? <div style={{ fontSize: 'var(--uk-text-md)', color: 'var(--uk-color-text-muted)', maxWidth: '64ch' }}><RichText value={description} /></div> : null}
-          </div>
+          <ProductInfo product={item} primary={own} locale={site?.locale} pricesHidden={pricesHidden} blocks={p.blocks} style={{ minWidth: 0 }} />
         </div>
       </Container>
     </section>

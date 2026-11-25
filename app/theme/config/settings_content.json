@@ -40,16 +40,6 @@
     },
     {
       "type": "field_group",
-      "label": "Product page",
-      "fields": [
-        {
-          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": false,
-          "description": "Turn on when shoppers buy more than one, such as seats for a team."
-        }
-      ]
-    },
-    {
-      "type": "field_group",
       "label": "Header",
       "fields": [
         { "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true }
