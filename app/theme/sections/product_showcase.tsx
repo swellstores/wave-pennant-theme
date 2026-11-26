@@ -77,6 +77,7 @@ export const styles = `
 & .uk-product-trail { margin-bottom: 0; }
 & [data-block-type="product_title"] .uk-heading { margin: 0; font-weight: 700; font-size: clamp(30px, 4vw, 52px); line-height: 1.02; letter-spacing: -.035em; overflow-wrap: anywhere; }
 & [data-block-type="product_title"] h1.uk-heading { font-size: clamp(34px, 4.6vw, 60px); }
+& .uk-product-info [data-block-type="product_title"]:has(~ [data-block]:not(:empty)) > .uk-heading:last-child { margin-bottom: .45em; }
 & .uk-product-rating { gap: 8px; margin: 0; }
 & [data-block-type="product_rating"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
 & [data-block-type="product_rating"] .uk-stars svg[fill="none"] { display: none; }
