@@ -1,8 +1,8 @@
 import type { ProductList, SiteInfo, Translate } from 'ui-kit';
 import { pricesHiddenFor, SellList } from 'ui-kit';
 
-// A product section's block: products that go with it (its up-sells by default), each with one-click add, under a
-// small caps label.
+// A product section's block: products that go with it (its up-sells by default), each with one-click add and a reviews
+// app's stars (with the Star rating theme setting on), under a small caps label.
 export const schema = {
   label: 'Pairs with',
   icon: 'grid',
@@ -23,7 +23,7 @@ export default function PairedProducts({ t, site, products }: Props) {
           <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: 11.5, fontWeight: 500, letterSpacing: '.06em', textTransform: 'uppercase' }}>{t('product.pairs_with')}</span>
         </h2>
       ) : null}
-      <SellList list={products} pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
+      <SellList list={products} pricesHidden={hidden} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), rating: site?.theme_settings?.card_rating !== false ? (average, count) => t('product.rated', { average, count }) : undefined }} />
     </div>
   );
 }
