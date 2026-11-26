@@ -12,7 +12,7 @@ import type { ImageData, ProductData, SiteInfo, Translate } from 'ui-kit';
 //   form for the price, options, purchase options, add-ons, quantity and button wherever they sit). By default as
 //   before: the trail, the name (the page's heading), a reviews app's rating, chips of the product's own attribute
 //   values (formats, software), the price, license tiers and other options, purchase options for memberships,
-//   cross-sells as add-ons, the quantity box (hidden), the button, the delivery promise with secure checkout and the
+//   cross-sells as add-ons, the quantity box (with the Quantity box theme setting on), the button, the delivery promise with secure checkout and the
 //   license comparison link, the up-sells ("Pairs with"), a bundle's items and the description. The core blocks take the theme's type here (styles below). The retired fields are what blocks hold now
 //   (chips, purchase option chosen first, add-ons, up-sells, delivery promise, secure checkout line, description); a
 //   template from before blocks is read with the default blocks.
@@ -33,19 +33,27 @@ export const schema = {
   ],
   blocks: {
     types: [
-      'product_breadcrumbs', 'product_title', 'product_rating', 'product_chips', 'product_price', 'variant_picker', 'purchase_choice', 'add_ons', 'product_quantity',
-      'add_to_cart', 'product_stock', 'buy_assurance', 'paired_products', 'bundle_contents', 'product_description', 'collapsible_row',
+      'product_breadcrumbs', 'product_title', 'product_rating', 'product_chips', 'product_price', 'variant_picker', 'purchase_choice', 'add_ons', 'quantity_box',
+      'product_quantity', 'add_to_cart', 'product_stock', 'buy_assurance', 'paired_products', 'bundle_contents', 'product_description', 'collapsible_row',
       'text', 'promises', 'app_block',
     ],
     max: 30,
     default: [
       { type: 'product_breadcrumbs' }, { type: 'product_title' }, { type: 'product_rating' }, { type: 'product_chips', props: { names: 'Format, Software' } },
       { type: 'product_price' }, { type: 'variant_picker' }, { type: 'purchase_choice', props: { first: 'one_time' } }, { type: 'add_ons', props: { products: { from: 'cross_sells', limit: 2 } } },
-      { type: 'add_to_cart' },
+      { type: 'quantity_box' }, { type: 'add_to_cart' },
       { type: 'buy_assurance', props: { delivery_title: 'Instant download', delivery_text: 'Your files arrive by email the moment you pay.', show_payment: 'show' } },
       { type: 'paired_products', props: { products: { from: 'up_sells', limit: 3 } } }, { type: 'bundle_contents' }, { type: 'product_description' },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: 'product_chips', props: { names: 'chips' } },
+      { block: 'purchase_choice', props: { first: 'purchase_default' } },
+      { block: 'add_ons', props: { products: 'addons' } },
+      { block: 'paired_products', props: { products: 'pairs' } },
+      { block: 'buy_assurance', props: { delivery_title: 'delivery_title', delivery_text: 'delivery_text', show_payment: 'show_payment' } },
+      { block: 'product_description', when: { description: 'hide' }, hide: true },
+    ],
   },
 } as const;
 
@@ -66,10 +74,10 @@ export const styles = `
 & .uk-product-info > div:not([data-block]) { display: grid; gap: var(--uk-space-3); }
 & .uk-product-info [data-block]:empty { display: none; }
 & .uk-product-info > div:not([data-block]) + [data-block-type="product_chips"] { margin-top: calc(var(--uk-space-3) - var(--uk-space-5)); }
-& [data-block-type="product_breadcrumbs"] > div { margin-bottom: 0 !important; }
+& .uk-product-trail { margin-bottom: 0; }
 & [data-block-type="product_title"] .uk-heading { margin: 0; font-weight: 700; font-size: clamp(30px, 4vw, 52px); line-height: 1.02; letter-spacing: -.035em; overflow-wrap: anywhere; }
 & [data-block-type="product_title"] h1.uk-heading { font-size: clamp(34px, 4.6vw, 60px); }
-& [data-block-type="product_rating"] > p { gap: 8px !important; margin: 0 !important; }
+& .uk-product-rating { gap: 8px; margin: 0; }
 & [data-block-type="product_rating"] .uk-stars { gap: 2px; color: var(--uk-color-highlight); }
 & [data-block-type="product_rating"] .uk-stars svg[fill="none"] { display: none; }
 & [data-block-type="product_description"] > div { max-width: 64ch; }

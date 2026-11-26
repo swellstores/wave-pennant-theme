@@ -72,10 +72,9 @@
           }
         },
         {
-          "id": "product_quantity",
-          "type": "product_quantity",
-          "props": {},
-          "hidden": true
+          "id": "quantity_box",
+          "type": "quantity_box",
+          "props": {}
         },
         {
           "id": "add_to_cart",
