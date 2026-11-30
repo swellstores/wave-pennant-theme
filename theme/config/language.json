@@ -90,42 +90,6 @@
     "sample": "Read a sample",
     "track": "Preview {number}"
   },
-  "downloads": {
-    "$label": "Account: your downloads",
-    "$notes": {
-      "title": "Heading of the downloads panel on the account page",
-      "intro": "Line under that heading",
-      "email": "Note when the downloads list can't be shown here",
-      "orders": "Link to the account's orders",
-      "open": "Button that opens an order's downloads page",
-      "open_named": "That button's full name (screen readers); {number} is the order's",
-      "left": "How many downloads are left for a file",
-      "unlimited": "A file with no download limit",
-      "until": "When downloads stop; {date} is filled in",
-      "keys": "Heading over an item's license keys",
-      "version": "A file's version; {version} is filled in",
-      "empty": "No downloads in the account yet",
-      "suspended": "An item paused while its subscription isn't active",
-      "ended": "An item that can't be downloaded any more (refunded, canceled, expired or used up)"
-    },
-    "title": "Your downloads",
-    "intro": "Files, links and license keys from your orders.",
-    "email": "Each order has its own downloads page. We emailed you its link when you paid, and it is on the order too.",
-    "orders": "Go to your orders",
-    "open": "Open downloads",
-    "open_named": "Open the downloads for order {number}",
-    "left": {
-      "one": "{count} download left",
-      "other": "{count} downloads left"
-    },
-    "unlimited": "Unlimited downloads",
-    "until": "Available until {date}",
-    "keys": "License keys",
-    "version": "Version {version}",
-    "empty": "No downloads yet. Your purchases will show up here.",
-    "suspended": "Paused while the subscription isn't active",
-    "ended": "No longer available"
-  },
   "creator": {
     "$label": "Creator profile",
     "$notes": {
