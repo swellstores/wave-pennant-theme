@@ -10,9 +10,11 @@
     },
     {
       "id": "downloads",
-      "type": "account_downloads",
+      "type": "app_block",
       "props": {
-        "account": "current"
+        "app": "digital_downloads",
+        "block": "downloads",
+        "settings": {}
       }
     }
   ]
