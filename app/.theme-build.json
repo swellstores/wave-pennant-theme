@@ -1,7 +1,7 @@
 {
   "note": "Written by wave/dev/build-theme.mjs. Do not edit files here: edit the core or the theme folder, then build.",
   "core": "../../wave/theme-core",
-  "theme": "../../theme-digital",
+  "theme": "../../../swell-apps-backups/wt-pennant/theme-pennant-master",
   "files": {
     ".gitignore": "733961d725dbb9949a0c56081b74be6b056cdca54a228e40141b6d051dd63ecb",
     ".swellrc": "44d63264a65cff78bb827cb990d973a5cdc49bc5ccc5fb5188d8363822b8979e",
@@ -9,7 +9,7 @@
     "LICENSE": "a1301072e1f5dbfb393fc7e6baabe9369ad0f8356b6858a8402446d3461325a9",
     "assets/preview-mobile.png": "ed3fe3b8b0a8e69653566f3ab484f0038af2381e815293267421be5adff56486",
     "assets/preview.png": "99b6b14a7a161314acbc9f63b011bc081fdf21ede00e36d0267af58e8eae1c32",
-    "swell.json": "e44f2e1678d45e76decd506e5c6cd8580f99ead030b84b34072ff3050e732156",
+    "swell.json": "f6bdab9c976b1ea279eba27296d9d5aa6c933b9b2028f872531bb928b656d2ec",
     "theme/blocks/add_ons.tsx": "69ded3bd1b8d9ba5555226c1934993026b8ac0d0c17049f182291187d1d8383c",
     "theme/blocks/add_to_cart.tsx": "fbfe2739fb42d4459bdb668495ff030387429f2b42e43d33bb838423b031c925",
     "theme/blocks/bundle_contents.tsx": "c5f8c22ffe37bc08a4b2522aafc3b7f46700b247e43c43579f2b9faaca59058b",
@@ -45,7 +45,7 @@
     "theme/config/language.json": "4932c9454232c735bf1619e4425772fecdb4ffeb7b1fdd8ef6dc646227119325",
     "theme/config/settings.json": "48f90c27ea91ed9088f59d4ec231c54478b3eaf207b0dc2d1091222d8b181d3f",
     "theme/config/settings_content.json": "a08a557ef6268d21fb286fae3b25928e26a18998c3a243cc1f77ac550f1acfe1",
-    "theme/config/version.json": "5293d29528d113838cf98e2f92eb7688a7472004ea944340293cbeb0900222af",
+    "theme/config/version.json": "4e2185633354139e8ca9ba2c6a30e1171ff455ebdeca1c6945be83c6fd60c61e",
     "theme/groups/footer.json": "fefb7ec455077f3c9aeb9bcc92529930e11648bd368aeb9dd187dc2c4b0d4c60",
     "theme/groups/header.json": "22a0e1aa00141cf7c2b6421e7ad68432f8d73e2096ab9a7e147143ed79968131",
     "theme/sections/account_downloads.tsx": "52a5c2bf36898a8c392afbb9efdc4981d99ca36e93551fa5dcf5278e30093642",
