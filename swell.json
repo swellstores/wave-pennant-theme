@@ -2,7 +2,7 @@
   "id": "pennant",
   "name": "Pennant",
   "type": "theme",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "A type-led theme for selling downloads, licenses and memberships",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
@@ -16,7 +16,8 @@
       {
         "id": "digital_downloads",
         "required": true,
-        "why": "Delivers the files, links and license keys shoppers buy, by email and on each order's downloads page"
+        "min_version": "2.0.0",
+        "why": "Delivers the files, links and license keys shoppers buy: by email, on each order's downloads page and in their account"
       }
     ],
     "listing": {
