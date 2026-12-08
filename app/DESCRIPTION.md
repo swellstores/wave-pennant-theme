@@ -17,3 +17,5 @@ Pennant is a type-led theme for creators and small studios selling things people
 **Plain and fast.** Pennant sends no script of its own: every control is a link or a plain form, and fonts swap in without shifting the page. Text meets contrast guidelines on every background, and ticks, dashes and buttons are named for screen readers.
 
 **Good to know.** Pennant needs Swell's Digital Downloads app, which delivers the files, links and license keys shoppers buy by email and on each order's private downloads page; the theme never links to a file itself. The account page points buyers there but doesn't list their downloads yet. A membership is a subscription product, with no members-only pages. License terms, perks, quotes and your bio start empty for you to write. There is no sticky buy bar, lightbox, pay-what-you-want pricing or launch countdown.
+
+**Free and open source.** Pennant costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-pennant-theme) under the MIT license.

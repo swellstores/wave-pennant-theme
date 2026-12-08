@@ -6,6 +6,7 @@
   "description": "A type-led theme for selling downloads, licenses and memberships",
   "support_email": "support@swell.is",
   "documentation_url": "https://developers.swell.is/app-guides/wave",
+  "repository_url": "https://github.com/swellstores/wave-pennant-theme",
   "preview_src": "assets/preview.png",
   "preview_mobile_src": "assets/preview-mobile.png",
   "theme": {
