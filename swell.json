@@ -17,7 +17,7 @@
       {
         "id": "digital_downloads",
         "required": true,
-        "min_version": "2.0.0",
+        "min_version": "2.0.2",
         "why": "Delivers the files, links and license keys shoppers buy: by email, on each order's downloads page and in their account"
       }
     ],
