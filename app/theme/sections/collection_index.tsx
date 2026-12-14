@@ -15,7 +15,7 @@ export const schema = {
     { id: 'link_href', type: 'url', label: 'Link', default: '/categories' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['index', 'tiles'], default: 'index' },
     { id: 'images', type: 'select', label: 'Category photos', options: ['show', 'hide'], default: 'show' },
-    { id: 'page_list', type: 'select', label: 'The categories page\'s own list (its heading)', options: ['no', 'yes'], default: 'no' },
+    { id: 'page_list', type: 'select', label: 'The categories page\'s own list', help: 'Its heading is the page\'s.', options: ['no', 'yes'], default: 'no' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

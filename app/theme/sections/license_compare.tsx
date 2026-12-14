@@ -21,14 +21,14 @@ export const schema = {
     {
       id: 'tiers', type: 'list', label: 'Tiers, in the order of the option\'s values', max: 4,
       item: [
-        { id: 'name', type: 'text', label: 'Name (a page without a product)' },
+        { id: 'name', type: 'text', label: 'Name', help: 'For a page without a product.' },
         { id: 'note', type: 'text', label: 'One line about it' },
         { id: 'popular', type: 'select', label: 'Mark as most popular', options: ['no', 'yes'], default: 'no' },
       ],
       default: [],
     },
     {
-      id: 'rows', type: 'list', label: 'Terms (yes, no or your words, one per tier)', max: 14,
+      id: 'rows', type: 'list', label: 'Terms', help: 'Write yes, no or your own words, one per tier.', max: 14,
       item: [
         { id: 'label', type: 'text', label: 'Use' },
         { id: 'a', type: 'text', label: 'First tier' },

@@ -13,11 +13,11 @@ export const schema = {
     { id: 'heading', type: 'text', label: 'Heading', default: 'Stay in touch' },
     { id: 'text', type: 'textarea', label: 'Text', default: 'Get new releases and updates by email.' },
     {
-      id: 'perks', type: 'list', label: 'What subscribers get (your promise)', max: 4,
+      id: 'perks', type: 'list', label: 'What subscribers get', help: 'Your promise to subscribers.', max: 4,
       item: [{ id: 'text', type: 'text', label: 'Text' }],
       default: [],
     },
-    { id: 'button_label', type: 'text', label: 'Button label (empty: Subscribe)' },
+    { id: 'button_label', type: 'text', label: 'Button label', help: 'Leave empty to show "Subscribe".' },
     { id: 'note', type: 'text', label: 'Note under the form', default: 'No spam. Unsubscribe any time.' },
     { id: 'image', type: 'image', label: 'Freebie cover or photo' },
     { id: 'tone', type: 'select', label: 'Background', options: ['highlight', 'inverse', 'muted', 'page'], default: 'highlight' },

@@ -10,12 +10,12 @@ import type { ImageData, Money, ProductData, ProductList, SiteInfo, Translate } 
 export const schema = {
   label: 'Bundle offer',
   fields: [
-    { id: 'product', type: 'product', label: 'Bundle (empty: the first bundle in the list below)' },
+    { id: 'product', type: 'product', label: 'Bundle', help: 'Leave empty to use the first bundle in the list below.' },
     { id: 'products', type: 'product_list', label: 'Look for a bundle in', max: 24, default: { from: 'all', sort: 'best_selling', limit: 24 } },
-    { id: 'items', type: 'product_list', label: 'Products in it (their photos and prices)', max: 6 },
-    { id: 'eyebrow', type: 'text', label: 'Eyebrow (empty: Bundle)' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the bundle\'s name)' },
-    { id: 'text', type: 'textarea', label: 'Text (empty: the start of its description)' },
+    { id: 'items', type: 'product_list', label: 'Products in it', help: 'Their photos and prices are shown.', max: 6 },
+    { id: 'eyebrow', type: 'text', label: 'Eyebrow', help: 'Leave empty to show "Bundle".' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the bundle\'s name.' },
+    { id: 'text', type: 'textarea', label: 'Text', help: 'Leave empty to use the start of its description.' },
     { id: 'align', type: 'select', label: 'Covers', options: ['left', 'right'], default: 'left' },
     { id: 'tone', type: 'select', label: 'Background', options: ['muted', 'page', 'inverse'], default: 'muted' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

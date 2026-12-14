@@ -8,7 +8,7 @@ export const schema = {
   label: 'Add-ons',
   icon: 'list',
   fields: [
-    { id: 'products', type: 'product_list', label: 'Add-on tick boxes (the product\'s cross-sells)', max: 2, default: { from: 'cross_sells', limit: 2 } },
+    { id: 'products', type: 'product_list', label: 'Add-on tick boxes', help: 'The product\'s cross-sells.', max: 2, default: { from: 'cross_sells', limit: 2 } },
   ],
 } as const;
 

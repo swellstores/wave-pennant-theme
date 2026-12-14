@@ -15,11 +15,11 @@ export const schema = {
     { id: 'heading', type: 'text', label: 'Heading', default: 'What\'s included' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
     {
-      id: 'facts', type: 'list', label: 'Facts (attribute names, shown when the product has them)', max: 12,
+      id: 'facts', type: 'list', label: 'Facts', help: 'Use attribute names. They show when the product has them.', max: 12,
       item: [
         { id: 'attribute', type: 'text', label: 'Attribute name' },
         { id: 'icon', type: 'select', label: 'Icon', options: ['file', 'drive', 'book', 'app', 'tag', 'calendar', 'play', 'clock', 'bars', 'key', 'infinity', 'globe', 'frame', 'music'], default: 'file' },
-        { id: 'label', type: 'text', label: 'Label (empty: the attribute\'s name)' },
+        { id: 'label', type: 'text', label: 'Label', help: 'Leave empty to use the attribute\'s name.' },
       ],
       default: [
         { attribute: 'Format', icon: 'file' }, { attribute: 'File size', icon: 'drive' }, { attribute: 'Pages', icon: 'book' }, { attribute: 'Software', icon: 'app' },
@@ -29,7 +29,7 @@ export const schema = {
     },
     { id: 'others', type: 'select', label: 'The product\'s other attributes', options: ['show', 'hide'], default: 'show' },
     {
-      id: 'items', type: 'list', label: 'Included with every product here (your promise)', max: 8,
+      id: 'items', type: 'list', label: 'Included with every product here', help: 'Your promise to buyers.', max: 8,
       item: [{ id: 'text', type: 'text', label: 'Text' }],
       default: [],
     },

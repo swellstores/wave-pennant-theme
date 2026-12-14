@@ -11,9 +11,9 @@ export const schema = {
   label: 'Audio, video and sample previews',
   fields: [
     { id: 'product', type: 'product', label: 'Product', default: 'current' },
-    { id: 'attributes', type: 'text', label: 'Attributes that hold preview files (names, comma separated)', default: 'Preview, Sample' },
+    { id: 'attributes', type: 'text', label: 'Attributes that hold preview files', help: 'Separate names with commas.', default: 'Preview, Sample' },
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: Listen or Watch)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to show "Listen or Watch".' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted', 'dark'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

@@ -19,7 +19,7 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'auto', type: 'select', label: 'Facts from the store (checkout, refunds, support)', options: ['show', 'hide'], default: 'show' },
+    { id: 'auto', type: 'select', label: 'Facts from the store', help: 'Covers checkout, refunds and support.', options: ['show', 'hide'], default: 'show' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['strip', 'panel'], default: 'strip' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'muted'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },

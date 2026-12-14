@@ -9,9 +9,9 @@ export const schema = {
   label: 'Delivery and checkout',
   icon: 'list',
   fields: [
-    { id: 'delivery_title', type: 'text', label: 'Delivery promise (empty: none)', default: 'Instant download' },
+    { id: 'delivery_title', type: 'text', label: 'Delivery promise', help: 'Leave empty for no delivery promise.', default: 'Instant download' },
     { id: 'delivery_text', type: 'text', label: 'Delivery promise: details', default: 'Your files arrive by email the moment you pay.' },
-    { id: 'show_payment', type: 'select', label: 'Secure checkout line (with the logos of the store\'s payment methods)', options: ['show', 'hide'], default: 'show' },
+    { id: 'show_payment', type: 'select', label: 'Secure checkout line', help: 'Shown with the logos of the store\'s payment methods.', options: ['show', 'hide'], default: 'show' },
   ],
 } as const;
 

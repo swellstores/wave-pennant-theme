@@ -7,7 +7,7 @@ export const schema = {
   label: 'Chips',
   icon: 'tag',
   fields: [
-    { id: 'names', type: 'text', label: 'Attributes shown as chips (names, comma separated)', default: 'Format, Software' },
+    { id: 'names', type: 'text', label: 'Attributes shown as chips', help: 'Separate names with commas.', default: 'Format, Software' },
   ],
 } as const;
 

@@ -12,14 +12,14 @@ import type { Money, ProductData, ProductList, SiteInfo, SubscriptionPlan, Trans
 export const schema = {
   label: 'Membership plans',
   fields: [
-    { id: 'product', type: 'product', label: 'Membership (empty: the first with plans in the list below)' },
+    { id: 'product', type: 'product', label: 'Membership', help: 'Leave empty to use the first one with plans in the list below.' },
     { id: 'products', type: 'product_list', label: 'Look for a membership in', max: 24, default: { from: 'all', sort: 'best_selling', limit: 24 } },
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading', default: 'Become a member' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
     { id: 'perks_heading', type: 'text', label: 'Perks heading', default: 'Every plan includes' },
     {
-      id: 'perks', type: 'list', label: 'Perks (your promise)', max: 8,
+      id: 'perks', type: 'list', label: 'Perks', help: 'Your promise to members.', max: 8,
       item: [{ id: 'text', type: 'text', label: 'Text' }],
       default: [],
     },
