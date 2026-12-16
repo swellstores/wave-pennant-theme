@@ -2,9 +2,9 @@ Pennant is a type-led theme for creators and small studios selling things people
 
 **Show what's inside.** Product pages lead with previews: a large image with thumbnails, a "look inside" strip of pages, or a grid. Audio plays as a track list, video plays with the product photo as its poster, and PDFs become "Read a sample" links, all from files in the product's Preview and Sample attributes. Nothing loads until the shopper presses play.
 
-**Licenses made clear.** License tiers are your product's variants. Shoppers pick one in the buy box, or compare them side by side as cards or a table, with Swell's price for each tier and your terms as ticks, dashes or words. When the license is the only choice, each tier adds to the cart in one click, and a licenses page layout compares the terms without prices.
+**Licenses made clear.** License tiers are your product's variants. Shoppers pick one in the buy box, or compare them side by side as cards or a table, with Swell's price for each tier and your terms as ticks, dashes or words. When the license is the only choice, each tier adds to the cart in one click, and a licenses page template compares the terms without prices.
 
-**Memberships and presets.** A membership layout turns Swell's subscription plans into plan cards with the monthly cost of longer plans, the saving, a "Best value" mark and a free trial button. A preset layout pairs before and after photos.
+**Memberships and presets.** A membership product template turns Swell's subscription plans into plan cards with the monthly cost of longer plans, the saving, a "Best value" mark and a free trial button. A product template for presets pairs before and after photos.
 
 **What you get, up front.** Fact tiles read the product's attributes: format, file size, pages, software, version, length. Instant delivery is promised in the buy box and at the foot of every page, beside your payment methods, refund policy and support.
 
