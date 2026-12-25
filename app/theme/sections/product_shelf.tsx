@@ -141,7 +141,7 @@ function Badges({ p, t }: { p: ProductData; t: Translate }) {
           style={{
             borderRadius: 'var(--uk-radius-sm)',
             background: b.tone === 'sale' ? 'var(--uk-color-sale)' : b.tone === 'mark' ? 'var(--uk-color-highlight)' : b.tone === 'ink' ? 'var(--uk-color-heading)' : 'var(--uk-color-surface)',
-            color: b.tone === 'sale' ? '#ffffff' : b.tone === 'ink' ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)',
+            color: b.tone === 'sale' ? 'var(--uk-color-on-sale, #ffffff)' : b.tone === 'ink' ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)',
           }}
         >
           <Mono size={12}>{b.text}</Mono>

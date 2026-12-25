@@ -1,7 +1,8 @@
 import type { SectionContext, SiteInfo, Translate } from 'ui-kit';
 import { PaymentIcons, paymentMarks, sectionProduct } from 'ui-kit';
 
-// A product section's block: the reassurance under the buy button, as ruled lines: the merchant's delivery promise,
+// A product section's block: the reassurance under the buy button, as ruled lines: the merchant's delivery promise (the
+// one the theme comes with only on a digital product, Swell's own product type; the merchant's own words on every one),
 // secure checkout with the logos of the store's payment methods (ui-kit PaymentIcons, never their names; no line when
 // none has a logo), and a link to the license comparison when the product has license tiers (the option the theme's
 // license_option setting names). Nothing when none of them applies.
@@ -9,7 +10,7 @@ export const schema = {
   label: 'Delivery and checkout',
   icon: 'list',
   fields: [
-    { id: 'delivery_title', type: 'text', label: 'Delivery promise', help: 'Leave empty for no delivery promise.', default: 'Instant download' },
+    { id: 'delivery_title', type: 'text', label: 'Delivery promise', help: 'Leave empty for no delivery promise. "Instant download" shows only on digital products.', default: 'Instant download' },
     { id: 'delivery_text', type: 'text', label: 'Delivery promise: details', default: 'Your files arrive by email the moment you pay.' },
     { id: 'show_payment', type: 'select', label: 'Secure checkout line', help: 'Shown with the logos of the store\'s payment methods.', options: ['show', 'hide'], default: 'show' },
   ],
@@ -35,14 +36,17 @@ export default function BuyAssurance({ t, site, section, delivery_title, deliver
   const licensed = !!item && !!licenseName && (Array.isArray(item.options) ? item.options : []).some((o) => o && o.variant && typeof o.name === 'string' && (o.name.trim().toLowerCase() === licenseName || (licenseName === 'license' && o.name.trim().toLowerCase() === 'licence')));
   const paying = show_payment !== 'hide' && paymentMarks(site?.store.payment_methods).length > 0 && !!t('digital.checkout');
   const license = licensed && !!t('digital.compare_licenses');
-  if (!delivery_title && !paying && !license) return null;
+  const [title, text] = schema.fields;
+  const own = delivery_title !== title.default || (delivery_text ?? '') !== text.default;
+  const promise = delivery_title && (own || item?.type === 'digital') ? delivery_title : '';
+  if (!promise && !paying && !license) return null;
   return (
     <ul style={{ overflowWrap: 'anywhere', display: 'grid', gap: 'var(--uk-space-3)', margin: 0, padding: 'var(--uk-space-4) 0 0', listStyle: 'none', borderTop: '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
-      {delivery_title ? (
+      {promise ? (
         <li style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
           <span style={{ display: 'grid', placeItems: 'center', width: 32, height: 32, flex: 'none', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-highlight)', color: 'var(--uk-color-heading)' }}><Glyph name="bolt" size={17} /></span>
           <span style={{ display: 'grid', gap: 2, paddingTop: 5 }}>
-            <strong style={{ color: 'var(--uk-color-heading)', fontWeight: 600 }}>{delivery_title}</strong>
+            <strong style={{ color: 'var(--uk-color-heading)', fontWeight: 600 }}>{promise}</strong>
             {delivery_text ? <span>{delivery_text}</span> : null}
           </span>
         </li>
