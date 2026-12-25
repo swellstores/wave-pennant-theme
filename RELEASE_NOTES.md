@@ -4,6 +4,7 @@ Easier labels on products, more links in the header, and returns from the order 
 - **Assurance strip.** Four points stand two by two where they don't fit in one row.
 - **Sidebars.** Category names and the covers' titles keep their room in a page's sidebar.
 - **Header links.** The header shows your menu's links whenever they fit; the search box gives way to its button.
+- **Delivery promise.** "Instant download" under the buy button shows only on digital products. Your own words show on every product, as before.
 - **Filters.** On a computer or tablet, the filters over the products use the whole width, so the list below starts higher.
 - **Blog.** A post without an image gets a tile in its place, so the dates and titles of a row line up.
 - **Password page.** The page visitors see before your store opens can have a photo and colors of its own.
