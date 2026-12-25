@@ -57,7 +57,8 @@ function periodWord(n: number, interval: string, locale?: string): string {
 }
 function moneyText(amount: number, currency: string, locale?: string): string {
   try {
-    return new Intl.NumberFormat(locale || 'en-US', { style: 'currency', currency }).format(amount);
+    // the mark after an Arabic price keeps its "US$" together, as the store's own prices do
+    return new Intl.NumberFormat(locale || 'en-US', { style: 'currency', currency }).format(amount).replace(/([\u200f\u0660-\u0669].*[A-Z]\p{Sc})$/u, '$1\u200e');
   } catch {
     return amount.toFixed(2);
   }

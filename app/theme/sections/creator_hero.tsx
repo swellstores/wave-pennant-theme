@@ -45,11 +45,12 @@ const COVERS = [
   { background: 'var(--uk-color-tile)', color: 'var(--uk-color-heading)' },
   { background: 'var(--uk-color-accent-soft)', color: 'var(--uk-color-heading)' },
 ];
+// From the start; on a page read right to left the whole fan mirrors (--uk-dir, the tilts too).
 const FAN = [
-  { left: '4%', top: '16%', rotate: 'rotate(-8deg)' },
-  { left: '30%', top: '4%', rotate: 'rotate(1.5deg)' },
-  { left: '54%', top: '18%', rotate: 'rotate(9deg)' },
-  { left: '18%', top: '30%', rotate: 'rotate(-2deg)' },
+  { start: '4%', top: '16%', tilt: -8 },
+  { start: '30%', top: '4%', tilt: 1.5 },
+  { start: '54%', top: '18%', tilt: 9 },
+  { start: '18%', top: '30%', tilt: -2 },
 ];
 
 // Covers lift on hover and focus (theme styles, scoped to the section; translate composes with each cover's own rotation),
@@ -88,10 +89,10 @@ function Covers({ items }: { items: ProductData[] }) {
         const at = FAN[i];
         const c = COVERS[i];
         return (
-          <li key={p.id} className="hc-cover" style={{ position: 'absolute', left: at.left, top: at.top, width: '42%', transform: at.rotate, zIndex: i === 1 ? 2 : 1 }}>
-            <a href={p.url} className="uk-media" style={{ display: 'block', position: 'relative', aspectRatio: '3 / 4', borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))', background: c.background, boxShadow: '0 1px 2px rgba(0,0,0,.1), 0 24px 48px rgba(0,0,0,.16)' }}>
+          <li key={p.id} className="hc-cover" style={{ position: 'absolute', insetInlineStart: at.start, top: at.top, width: '42%', transform: `rotate(calc(${at.tilt}deg * var(--uk-dir, 1)))`, zIndex: i === 1 ? 2 : 1 }}>
+            <a href={p.url} className="uk-media" style={{ display: 'block', position: 'relative', aspectRatio: '3 / 4', containerType: 'inline-size', borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))', background: c.background, boxShadow: '0 1px 2px rgba(0,0,0,.1), 0 24px 48px rgba(0,0,0,.16)' }}>
               {p.image ? <Image image={p.image} alt="" sizes="(max-width: 900px) 42vw, 300px" priority={i < 2} /> : (
-                <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'flex-end', justifyContent: i === 2 ? 'flex-end' : 'flex-start', textAlign: i === 2 ? 'right' : 'left', padding: i === 0 ? '12% 34% 12% 12%' : i === 2 ? '12% 12% 12% 34%' : '12%', color: c.color, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(16px, 2vw, 28px)', lineHeight: 1.02, letterSpacing: '-.03em', overflowWrap: 'anywhere' }}>{p.name}</span>
+                <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'flex-end', justifyContent: i === 2 ? 'flex-end' : 'flex-start', textAlign: i === 2 ? 'end' : 'start', paddingBlock: '12%', paddingInline: i === 0 ? '12% 34%' : i === 2 ? '34% 12%' : '12%', color: c.color, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(10px, 12cqi, 28px)', lineHeight: 1.02, letterSpacing: '-.03em', overflowWrap: 'anywhere' }}>{p.name}</span>
               )}
               <span className="uk-visually-hidden">{p.name}</span>
             </a>
@@ -146,7 +147,7 @@ export default function CreatorHero(p: Props) {
       >
         <Container>
           <div className="uk-split" style={{ gridTemplateColumns: stacked ? 'minmax(0, 1fr)' : 'minmax(0, 1.25fr) minmax(0, 1fr)', gap: 'clamp(32px, 5vw, 80px)', alignItems: 'center' }}>
-            <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: stacked ? 'center' : 'start', textAlign: stacked ? 'center' : 'left', minWidth: 0 }}>
+            <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: stacked ? 'center' : 'start', textAlign: stacked ? 'center' : 'start', minWidth: 0 }}>
               {p.eyebrow || count ? (
                 <p style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: stacked ? 'center' : 'flex-start', gap: '6px 14px', margin: 0, color: 'var(--uk-color-text-muted)' }}>
                   {p.eyebrow ? <Mono>{p.eyebrow}</Mono> : null}

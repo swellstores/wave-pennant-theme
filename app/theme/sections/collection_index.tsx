@@ -26,12 +26,16 @@ export const schema = {
 // Hover and focus (theme styles, scoped to the section): an index row's arrow fills with ink and its name slides a little
 // (only for shoppers who don't ask for reduced motion); a tile's name underlines.
 export const styles = `
+& .ci-row { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: clamp(14px, 3vw, 40px); padding: clamp(14px, 2vw, 22px) 0; color: var(--uk-color-heading); text-decoration: none; }
+& .ci-row--photo { grid-template-columns: auto minmax(0, 1fr) auto auto; }
+@media (max-width: 900px) { & .ci-row--photo { grid-template-columns: auto minmax(0, 1fr) auto; } }
+& .ci-name { font-family: var(--uk-font-heading); font-size: clamp(26px, 4.4vw, 60px); font-weight: 700; line-height: 1; letter-spacing: -.04em; overflow-wrap: anywhere; }
 & .ci-go { transition: background-color .2s ease, color .2s ease, box-shadow .2s ease; }
 & .ci-row:hover .ci-go, & .ci-row:focus-visible .ci-go { background: var(--uk-color-heading); color: var(--uk-color-bg); box-shadow: none; }
 & .ci-tile:hover .ci-label, & .ci-tile:focus-visible .ci-label { text-decoration: underline; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) {
   & .ci-name { transition: transform .35s cubic-bezier(.2, .7, .2, 1); }
-  & .ci-row:hover .ci-name { transform: translateX(10px); }
+  & .ci-row:hover .ci-name { transform: translateX(calc(10px * var(--uk-dir, 1))); }
 }
 `;
 
@@ -88,9 +92,9 @@ export default function CollectionIndex(p: Props) {
           <ol style={{ margin: 0, padding: 0, listStyle: 'none', borderTop: '1px solid var(--uk-color-line-strong)' }}>
             {list.map((c, i) => (
               <li key={c.url} style={{ borderBottom: '1px solid var(--uk-color-line-strong)' }}>
-                <a href={c.url} className="ci-row" style={{ display: 'grid', gridTemplateColumns: photos && c.image ? 'auto minmax(0, 1fr) auto auto' : 'auto minmax(0, 1fr) auto', alignItems: 'center', gap: 'clamp(14px, 3vw, 40px)', padding: 'clamp(14px, 2vw, 22px) 0', color: 'var(--uk-color-heading)', textDecoration: 'none' }}>
+                <a href={c.url} className={photos && c.image ? 'ci-row ci-row--photo' : 'ci-row'}>
                   <span style={{ color: 'var(--uk-color-text-subtle)' }}><Mono>{String(i + 1).padStart(2, '0')}</Mono></span>
-                  <span className="ci-name" style={{ fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(26px, 4.4vw, 60px)', lineHeight: 1, letterSpacing: '-.04em', overflowWrap: 'anywhere' }}>{c.name}</span>
+                  <span className="ci-name">{c.name}</span>
                   {photos && c.image ? (
                     <span className="uk-media uk-hide-sm" style={{ width: 'clamp(84px, 9vw, 132px)', aspectRatio: '4 / 3', borderRadius: 'var(--uk-radius-sm)' }}><Image image={c.image} alt="" sizes="132px" /></span>
                   ) : null}

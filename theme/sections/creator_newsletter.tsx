@@ -88,7 +88,7 @@ export default function CreatorNewsletter(p: Props) {
                   </label>
                   {button ? <button type="submit" className="uk-button uk-button--primary" style={{ flex: 'none', minHeight: 52 }}>{button}</button> : null}
                 </div>
-                {p.note ? <p style={{ margin: '2px 0 0 22px', fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)' }}>{p.note}</p> : null}
+                {p.note ? <p style={{ marginBlock: '2px 0', marginInline: '22px 0', fontSize: 'var(--uk-text-xs)', color: 'var(--uk-color-text-muted)' }}>{p.note}</p> : null}
               </form>
             </div>
           </div>

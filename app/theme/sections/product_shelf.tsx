@@ -62,9 +62,9 @@ export const styles = `
 `;
 
 // Small capitals in the theme's third family (a mono by default): attribute lines, counts and badges.
-function Mono({ children, muted = false, size = 11.5 }: { children?: ReactNode; muted?: boolean; size?: number }) {
+function Mono({ children, muted = false, size = 12.5 }: { children?: ReactNode; muted?: boolean; size?: number }) {
   return (
-    <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: size, fontWeight: 500, letterSpacing: '.06em', textTransform: 'uppercase', color: muted ? 'var(--uk-color-text-subtle)' : 'inherit', overflowWrap: 'anywhere' }}>
+    <span style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: size, fontWeight: 500, letterSpacing: '.06em', textTransform: 'uppercase', color: muted ? 'var(--uk-color-text-muted)' : 'inherit', overflowWrap: 'anywhere' }}>
       {children}
     </span>
   );
@@ -113,9 +113,9 @@ function periodWord(n: number, interval: string, locale?: string): string {
 function TypeCover({ p, meta }: { p: ProductData; meta: string[] }) {
   const c = coverOf(p.id);
   return (
-    <span aria-hidden="true" className="ps-cover" style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', gap: 8, padding: '9% 9% 10%', background: c.background, color: c.color, textAlign: 'left' }}>
+    <span aria-hidden="true" className="ps-cover" style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', justifyContent: 'flex-end', gap: 8, padding: '9% 9% 10%', background: c.background, color: c.color, textAlign: 'start' }}>
       <span style={{ display: '-webkit-box', WebkitLineClamp: 4, WebkitBoxOrient: 'vertical', overflow: 'hidden', fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(17px, 2vw, 30px)', lineHeight: 1.02, letterSpacing: '-.03em', overflowWrap: 'anywhere' }}>{p.name}</span>
-      {meta.length ? <span style={{ opacity: 0.8 }}><Mono size={10.5}>{meta.slice(0, 2).join(' · ')}</Mono></span> : null}
+      {meta.length ? <span style={{ opacity: 0.8 }}><Mono size={12}>{meta.slice(0, 2).join(' · ')}</Mono></span> : null}
     </span>
   );
 }
@@ -145,7 +145,7 @@ function Badges({ p, t }: { p: ProductData; t: Translate }) {
             color: b.tone === 'sale' ? 'var(--uk-color-bg)' : b.tone === 'ink' ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)',
           }}
         >
-          <Mono size={10.5}>{b.text}</Mono>
+          <Mono size={12}>{b.text}</Mono>
         </span>
       ))}
     </span>
@@ -282,7 +282,7 @@ export default function ProductShelf(p: Props) {
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }}><Icon name="sliders" size={18} />{chosen ? `${t('filter.button')} (${chosen})` : t('filter.button')}</span>
                 <Icon name="chevron" size={18} />
               </summary>
-              <div style={{ maxWidth: 640 }}>{filterForm}</div>
+              {filterForm}
             </details>
             <ActiveFilters list={list} labels={{ remove: t('filter.remove') }} anchor={anchor} />
           </>

@@ -57,8 +57,8 @@ function Mono({ children }: { children?: ReactNode }) {
 
 function Name({ own, centered, children }: { own: boolean; centered: boolean; children?: ReactNode }) {
   return own
-    ? <h1 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(40px, 6vw, 88px)', lineHeight: 0.98, letterSpacing: '-.045em', color: 'var(--uk-color-heading)', textAlign: centered ? 'center' : 'left', overflowWrap: 'anywhere', textWrap: 'balance' }}>{children}</h1>
-    : <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(34px, 4.6vw, 64px)', lineHeight: 1, letterSpacing: '-.04em', color: 'var(--uk-color-heading)', textAlign: centered ? 'center' : 'left', overflowWrap: 'anywhere', textWrap: 'balance' }}>{children}</h2>;
+    ? <h1 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(40px, 6vw, 88px)', lineHeight: 0.98, letterSpacing: '-.045em', color: 'var(--uk-color-heading)', textAlign: centered ? 'center' : 'start', overflowWrap: 'anywhere', textWrap: 'balance' }}>{children}</h1>
+    : <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(34px, 4.6vw, 64px)', lineHeight: 1, letterSpacing: '-.04em', color: 'var(--uk-color-heading)', textAlign: centered ? 'center' : 'start', overflowWrap: 'anywhere', textWrap: 'balance' }}>{children}</h2>;
 }
 
 export default function CreatorProfile(p: Props) {
@@ -82,20 +82,20 @@ export default function CreatorProfile(p: Props) {
       {portrait ? <Image image={portrait} alt="" sizes={centered ? '112px' : '(max-width: 900px) 100vw, 460px'} /> : (
         <span aria-hidden="true" style={{ position: 'relative', fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: centered ? 48 : 'clamp(96px, 14vw, 180px)', letterSpacing: '-.05em', lineHeight: 1 }}>
           {initial}
-          {centered ? null : <span style={{ position: 'absolute', right: '-.12em', bottom: '.1em', width: '.16em', height: '.16em', borderRadius: 999, background: 'var(--uk-color-highlight)' }} />}
+          {centered ? null : <span style={{ position: 'absolute', insetInlineEnd: '-.12em', bottom: '.1em', width: '.16em', height: '.16em', borderRadius: 999, background: 'var(--uk-color-highlight)' }} />}
         </span>
       )}
     </span>
   );
   const text = (
-    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centered ? 'center' : 'start', textAlign: centered ? 'center' : 'left', minWidth: 0 }}>
+    <div style={{ display: 'grid', gap: 'var(--uk-space-5)', justifyItems: centered ? 'center' : 'start', textAlign: centered ? 'center' : 'start', minWidth: 0 }}>
       <div style={{ display: 'grid', gap: 'var(--uk-space-3)', justifyItems: centered ? 'center' : 'start' }}>
         {p.eyebrow ? <p style={{ margin: 0, color: 'var(--uk-color-text-muted)' }}><Mono>{p.eyebrow}</Mono></p> : null}
         {name ? <Name own={own} centered={centered}>{name}</Name> : null}
         {p.role ? <p style={{ margin: 0, fontSize: 'var(--uk-text-lg)', fontWeight: 500, color: 'var(--uk-color-text-muted)' }}>{p.role}</p> : null}
       </div>
       {p.bio ? <p style={{ margin: 0, maxWidth: '58ch', fontSize: 'var(--uk-text-lg)', lineHeight: 1.55, color: 'var(--uk-color-ink)', whiteSpace: 'pre-line' }}>{p.bio}</p> : null}
-      {body.length ? <div style={{ maxWidth: '62ch', fontSize: 'var(--uk-text-lg)', lineHeight: 1.55, color: 'var(--uk-color-ink)', textAlign: 'left' }}><RichText value={body} /></div> : null}
+      {body.length ? <div style={{ maxWidth: '62ch', fontSize: 'var(--uk-text-lg)', lineHeight: 1.55, color: 'var(--uk-color-ink)', textAlign: 'start' }}><RichText value={body} /></div> : null}
       {facts.length ? (
         <dl style={{ display: 'grid', gridTemplateColumns: `repeat(${Math.min(facts.length, 4)}, minmax(0, 1fr))`, gap: 'var(--uk-space-4)', width: '100%', maxWidth: 620, margin: 0, padding: 'var(--uk-space-4) 0 0', borderTop: '1px solid var(--uk-color-line)' }}>
           {facts.map((f, i) => (
@@ -120,7 +120,7 @@ export default function CreatorProfile(p: Props) {
       ) : null}
       {social.length || more ? (
         <div className="uk-cluster" style={{ gap: 10, justifyContent: centered ? 'center' : 'flex-start' }}>
-          {more && page ? <a className="uk-link" href={page.url} style={{ marginRight: 8 }}>{p.link_label}</a> : null}
+          {more && page ? <a className="uk-link" href={page.url} style={{ marginInlineEnd: 8 }}>{p.link_label}</a> : null}
           {social.length ? (
             <ul aria-label={t('creator.social') || undefined} style={{ display: 'flex', flexWrap: 'wrap', gap: 8, margin: 0, padding: 0, listStyle: 'none' }}>
               {social.map((s) => (

@@ -32,15 +32,17 @@ type Props = {
 
 const isMoney = (m: unknown): m is Money => !!m && typeof m === 'object' && typeof (m as Money).formatted === 'string' && typeof (m as Money).amount === 'number';
 const COVERS = ['var(--uk-color-tile)', 'color-mix(in srgb, var(--uk-color-highlight) 24%, var(--uk-color-surface))', 'var(--uk-color-accent-soft)', 'var(--uk-color-surface)'];
+// From the start; on a page read right to left the whole fan mirrors (--uk-dir, the tilts too).
 const FAN = [
-  { left: '2%', top: '14%', rotate: 'rotate(-9deg)' },
-  { left: '19%', top: '6%', rotate: 'rotate(-3deg)' },
-  { left: '36%', top: '9%', rotate: 'rotate(3.5deg)' },
-  { left: '52%', top: '16%', rotate: 'rotate(9deg)' },
+  { start: '2%', top: '14%', tilt: -9 },
+  { start: '19%', top: '6%', tilt: -3 },
+  { start: '36%', top: '9%', tilt: 3.5 },
+  { start: '52%', top: '16%', tilt: 9 },
 ];
 function moneyText(amount: number, currency: string, locale?: string): string {
   try {
-    return new Intl.NumberFormat(locale || 'en-US', { style: 'currency', currency }).format(amount);
+    // the mark after an Arabic price keeps its "US$" together, as the store's own prices do
+    return new Intl.NumberFormat(locale || 'en-US', { style: 'currency', currency }).format(amount).replace(/([\u200f\u0660-\u0669].*[A-Z]\p{Sc})$/u, '$1\u200e');
   } catch {
     return amount.toFixed(2);
   }
@@ -73,7 +75,7 @@ function Fan({ covers }: { covers: Cover[] }) {
         const at = FAN[i];
         const bg = COVERS[i];
         return (
-          <span key={c.key} className="uk-media" style={{ position: 'absolute', left: `calc(${at.left} + ${offset}%)`, top: at.top, width: '44%', aspectRatio: '3 / 4', transform: at.rotate, borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))', boxShadow: '0 1px 2px rgba(0,0,0,.08), 0 18px 40px rgba(0,0,0,.14)', background: bg }}>
+          <span key={c.key} className="uk-media" style={{ position: 'absolute', insetInlineStart: `calc(${at.start} + ${offset}%)`, top: at.top, width: '44%', aspectRatio: '3 / 4', transform: `rotate(calc(${at.tilt}deg * var(--uk-dir, 1)))`, borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))', boxShadow: '0 1px 2px rgba(0,0,0,.08), 0 18px 40px rgba(0,0,0,.14)', background: bg }}>
             {c.image ? <Image image={c.image} alt="" sizes="(max-width: 900px) 45vw, 260px" /> : (
               <span style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'flex-end', padding: '12%', fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(15px, 1.7vw, 24px)', lineHeight: 1.04, letterSpacing: '-.03em', color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}>{c.name}</span>
             )}
@@ -129,7 +131,7 @@ export default function BundleOffer(p: Props) {
               <div style={{ display: 'grid', gap: 'var(--uk-space-3)' }}>
                 <p style={{ margin: 0, color: 'var(--uk-color-text-muted)' }}>
                   <Mono>{p.eyebrow || t('digital.bundle')}</Mono>
-                  {lines.length && t('bundle.items') ? <span style={{ marginLeft: 10 }}><Mono>{`· ${t('bundle.items', { count: lines.length })}`}</Mono></span> : null}
+                  {lines.length && t('bundle.items') ? <span style={{ marginInlineStart: 10 }}><Mono>{`· ${t('bundle.items', { count: lines.length })}`}</Mono></span> : null}
                 </p>
                 <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-lg)', fontWeight: 700, lineHeight: 1.02, letterSpacing: '-.035em', color: 'var(--uk-color-heading)', textWrap: 'balance' }}>
                   <a href={item.url} style={{ color: 'inherit', textDecoration: 'none' }}>{p.heading || item.name}</a>

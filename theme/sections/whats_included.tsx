@@ -104,7 +104,7 @@ export default function WhatsIncluded(p: Props) {
                     <span style={{ display: 'grid', placeItems: 'center', width: 40, height: 40, borderRadius: 'var(--uk-radius-sm)', background: 'var(--uk-color-tile)', color: 'var(--uk-color-heading)' }}><Glyph name={x.icon} /></span>
                     <div style={{ display: 'grid', gap: 2, minWidth: 0 }}>
                       <dt style={{ fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: 11, fontWeight: 500, letterSpacing: '.06em', textTransform: 'uppercase', color: 'var(--uk-color-text-subtle)' }}>{x.label}</dt>
-                      <dd style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-lg)', fontWeight: 700, letterSpacing: '-.01em', lineHeight: 1.25, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}>{x.value}</dd>
+                      <dd style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-text-lg)', fontWeight: 700, letterSpacing: '-.01em', lineHeight: 1.25, color: 'var(--uk-color-heading)', overflowWrap: 'anywhere' }}><bdi>{x.value}</bdi></dd>
                     </div>
                   </div>
                 ))}

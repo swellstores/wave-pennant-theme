@@ -37,7 +37,7 @@ function Half({ image, label, after, ratio }: { image: ImageData; label: string;
         <Image image={image} sizes="(max-width: 900px) 50vw, 600px" />
       </span>
       {label ? (
-        <figcaption style={{ position: 'absolute', left: 10, top: 10, padding: '6px 10px', borderRadius: 'var(--uk-radius-sm)', background: after ? 'var(--uk-color-highlight)' : 'var(--uk-color-surface)', color: after ? '#151515' : 'var(--uk-color-heading)', fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: 11, fontWeight: 600, letterSpacing: '.06em', textTransform: 'uppercase' }}>
+        <figcaption style={{ position: 'absolute', insetInlineStart: 10, top: 10, padding: '6px 10px', borderRadius: 'var(--uk-radius-sm)', background: after ? 'var(--uk-color-highlight)' : 'var(--uk-color-surface)', color: after ? '#151515' : 'var(--uk-color-heading)', fontFamily: 'var(--uk-font-accent, var(--uk-font-mono))', fontSize: 11, fontWeight: 600, letterSpacing: '.06em', textTransform: 'uppercase' }}>
           {label}
         </figcaption>
       ) : null}

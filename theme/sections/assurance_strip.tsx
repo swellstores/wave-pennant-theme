@@ -45,7 +45,7 @@ function Glyph({ name }: { name: string }) {
   else if (name === 'lock') d = <><rect x="5" y="10.5" width="14" height="10" rx="2" /><path d="M8.5 10.5V7.5a3.5 3.5 0 0 1 7 0v3" /></>;
   else if (name === 'return') d = <><path d="M9 5.5L4.5 10 9 14.5" /><path d="M5 10h10a4.5 4.5 0 0 1 0 9h-3" /></>;
   else d = <path d="M13 2.5 4.5 13.5h6.5l-1 8 8.5-11h-6.5z" />;
-  return <svg viewBox="0 0 24 24" width={20} height={20} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">{d}</svg>;
+  return <svg className={name === 'return' ? 'uk-flip' : undefined} viewBox="0 0 24 24" width={20} height={20} aria-hidden="true" fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">{d}</svg>;
 }
 
 type Shown = { icon: string; title: string; text: string; href?: string; mark: boolean; pay?: boolean };
@@ -67,7 +67,7 @@ export default function AssuranceStrip(p: Props) {
   return (
     <section aria-label={t('assurance.label') || undefined} style={{ padding: panel ? 'var(--uk-space-5) 0' : 'var(--uk-space-7) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, borderTop: panel || p.tone === 'muted' ? undefined : '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
       <Container>
-        <ul style={{ display: 'grid', gridTemplateColumns: panel ? 'minmax(0, 1fr)' : `repeat(auto-fit, minmax(min(100%, ${shown.length > 3 ? 220 : 260}px), 1fr))`, gap: panel ? 'var(--uk-space-4)' : 'var(--uk-space-5) var(--uk-space-6)', margin: 0, padding: panel ? 'var(--uk-space-5)' : 0, listStyle: 'none', borderRadius: panel ? 'var(--uk-radius-lg)' : undefined, background: panel ? 'var(--uk-color-surface)' : undefined, boxShadow: panel ? 'inset 0 0 0 1px var(--uk-color-line)' : undefined }}>
+        <ul style={{ display: 'grid', gridTemplateColumns: panel ? 'minmax(0, 1fr)' : shown.length === 4 ? 'repeat(auto-fit, minmax(min(100%, max(220px, min(50% - var(--uk-space-6) / 2, (880px + 3 * var(--uk-space-6) - 100%) * 999))), 1fr))' : `repeat(auto-fit, minmax(min(100%, ${shown.length > 3 ? 220 : 260}px), 1fr))`, gap: panel ? 'var(--uk-space-4)' : 'var(--uk-space-5) var(--uk-space-6)', margin: 0, padding: panel ? 'var(--uk-space-5)' : 0, listStyle: 'none', borderRadius: panel ? 'var(--uk-radius-lg)' : undefined, background: panel ? 'var(--uk-color-surface)' : undefined, boxShadow: panel ? 'inset 0 0 0 1px var(--uk-color-line)' : undefined }}>
           {shown.map((x, i) => (
             <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: 14 }}>
               <span style={{ display: 'grid', placeItems: 'center', width: 40, height: 40, flex: 'none', borderRadius: 'var(--uk-radius-pill)', background: x.mark ? 'var(--uk-color-highlight)' : 'var(--uk-color-tile)', color: x.mark ? '#151515' : 'var(--uk-color-heading)' }}><Glyph name={x.icon} /></span>

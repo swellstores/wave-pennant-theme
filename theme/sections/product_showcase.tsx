@@ -104,7 +104,7 @@ function Stage({ p, photos, ratio, t, own }: { p: ProductData; photos: ImageData
       <div className="uk-media" style={{ position: 'relative', aspectRatio: ratio, borderRadius: 'var(--uk-radius-image, var(--uk-radius-lg))' }}>
         {main ? <Image image={main} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(58.6vw - 56px), 648px" priority={own} variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-text-subtle)' }}><Icon name="box" size={64} /></span>}
         {main && t('digital.full_size') ? (
-          <a href={main.url} target="_blank" rel="noopener" style={{ position: 'absolute', right: 12, bottom: 12, display: 'grid', placeItems: 'center', width: 40, height: 40, borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-surface)', color: 'var(--uk-color-ink)', boxShadow: '0 1px 2px rgba(0,0,0,.08)' }}>
+          <a href={main.url} target="_blank" rel="noopener" style={{ position: 'absolute', insetInlineEnd: 12, bottom: 12, display: 'grid', placeItems: 'center', width: 40, height: 40, borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-surface)', color: 'var(--uk-color-ink)', boxShadow: '0 1px 2px rgba(0,0,0,.08)' }}>
             <Glyph name="expand" size={18} />
             <span className="uk-visually-hidden">{t('digital.full_size', { number: 1 })}</span>
           </a>

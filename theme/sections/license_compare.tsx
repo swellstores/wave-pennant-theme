@@ -181,7 +181,7 @@ function Cards({ cols, rows, product, t }: { cols: Col[]; rows: Row[]; product: 
                   <li key={j} style={{ display: 'flex', alignItems: 'center', gap: 10, fontSize: 'var(--uk-text-sm)', color: dim ? 'var(--uk-color-text-subtle)' : 'var(--uk-color-ink)' }}>
                     <Mark value={worded ? 'yes' : v} t={t} />
                     <span style={{ flex: 1, minWidth: 0 }}>{r.label}</span>
-                    {worded ? <span style={{ fontWeight: 600, color: 'var(--uk-color-heading)', textAlign: 'right' }}>{v}</span> : null}
+                    {worded ? <span style={{ fontWeight: 600, color: 'var(--uk-color-heading)', textAlign: 'end' }}>{v}</span> : null}
                   </li>
                 );
               })}
@@ -201,9 +201,9 @@ function Table({ cols, rows, product, t, caption }: { cols: Col[]; rows: Row[]; 
         {caption ? <caption className="uk-visually-hidden">{caption}</caption> : null}
         <thead>
           <tr>
-            <th scope="col" style={{ position: 'sticky', left: 0, zIndex: 1, padding: '0 16px 16px 0', textAlign: 'left', verticalAlign: 'bottom', background: 'var(--uk-color-bg)', color: 'var(--uk-color-text-muted)', fontWeight: 400 }}><Mono>{t('license.use')}</Mono></th>
+            <th scope="col" style={{ position: 'sticky', insetInlineStart: 0, zIndex: 1, paddingBlock: '0 16px', paddingInline: '0 16px', textAlign: 'start', verticalAlign: 'bottom', background: 'var(--uk-color-bg)', color: 'var(--uk-color-text-muted)', fontWeight: 400 }}><Mono>{t('license.use')}</Mono></th>
             {cols.map((c, i) => (
-              <th key={i} scope="col" style={{ padding: '18px 16px 16px', textAlign: 'left', verticalAlign: 'top', borderRadius: 'var(--uk-radius-md) var(--uk-radius-md) 0 0', background: c.popular ? 'var(--uk-color-accent-soft)' : undefined }}>
+              <th key={i} scope="col" style={{ padding: '18px 16px 16px', textAlign: 'start', verticalAlign: 'top', borderRadius: 'var(--uk-radius-md) var(--uk-radius-md) 0 0', background: c.popular ? 'var(--uk-color-accent-soft)' : undefined }}>
                 <span style={{ display: 'grid', gap: 10 }}>
                   <span style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 8, fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', fontWeight: 700, letterSpacing: '-.02em', color: 'var(--uk-color-heading)' }}>
                     {c.name}
@@ -220,7 +220,7 @@ function Table({ cols, rows, product, t, caption }: { cols: Col[]; rows: Row[]; 
         <tbody>
           {rows.map((r, j) => (
             <tr key={j}>
-              <th scope="row" style={{ position: 'sticky', left: 0, zIndex: 1, padding: '14px 16px 14px 0', textAlign: 'left', fontWeight: 500, borderTop: '1px solid var(--uk-color-line)', background: 'var(--uk-color-bg)', color: 'var(--uk-color-ink)' }}>{r.label}</th>
+              <th scope="row" style={{ position: 'sticky', insetInlineStart: 0, zIndex: 1, paddingBlock: 14, paddingInline: '0 16px', textAlign: 'start', fontWeight: 500, borderTop: '1px solid var(--uk-color-line)', background: 'var(--uk-color-bg)', color: 'var(--uk-color-ink)' }}>{r.label}</th>
               {cols.map((c, i) => (
                 <td key={i} style={{ padding: '14px 16px', borderTop: '1px solid var(--uk-color-line)', background: c.popular ? 'var(--uk-color-accent-soft)' : undefined }}><Mark value={cellOf(r, i)} t={t} /></td>
               ))}
