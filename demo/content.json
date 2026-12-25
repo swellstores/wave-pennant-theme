@@ -329,7 +329,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "pitch-deck-system",
@@ -412,7 +413,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "social-launch-kit",
@@ -486,7 +488,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "portfolio-site-kit",
@@ -561,7 +564,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "client-proposal-pack",
@@ -632,7 +636,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "free-line-icons",
@@ -674,7 +679,8 @@
       "up_sells": [],
       "cross_sells": [],
       "images": [],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "film-presets-vol-1",
@@ -741,7 +747,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": "preset"
+      "theme_template": "preset",
+      "type": "digital"
     },
     {
       "slug": "film-presets-vol-2",
@@ -801,7 +808,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": "preset"
+      "theme_template": "preset",
+      "type": "digital"
     },
     {
       "slug": "soft-portrait-presets",
@@ -849,7 +857,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "grain-dust-overlays",
@@ -896,7 +905,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "marl-grotesk",
@@ -993,7 +1003,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "tessel-serif",
@@ -1062,7 +1073,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "fennick-mono",
@@ -1129,7 +1141,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "brume-display",
@@ -1230,7 +1243,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "type-pairing-field-guide",
@@ -1273,7 +1287,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "pricing-creative-work",
@@ -1316,7 +1331,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "field-recordings-shoreline",
@@ -1379,7 +1395,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "lofi-drum-kit",
@@ -1443,7 +1460,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "ambient-textures",
@@ -1486,7 +1504,8 @@
           "size": "1024x1024"
         }
       ],
-      "theme_template": null
+      "theme_template": null,
+      "type": "digital"
     },
     {
       "slug": "studio-membership",
