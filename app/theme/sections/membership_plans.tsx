@@ -99,7 +99,7 @@ export default function MembershipPlans(p: Props) {
   const perks = (Array.isArray(p.perks) ? p.perks : []).map((x) => (x?.text ?? '').trim()).filter(Boolean);
   const inverse = p.tone === 'inverse';
   return (
-    <section style={{ padding: 0, '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)', ...sectionColours(p) }}>
+    <section style={{ padding: 0, overflowWrap: 'anywhere', '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)' }}>
       <div
         style={{
           padding: 'var(--uk-section-md) 0',
@@ -115,6 +115,7 @@ export default function MembershipPlans(p: Props) {
           '--uk-color-accent': inverse ? 'var(--x-paper)' : undefined,
           '--uk-color-accent-text': inverse ? 'var(--x-paper)' : undefined,
           '--uk-color-on-accent': inverse ? 'var(--x-ink)' : undefined,
+          ...sectionColours(p),
         }}
       >
         <Container>

@@ -58,7 +58,7 @@ export default function CollectionIndex(p: Props) {
   const photos = p.images !== 'hide';
   const head = p.eyebrow || p.heading || p.link_label;
   return (
-    <section style={{ padding: own ? 'var(--uk-space-7) 0 var(--uk-section-md)' : 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: own ? 'var(--uk-space-7) 0 var(--uk-section-md)' : 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {head ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', columnGap: 24, rowGap: 12, marginBottom: 'var(--uk-space-6)' }}>

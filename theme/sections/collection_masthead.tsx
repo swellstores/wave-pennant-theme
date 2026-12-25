@@ -40,7 +40,7 @@ export default function CollectionMasthead(p: Props) {
   const image = p.show_image !== 'hide' ? c.image : null;
   const nameStyle = own;
   return (
-    <section style={{ padding: 'var(--uk-space-7) 0 var(--uk-space-6)', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-space-7) 0 var(--uk-space-6)', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: image ? 'minmax(0, 1.4fr) minmax(0, 1fr)' : 'minmax(0, 1fr)', gap: 'clamp(28px, 5vw, 72px)', alignItems: 'end' }}>
           <div style={{ display: 'grid', gap: 'var(--uk-space-4)', minWidth: 0 }}>

@@ -88,7 +88,7 @@ export default function WhatsIncluded(p: Props) {
   const items = (Array.isArray(p.items) ? p.items : []).map((x) => (x?.text ?? '').trim()).filter(Boolean);
   if (!tiles.length && !items.length) return null;
   return (
-    <section style={{ padding: 'var(--uk-section-sm) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', background: p.tone === 'page' ? undefined : 'var(--uk-color-muted-bg)', ...sectionColours(p) }}>
       <Container>
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 0.8fr) minmax(0, 1.6fr)', alignItems: 'start', gap: 'var(--uk-space-7)' }}>
           <div>

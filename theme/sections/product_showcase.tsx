@@ -162,7 +162,8 @@ function GridPreviews({ p, photos, ratio, t, own }: { p: ProductData; photos: Im
 export default function ProductShowcase(p: Props) {
   const { t, site } = p;
   const item = p.product && typeof p.product === 'object' ? p.product : null;
-  if (!item) return <>{p.blocks}</>; // no product: the merchant's text blocks alone
+  // no product: the merchant's own blocks alone, in the page's column
+  if (!item) return <section className="uk-if-blocks uk-section uk-section--sm"><Container><div className="uk-product-info">{p.blocks}</div></Container></section>;
   const own = site?.page.kind === 'product' && item.url === site.page.path;
   const photos = (Array.isArray(item.images) ? item.images : []).filter((x) => x && typeof x.url === 'string');
   const ratioKey = typeof p.ratio === 'string' ? p.ratio : 'landscape';

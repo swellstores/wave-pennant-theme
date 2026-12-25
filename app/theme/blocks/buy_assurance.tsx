@@ -37,7 +37,7 @@ export default function BuyAssurance({ t, site, section, delivery_title, deliver
   const license = licensed && !!t('digital.compare_licenses');
   if (!delivery_title && !paying && !license) return null;
   return (
-    <ul style={{ display: 'grid', gap: 'var(--uk-space-3)', margin: 0, padding: 'var(--uk-space-4) 0 0', listStyle: 'none', borderTop: '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
+    <ul style={{ overflowWrap: 'anywhere', display: 'grid', gap: 'var(--uk-space-3)', margin: 0, padding: 'var(--uk-space-4) 0 0', listStyle: 'none', borderTop: '1px solid var(--uk-color-line)', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
       {delivery_title ? (
         <li style={{ display: 'flex', alignItems: 'flex-start', gap: 12 }}>
           <span style={{ display: 'grid', placeItems: 'center', width: 32, height: 32, flex: 'none', borderRadius: 'var(--uk-radius-pill)', background: 'var(--uk-color-highlight)', color: 'var(--uk-color-heading)' }}><Glyph name="bolt" size={17} /></span>

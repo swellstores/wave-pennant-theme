@@ -34,7 +34,7 @@ export default function QuoteWall(p: Props) {
   const quotes = (Array.isArray(p.quotes) ? p.quotes : []).filter((q) => q && q.quote && q.quote.trim());
   if (!quotes.length) return null;
   return (
-    <section style={{ padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {p.eyebrow || p.heading || p.intro ? (
           <div style={{ maxWidth: 720, marginBottom: 'var(--uk-space-6)' }}>

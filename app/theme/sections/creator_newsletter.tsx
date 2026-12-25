@@ -32,6 +32,9 @@ type Props = {
   image?: ImageData | null; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
+// a dark text color of the merchant's own can't be read on the dark band: the band's own light words stay
+const dim = (c?: string) => !!c && [1, 3, 5].reduce((n, i) => n + parseInt(c.slice(i, i + 2), 16) * (i === 1 ? 0.299 : i === 3 ? 0.587 : 0.114), 0) < 150;
+
 export default function CreatorNewsletter(p: Props) {
   const { t, site } = p;
   const anchor = useId();
@@ -43,7 +46,7 @@ export default function CreatorNewsletter(p: Props) {
   const mark = tone === 'highlight';
   const button = p.button_label || t('newsletter.subscribe');
   return (
-    <section id={anchor} style={{ padding: 0, '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)', ...sectionColours(p) }}>
+    <section id={anchor} style={{ padding: 0, overflowWrap: 'anywhere', '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)' }}>
       <div
         style={{
           padding: 'var(--uk-section-md) 0',
@@ -56,14 +59,15 @@ export default function CreatorNewsletter(p: Props) {
           '--uk-color-outline': inverse ? 'color-mix(in srgb, var(--x-paper) 45%, var(--x-ink))' : mark ? '#151515' : undefined,
           '--uk-color-accent': inverse ? 'var(--x-paper)' : mark ? '#151515' : undefined,
           '--uk-color-on-accent': inverse ? 'var(--x-ink)' : mark ? '#ffffff' : undefined,
-          '--uk-color-surface': inverse ? 'color-mix(in srgb, var(--x-paper) 7%, var(--x-ink))' : mark ? '#ffffff' : undefined,
+          '--uk-color-surface': inverse ? 'color-mix(in srgb, var(--x-paper) 7%, var(--x-ink))' : mark ? (p.text_colour ? 'color-mix(in srgb, var(--uk-color-ink) 10%, var(--uk-color-highlight))' : '#ffffff') : undefined,
+          ...sectionColours(inverse && !p.background_colour && dim(p.text_colour) ? { ...p, text_colour: undefined } : p),
         }}
       >
         <Container>
           <div className="uk-split" style={{ gridTemplateColumns: image ? 'minmax(0, 1.3fr) minmax(0, 0.7fr)' : 'minmax(0, 1.1fr) minmax(0, 0.9fr)', gap: 'clamp(32px, 6vw, 96px)', alignItems: 'center' }}>
             <div style={{ display: 'grid', gap: 'var(--uk-space-4)', minWidth: 0 }}>
               {p.eyebrow ? <p className="uk-eyebrow" style={{ margin: 0, color: 'var(--uk-color-heading)' }}>{p.eyebrow}</p> : null}
-              {p.heading ? <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(40px, 6.4vw, 92px)', lineHeight: 0.95, letterSpacing: '-.045em', color: 'var(--uk-color-heading)', textWrap: 'balance' }}>{p.heading}</h2> : null}
+              {p.heading ? <h2 style={{ margin: 0, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(40px, 6.4vw, 92px)', lineHeight: 0.95, letterSpacing: '-.045em', color: 'var(--uk-color-heading)', textWrap: 'balance', overflowWrap: 'anywhere' }}>{p.heading}</h2> : null}
               {p.text ? <p style={{ margin: 0, maxWidth: '46ch', fontSize: 'var(--uk-text-lg)', lineHeight: 1.5, color: 'var(--uk-color-text-muted)' }}>{p.text}</p> : null}
             </div>
             <div style={{ display: 'grid', gap: 'var(--uk-space-5)', minWidth: 0 }}>

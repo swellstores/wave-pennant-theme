@@ -58,7 +58,7 @@ export default function BeforeAfter(p: Props) {
   const key = typeof p.ratio === 'string' ? p.ratio : 'portrait';
   const ratio = Object.hasOwn(RATIOS, key) ? RATIOS[key] : RATIOS.portrait;
   return (
-    <section style={{ padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: 'var(--uk-section-sm) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {p.eyebrow || p.heading || p.intro ? (
           <div style={{ maxWidth: 720, marginBottom: 'var(--uk-space-6)' }}>

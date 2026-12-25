@@ -65,7 +65,7 @@ export default function AssuranceStrip(p: Props) {
   if (!shown.length) return null;
   const panel = p.layout === 'panel';
   return (
-    <section aria-label={t('assurance.label') || undefined} style={{ padding: panel ? 'var(--uk-space-5) 0' : 'var(--uk-space-7) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, borderTop: panel || p.tone === 'muted' ? undefined : '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
+    <section aria-label={t('assurance.label') || undefined} style={{ overflowWrap: 'anywhere', padding: panel ? 'var(--uk-space-5) 0' : 'var(--uk-space-7) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, borderTop: panel || p.tone === 'muted' ? undefined : '1px solid var(--uk-color-line)', ...sectionColours(p) }}>
       <Container>
         <ul style={{ display: 'grid', gridTemplateColumns: panel ? 'minmax(0, 1fr)' : shown.length === 4 ? 'repeat(auto-fit, minmax(min(100%, max(220px, min(50% - var(--uk-space-6) / 2, (880px + 3 * var(--uk-space-6) - 100%) * 999))), 1fr))' : `repeat(auto-fit, minmax(min(100%, ${shown.length > 3 ? 220 : 260}px), 1fr))`, gap: panel ? 'var(--uk-space-4)' : 'var(--uk-space-5) var(--uk-space-6)', margin: 0, padding: panel ? 'var(--uk-space-5)' : 0, listStyle: 'none', borderRadius: panel ? 'var(--uk-radius-lg)' : undefined, background: panel ? 'var(--uk-color-surface)' : undefined, boxShadow: panel ? 'inset 0 0 0 1px var(--uk-color-line)' : undefined }}>
           {shown.map((x, i) => (

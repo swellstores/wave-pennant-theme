@@ -138,7 +138,7 @@ export default function CreatorProfile(p: Props) {
     </div>
   );
   return (
-    <section style={{ padding: own ? 'var(--uk-space-7) 0 var(--uk-section-md)' : 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section style={{ overflowWrap: 'anywhere', padding: own ? 'var(--uk-space-7) 0 var(--uk-section-md)' : 'var(--uk-section-md) 0', background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {centered ? (
           <div style={{ display: 'grid', gap: 'var(--uk-space-5)', maxWidth: 760, margin: '0 auto' }}>{picture}{text}</div>

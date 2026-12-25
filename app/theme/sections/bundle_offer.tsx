@@ -86,6 +86,9 @@ function Fan({ covers }: { covers: Cover[] }) {
   );
 }
 
+// a dark text color of the merchant's own can't be read on the dark band: the band's own light words stay
+const dim = (c?: string) => !!c && [1, 3, 5].reduce((n, i) => n + parseInt(c.slice(i, i + 2), 16) * (i === 1 ? 0.299 : i === 3 ? 0.587 : 0.114), 0) < 150;
+
 export default function BundleOffer(p: Props) {
   const { t, site } = p;
   // In the editor an unset field holds a labeled sample (sample: true): a real bundle in the list wins over it, and the
@@ -108,7 +111,7 @@ export default function BundleOffer(p: Props) {
   const text = p.text || item.summary;
   const inverse = p.tone === 'inverse';
   return (
-    <section style={{ padding: 0, '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)', ...sectionColours(p) }}>
+    <section style={{ padding: 0, overflowWrap: 'anywhere', '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)' }}>
       <div
         style={{
           padding: 'var(--uk-section-md) 0',
@@ -120,8 +123,9 @@ export default function BundleOffer(p: Props) {
           '--uk-color-text-muted': inverse ? 'color-mix(in srgb, var(--x-paper) 74%, var(--x-ink))' : undefined,
           '--uk-color-line': inverse ? 'color-mix(in srgb, var(--x-paper) 18%, var(--x-ink))' : undefined,
           '--uk-color-accent': inverse ? 'var(--x-paper)' : undefined,
-          '--uk-color-accent-text': inverse ? 'var(--x-paper)' : undefined,
+          '--uk-color-accent-text': inverse && !p.background_colour ? 'var(--x-paper)' : undefined,
           '--uk-color-on-accent': inverse ? 'var(--x-ink)' : undefined,
+          ...sectionColours(inverse && !p.background_colour && dim(p.text_colour) ? { ...p, text_colour: undefined } : p),
         }}
       >
         <Container>

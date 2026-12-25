@@ -17,8 +17,8 @@ import type { Money, ProductData, ProductList, SiteInfo, Translate } from 'ui-ki
 //   - a reviews app's rating when one is installed (product.rating), and quick add (ui-kit QuickAdd: a product with
 //     nothing to choose is one click to the cart, any other links to its page).
 // The second photo, the badges, "From", quick add and the rating are the theme's own settings (theme/config/
-// settings_content.json, site.theme_settings), the same on every shelf; the attribute line and the card shape are each
-// shelf's own.
+// settings_content.json, site.theme_settings), the same on every shelf, and so is the photo's shape (the Theme tab’s
+// Product photos); the attribute line is each shelf's own.
 export const schema = {
   label: 'Product shelf',
   fields: [
@@ -28,7 +28,7 @@ export const schema = {
     { id: 'link_href', type: 'url', label: 'Link', default: '/products' },
     { id: 'products', type: 'product_list', label: 'Store products', max: 24, filters: true, default: { from: 'all', sort: 'newest', limit: 8 } },
     { id: 'columns', type: 'select', label: 'Columns', help: 'The most columns shown.', options: ['4', '3', '2'], default: '4' },
-    { id: 'ratio', type: 'select', label: 'Card shape', options: ['landscape', 'square', 'portrait', 'cover', 'wide'], default: 'landscape' },
+    { id: 'ratio', type: 'select', label: 'Card shape', options: ['landscape', 'square', 'portrait', 'cover', 'wide'], retired: true },
     { id: 'meta', type: 'text', label: 'Line above the name', help: 'Separate attribute names with commas.', default: 'Format' },
     { id: 'filters', type: 'select', label: 'Filters', help: 'Applies to the page\'s own list.', options: ['show', 'hide'], default: 'show' },
     { id: 'show_sort', type: 'select', label: 'Sort', help: 'Applies to the page\'s own list.', options: ['show', 'hide'], default: 'show' },
@@ -44,16 +44,15 @@ export const schema = {
 type Props = {
   t: Translate; site?: SiteInfo;
   eyebrow?: string; heading?: string; link_label?: string; link_href?: string; products?: ProductList | null;
-  columns?: string; ratio?: string; meta?: string;
+  columns?: string; meta?: string;
   filters?: string; show_sort?: string; show_count?: string; search_box?: string; tone?: string;
   background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-const RATIOS: Record<string, string> = { landscape: '4 / 3', square: '1 / 1', portrait: '4 / 5', cover: '2 / 3', wide: '16 / 10' };
-
 // Hover and focus (theme styles, scoped to the section): a card's title underlines; a type cover zooms slowly as ui-kit's
 // photos do, only for shoppers who don't ask for reduced motion.
 export const styles = `
+@media (max-width: 560px) { & .ps-gap { display: none; } }
 & .ps-card:hover .ps-title, & .ps-card:focus-visible .ps-title { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 3px; }
 @media (prefers-reduced-motion: no-preference) {
   & .ps-cover { transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
@@ -120,7 +119,7 @@ function TypeCover({ p, meta }: { p: ProductData; meta: string[] }) {
   );
 }
 
-type Look = { ratio: string; meta: string[]; hover: boolean; badges: boolean; from: boolean; quick: boolean; rating: boolean; sizes: string };
+type Look = { meta: string[]; hover: boolean; badges: boolean; from: boolean; quick: boolean; rating: boolean; sizes: string };
 type Tag = { text: string; tone: 'sale' | 'mark' | 'ink' | 'plain' };
 
 function Badges({ p, t }: { p: ProductData; t: Translate }) {
@@ -142,7 +141,7 @@ function Badges({ p, t }: { p: ProductData; t: Translate }) {
           style={{
             borderRadius: 'var(--uk-radius-sm)',
             background: b.tone === 'sale' ? 'var(--uk-color-sale)' : b.tone === 'mark' ? 'var(--uk-color-highlight)' : b.tone === 'ink' ? 'var(--uk-color-heading)' : 'var(--uk-color-surface)',
-            color: b.tone === 'sale' ? 'var(--uk-color-bg)' : b.tone === 'ink' ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)',
+            color: b.tone === 'sale' ? '#ffffff' : b.tone === 'ink' ? 'var(--uk-color-bg)' : 'var(--uk-color-heading)',
           }}
         >
           <Mono size={12}>{b.text}</Mono>
@@ -188,7 +187,7 @@ function Card({ p, t, look, level, priority, locale }: { p: ProductData; t: Tran
   return (
     <>
       <a href={p.url} className="ps-card" style={{ display: 'grid', gap: 10, color: 'inherit', textDecoration: 'none' }}>
-        <span className="uk-media" style={{ display: 'grid', aspectRatio: look.ratio, borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))' }}>
+        <span className="uk-media" style={{ display: 'grid', aspectRatio: '4 / 5', borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))' }}>
           {p.image ? <Image image={p.image} alt="" sizes={look.sizes} priority={priority} /> : <TypeCover p={p} meta={meta} />}
           {second ? <span className="uk-card-alt"><Image image={second} alt="" sizes={look.sizes} /></span> : null}
           {look.badges ? <Badges p={p} t={t} /> : null}
@@ -221,13 +220,11 @@ export default function ProductShelf(p: Props) {
   const chosen = main && Array.isArray(list.active_filters) ? list.active_filters.length : 0;
   if (!items.length && !main && !search) return null;
   const columns = p.columns === '2' ? 2 : p.columns === '3' ? 3 : 4;
-  const ratioKey = typeof p.ratio === 'string' ? p.ratio : 'landscape';
   // the theme's card settings as the platform resolves them (every one, defaults filled in); a value of the wrong kind
   // (or site data without theme settings) is the schema's default
   const ts = site?.theme_settings ?? {};
   const on = (id: string, fallback: boolean) => (typeof ts[id] === 'boolean' ? ts[id] as boolean : fallback);
   const look: Look = {
-    ratio: Object.hasOwn(RATIOS, ratioKey) ? RATIOS[ratioKey] : RATIOS.landscape,
     meta: (p.meta ?? '').split(',').map((s) => s.trim().toLowerCase()).filter(Boolean).slice(0, 3),
     hover: on('card_second_photo', true), badges: on('card_badges', true), from: on('card_from_price', true), quick: on('card_add', true), rating: on('card_rating', true),
     sizes: columns === 2 ? '(max-width: 900px) calc(50vw - 30px), 640px' : columns === 3 ? '(max-width: 900px) calc(50vw - 30px), 420px' : '(max-width: 900px) calc(50vw - 30px), 320px',
@@ -250,7 +247,7 @@ export default function ProductShelf(p: Props) {
   const empty = !items.length ? (searchPage ? (query ? t('search.empty') : '') : chosen ? t('filter.empty') : t('collection.empty')) : '';
   const cls = columns === 2 ? 'uk-grid uk-grid--2 uk-grid--products' : columns === 3 ? 'uk-grid uk-grid--3 uk-grid--products' : 'uk-grid uk-grid--4 uk-grid--products';
   return (
-    <section id={main ? anchor : undefined} style={{ padding: `${head || search ? 'var(--uk-section-sm)' : 'var(--uk-space-6)'} 0 var(--uk-section-sm)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
+    <section id={main ? anchor : undefined} style={{ overflowWrap: 'anywhere', padding: `${head || search ? 'var(--uk-section-sm)' : 'var(--uk-space-6)'} 0 var(--uk-section-sm)`, background: p.tone === 'muted' ? 'var(--uk-color-muted-bg)' : undefined, ...sectionColours(p) }}>
       <Container>
         {search ? (
           <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-4)', maxWidth: 760, marginBottom: 'var(--uk-space-7)' }}>
@@ -260,7 +257,7 @@ export default function ProductShelf(p: Props) {
         ) : null}
         {head ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', columnGap: 24, rowGap: 12, marginBottom: 'var(--uk-space-6)' }}>
-            <div style={{ maxWidth: 760 }}>
+            <div style={{ maxWidth: 760, minWidth: 0 }}>
               {p.eyebrow ? <Eyebrow>{p.eyebrow}</Eyebrow> : null}
               {p.heading ? <Heading>{p.heading}</Heading> : null}
             </div>
@@ -269,7 +266,7 @@ export default function ProductShelf(p: Props) {
         ) : null}
         {main && (countText || sort) ? (
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'flex-end', justifyContent: 'space-between', gap: 16, paddingBottom: 'var(--uk-space-4)', borderBottom: '1px solid var(--uk-color-line)' }}>
-            {countText ? <p style={{ margin: 0, color: 'var(--uk-color-text-muted)' }}><Mono>{countText}</Mono></p> : <span />}
+            {countText ? <p style={{ margin: 0, color: 'var(--uk-color-text-muted)' }}><Mono>{countText}</Mono></p> : <span className="ps-gap" />}
             {sort}
           </div>
         ) : null}

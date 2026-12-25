@@ -92,7 +92,7 @@ function Covers({ items }: { items: ProductData[] }) {
           <li key={p.id} className="hc-cover" style={{ position: 'absolute', insetInlineStart: at.start, top: at.top, width: '42%', transform: `rotate(calc(${at.tilt}deg * var(--uk-dir, 1)))`, zIndex: i === 1 ? 2 : 1 }}>
             <a href={p.url} className="uk-media" style={{ display: 'block', position: 'relative', aspectRatio: '3 / 4', containerType: 'inline-size', borderRadius: 'var(--uk-radius-image, var(--uk-radius-md))', background: c.background, boxShadow: '0 1px 2px rgba(0,0,0,.1), 0 24px 48px rgba(0,0,0,.16)' }}>
               {p.image ? <Image image={p.image} alt="" sizes="(max-width: 900px) 42vw, 300px" priority={i < 2} /> : (
-                <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'flex-end', justifyContent: i === 2 ? 'flex-end' : 'flex-start', textAlign: i === 2 ? 'end' : 'start', paddingBlock: '12%', paddingInline: i === 0 ? '12% 34%' : i === 2 ? '34% 12%' : '12%', color: c.color, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: 'clamp(10px, 12cqi, 28px)', lineHeight: 1.02, letterSpacing: '-.03em', overflowWrap: 'anywhere' }}>{p.name}</span>
+                <span aria-hidden="true" style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'flex-end', justifyContent: i === 2 ? 'flex-end' : 'flex-start', textAlign: i === 2 ? 'end' : 'start', paddingBlock: '12%', paddingInline: i === 0 ? '10% 44%' : i === 2 ? '44% 10%' : '12%', color: c.color, fontFamily: 'var(--uk-font-heading)', fontWeight: 700, fontSize: i === 1 ? 'clamp(10px, 12cqi, 28px)' : 'clamp(9px, 9cqi, 21px)', lineHeight: 1.02, letterSpacing: '-.03em', overflowWrap: 'anywhere' }}>{p.name}</span>
               )}
               <span className="uk-visually-hidden">{p.name}</span>
             </a>
@@ -102,6 +102,9 @@ function Covers({ items }: { items: ProductData[] }) {
     </ul>
   );
 }
+
+// a dark text color of the merchant's own can't be read on the dark band: the band's own light words stay
+const dim = (c?: string) => !!c && [1, 3, 5].reduce((n, i) => n + parseInt(c.slice(i, i + 2), 16) * (i === 1 ? 0.299 : i === 3 ? 0.587 : 0.114), 0) < 150;
 
 export default function CreatorHero(p: Props) {
   const { t, site } = p;
@@ -118,7 +121,7 @@ export default function CreatorHero(p: Props) {
   // the creator line says something the headline doesn't: a typed headline, name or role, or an uploaded portrait or logo
   const telling = !!((p.heading ?? '').trim() || (p.creator_name ?? '').trim() || p.creator_role || portrait);
   const creator = p.creator !== 'hide' && telling && (name || portrait) ? (
-    <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
+    <div style={{ display: 'flex', alignItems: 'center', gap: 14, textAlign: 'start' }}>
       <span className="uk-media" style={{ display: 'grid', placeItems: 'center', width: 52, height: 52, flex: 'none', borderRadius: 'var(--uk-radius-pill)', background: portrait ? 'var(--uk-color-tile)' : 'var(--uk-color-highlight)', color: '#151515' }}>
         {portrait ? <Image image={portrait} alt="" width={104} height={104} sizes="52px" /> : <span aria-hidden="true" style={{ fontFamily: 'var(--uk-font-heading)', fontSize: 24, fontWeight: 700 }}>{initial}</span>}
       </span>
@@ -129,7 +132,7 @@ export default function CreatorHero(p: Props) {
     </div>
   ) : null;
   return (
-    <section style={{ padding: 0, '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)', ...sectionColours(p) }}>
+    <section style={{ padding: 0, overflowWrap: 'anywhere', '--x-ink': 'var(--uk-color-heading)', '--x-paper': 'var(--uk-color-bg)' }}>
       <div
         style={{
           padding: 'clamp(40px, 7vw, 104px) 0 clamp(48px, 7vw, 112px)',
@@ -141,8 +144,9 @@ export default function CreatorHero(p: Props) {
           '--uk-color-text-muted': inverse ? 'color-mix(in srgb, var(--x-paper) 74%, var(--x-ink))' : undefined,
           '--uk-color-tile': inverse ? 'color-mix(in srgb, var(--x-paper) 12%, var(--x-ink))' : undefined,
           '--uk-color-accent': inverse ? 'var(--x-paper)' : undefined,
-          '--uk-color-accent-text': inverse ? 'var(--x-paper)' : undefined,
+          '--uk-color-accent-text': inverse && !p.background_colour ? 'var(--x-paper)' : undefined,
           '--uk-color-on-accent': inverse ? 'var(--x-ink)' : undefined,
+          ...sectionColours(inverse && !p.background_colour && dim(p.text_colour) ? { ...p, text_colour: undefined } : p),
         }}
       >
         <Container>
