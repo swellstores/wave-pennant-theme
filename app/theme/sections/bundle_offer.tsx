@@ -107,7 +107,7 @@ export default function BundleOffer(p: Props) {
   const off = isMoney(item.compare_at) && isMoney(item.price) && item.compare_at.amount > 0 ? Math.round((1 - item.price.amount / item.compare_at.amount) * 100) : 0;
   const sum = picked.reduce((n, x) => n + (isMoney(x.price) ? x.price.amount : 0), 0);
   const worth = isMoney(item.price) && picked.length > 1 && picked.every((x) => isMoney(x.price) && x.price.currency === item.price!.currency) && sum > item.price.amount ? moneyText(sum, item.price.currency, site?.locale) : '';
-  const simple = item.available && item.purchase?.standard === true && isMoney(item.price) && !(Array.isArray(item.options) ? item.options : []).some((o) => o && (o.variant || o.required));
+  const simple = item.available && item.purchase?.standard === true && item.bundle_choices !== true && isMoney(item.price) && !(Array.isArray(item.options) ? item.options : []).some((o) => o && (o.variant || o.required));
   const text = p.text || item.summary;
   const inverse = p.tone === 'inverse';
   return (

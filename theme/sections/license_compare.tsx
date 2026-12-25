@@ -108,7 +108,7 @@ function columnsOf(p: Props): { cols: Col[]; product: ProductData | null } {
     const priced = having.filter((v) => isMoney(v.price)).sort((a, b) => a.price!.amount - b.price!.amount);
     const low = priced[0]?.price ?? (having.length ? null : item.price);
     const from = priced.length > 1 && priced.at(-1)!.price!.amount !== priced[0].price!.amount;
-    const one = only && having.length === 1 ? having[0] : null;
+    const one = only && having.length === 1 && item.bundle_choices !== true ? having[0] : null;
     return {
       name: c.name, ...extra(i), price: low ?? null, from, available: having.length ? having.some((v) => v.available) : c.available !== false,
       add: one ? { variant: one.id, field: `option[${opt.id}]`, value: c.id || c.name } : null,
